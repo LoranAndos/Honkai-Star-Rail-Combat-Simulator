@@ -640,7 +640,7 @@ class FeverCountdown(Summon):
     baseSPD = COUNTDOWN_SPD
     currSPD = OFF_BAR_SPD
     currAV = 10000 / OFF_BAR_SPD
-    breakMidTurn = False                 # only acts after the current turn has fully resolved
+    breakMidTurn = False
 
     def __init__(self, ownerRole: Role, role: Role) -> None:
         super().__init__(ownerRole, role)
@@ -662,3 +662,20 @@ class FeverCountdown(Summon):
         if songbirds is None:
             return [], [], [], [], [], [], []
         return songbirds.countdownTurn()
+
+class Sharkboo(Summon):
+    name = "Sharkboo"
+    element = Element.ICE
+    scaling = Scaling.ATK
+    currSPD = 200
+    baseSPD = 200
+    currAV = 10000 / currSPD
+
+    def __init__(self, ownerRole: Role, role: Role) -> None:
+        super().__init__(ownerRole, role)
+
+    def takeTurn(self):
+        bl, dbl, al, dl, tl, hl, sl = super().takeTurn()
+        tl.append(Turn(self.name, self.ownerRole, -1, Targeting.NA, [AtkType.ALL], [self.element], [0, 0], [0, 0], 0,
+                       self.scaling, 0, "SharkbooGoGo"))
+        return bl, dbl, al, dl, tl, hl, sl

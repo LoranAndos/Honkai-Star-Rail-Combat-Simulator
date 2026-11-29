@@ -338,7 +338,7 @@ class SummerSongbirds(Memosprite):
             else:
                 self.ChangeHpValue(e3Mul * self.maxHP)
 
-        if self._e() >= 1 and self.MemoActive and result.turnName not in ("AeonAhaELATrueDMG", "SongbirdsE1TrueDMG"):
+        if self._e() >= 1 and self.MemoActive and result.turnName not in TrueDamageSources:
             dmg = getattr(result, "TotalDamage", None)
             if dmg is None:
                 dmg = result.turnDmg + getattr(result, "ElationturnDMG", 0.0)

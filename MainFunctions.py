@@ -88,7 +88,6 @@ def handleBangerExpiry(buffList: list[Buff], playerTeam: list[Character]) -> lis
         if (buff.buffType == StatTypes.BANGER
                 and buff.target != evanescia.role
                 and buff.name != "BangerStartBattle"
-                and buff.name != "ElationMCTalentSkillBanger"  # temporary equalisation, not Banger gained
                 and buff.turns <= 1):
 
             # Skip if already flagged to avoid double-processing
@@ -1136,6 +1135,8 @@ def addSummons(playerTeam: list[Character]) -> list:
             souldragon = Souldragon(char.targetRole, Role.SOULDRAGON, char)
             char.souldragon = souldragon
             summons.append(souldragon)
+        elif char.name == "Ellen":
+            summons.append(Sharkboo(char.role, Role.SHARKBOO))
         elif char.name in charToTurnName:
             if not ahaAdded:
                 elationTeam = [(c.role, charToTurnName[c.name]) for c in
@@ -1180,6 +1181,17 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
     Scaling_Multiplier = 0
     OGH_Multiplier = 0
     newDebuff, newDelay = [], []
+    # The part of this turn's DMG that is True DMG through a TRUEDAMAGE buff (e.g. Mem's Support): those buffs are modelled as a multiplier on
+    # the hit, so the True share of a hit is dmg x (1 - 1/mul). Only tracked when Tribbie / Astra Yao is on the team (their E1 ignores True DMG).
+    trueDmg = 0.0
+    trackTrue = inTeam(playerTeam, "Tribbie") or inTeam(playerTeam, "AstraYao")
+
+    def trackTrueDMG(dmg: float, currEnemy: Enemy, currTurn: Turn):
+        nonlocal trueDmg
+        if trackTrue:
+            mul = getTRUEDAMAGE(char, currEnemy, buffList, debuffList, currTurn)
+            if mul > 1.0:
+                trueDmg += dmg * (1.0 - 1.0 / mul)
 
     def processEnemy(currTurn: Turn, currEnemy: Enemy, breakUnits: float, percentMultiplier: float, charCR=0.0, charCD=0.0) -> tuple[list[Debuff], list[Delay]]:
         nonlocal turnDmg, wbDmg, anyBroken, ElationturnDmg, numKills
@@ -1242,6 +1254,7 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
         else:
             hitDmg = expectedDMG(effectiveBase * charDMG * percentMultiplier * enemyMul, charCR, charCD)
             turnDmg += hitDmg
+        trackTrueDMG(hitDmg, currEnemy, currTurn)
 
         # Apply damage to enemy HP and handle kill
         if currEnemy.takeHit(hitDmg):
@@ -1275,6 +1288,7 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
             enemyBreakMul = getMulENEMY(char, currEnemy, buffList, debuffList, Turn(char.name, char.role, currEnemy.enemyID, Targeting.NA, [AtkType.BRK], [char.element], [0, 0], [0, 0], 0, char.scaling, 0, "PlaceholderTurn"))
             brkMul = getMulBrkDMG(char, currEnemy, buffList, debuffList, currTurn)
             wbDmg += eleDct[ele.value] * wbMultiplier * currEnemy.maxToughnessMul * charBE * enemyBreakMul * brkMul
+            trackTrueDMG(eleDct[ele.value] * wbMultiplier * currEnemy.maxToughnessMul * charBE * enemyBreakMul * brkMul, currEnemy, currTurn)
             newDelays.extend(wbDelay(ele, charBE, currEnemy))
             newDebuff.append(wbDebuff(ele, char.role, charBE, currEnemy))
         return newDebuffs, newDelays
@@ -1289,11 +1303,13 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
         if breakType == "BREAK": # should only appear when enemies are broken
             breakDMG = eleMul * wbMultiplier * currEnemy.maxToughnessMul * charBE * brkMul * percentMultiplier * enemyMul
             turnDmg += breakDMG
+            trackTrueDMG(breakDMG, currEnemy, currTurn)
         elif breakType == "SUPER": # superbreak logic
             sbrkMul = getMulSuperBrkDMG(char, currEnemy, buffList, debuffList, currTurn) # should only be affected by HMC A2 trace for now
             charWBE = getMulWBE(char, currEnemy, buffList, debuffList, currTurn)
             tempDmg = wbMultiplier * percentMultiplier * (breakUnits / 10 * charWBE) * brkMul * sbrkMul * charBE * enemyMul
             turnDmg += tempDmg
+            trackTrueDMG(tempDmg, currEnemy, currTurn)
             # print(f"{turn.moveName} | WBMUL: {wbMultiplier:.3f} | SBScg: {percentMultiplier} | ToughnessRed: {breakUnits / 10 * charWBE:.3f} | BrkMul: {brkMul:.3f} | SBrkMul: {sbrkMul:.3f} | CharBE: {charBE:.3f} | EnemyMul: {enemyMul:.3f} | DMG: {tempDmg:.3f}" )
         return
 
@@ -1321,6 +1337,22 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
         trueTotal = turn.dmgSplit[0] * getattr(char, "recordedDMG", 0.0)
         if enemyTeam and trueTotal > 0:
             enemy = max(enemyTeam, key=lambda e: e.currHP)
+            enemiesHit.append(enemy)
+            turnDmg += trueTotal
+            logger.warning(f"    TRUE   - {char.name} dealt {trueTotal:.3f} True DMG to Enemy {enemy.enemyID}")
+            if enemy.takeHit(trueTotal):
+                numKills += 1
+                logger.warning(f"    KILL   - {char.name} killed {enemy.name} (overkill: {enemy.overkillDMG:.1f})")
+                killEnergy = KILL_ENERGY.get(enemy.enemyType, 0)
+                if killEnergy > 0:
+                    giveEnergy(char, killEnergy, playerTeam)
+                enemy.respawn()
+    elif turn.moveName in ("TribbieE1TrueDMG", "AstraYaoE1TrueDMG"):
+        # E1 of Tribbie / Astra Yao: dmgSplit[0] IS the True DMG (24% of the ally DMG that was just dealt, worked out by the character, ignores
+        # every multiplier). It hits turn.targetID = the highest-HP enemy that DMG hit (highest HP now if no target is given).
+        trueTotal = turn.dmgSplit[0]
+        if enemyTeam and trueTotal > 0:
+            enemy = enemyTeam[turn.targetID] if turn.targetID != -1 else max(enemyTeam, key=lambda e: e.currHP)
             enemiesHit.append(enemy)
             turnDmg += trueTotal
             logger.warning(f"    TRUE   - {char.name} dealt {trueTotal:.3f} True DMG to Enemy {enemy.enemyID}")
@@ -1471,6 +1503,7 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
 
     res = Result(turn.charName, turn.charRole, turn.atkType, turn.element, anyBroken, turnDmg, ElationturnDmg, wbDmg, Total_HPGain, Total_HPLoss, turn.errGain * charERR, turn.moveName, enemiesHit, preHitStatus)
     res.numKills = numKills
+    res.TrueDmg = trueDmg
     return res, newDebuff, newDelay
 
 
@@ -1596,9 +1629,6 @@ def handleBangerConversions(buffList: list[Buff], playerTeam: list[Character]) -
     for buff in buffList:
         # Only process Banger buffs that are NOT for Evanescia herself
         if buff.buffType == StatTypes.BANGER and buff.target != evanescia.role and buff.name != "BangerStartBattle":
-            # ElationMC's Talent only equalises her Banger with the highest ally for one hit, it is not Banger gained.
-            if buff.name == "ElationMCTalentSkillBanger":
-                continue
             if getattr(buff, 'bangerConverted', False):
                 continue
 
@@ -1644,7 +1674,6 @@ def handleBangerExpiry(buffList: list[Buff], playerTeam: list[Character]) -> lis
         if (buff.buffType == StatTypes.BANGER
                 and buff.target != evanescia.role
                 and buff.name != "BangerStartBattle"
-                and buff.name != "ElationMCTalentSkillBanger"  # temporary equalisation, not Banger gained
                 and buff.turns <= 1):
 
             # Skip if already flagged to avoid double-processing
@@ -1794,8 +1823,11 @@ def handleSpec(specStr, unit, playerTeam, summons, enemyTeam, buffList, debuffLi
 
             case "Ashveil":
                 LowestEnemyHPID = min(enemyTeam, key=lambda e: e.currHP).enemyID
-
                 return Special(name=specStr, attr1=LowestEnemyHPID, enemies=gauge)
+
+            case "AstraYao":
+                atk = getBaseValue(specChar, buffList, placeHolderTurn)
+                return Special(name=specStr, attr1=atk, enemies=gauge)
 
             case "Aventurine":
                 avenDef = getBaseValue(specChar, buffList, placeHolderTurn)

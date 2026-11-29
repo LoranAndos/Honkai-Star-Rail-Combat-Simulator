@@ -3,7 +3,6 @@ import logging
 from Buff import *
 from Character import Character
 from Delay_Text import *
-
 from Delay_Text import Advance
 from Healing import Healing
 from Lightcones.Abundance.PostOpConversation import PostOpConversation

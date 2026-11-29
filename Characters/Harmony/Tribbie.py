@@ -38,6 +38,10 @@ class Tribbie(Character):
     TeamHp = 0
     UltIsActive = False
     TriggerCount = 0
+    E1_TRUE_MUL = 0.24
+
+    E1_IGNORED_MOVES = {"TribbieE1TrueDMG", "AeonAhaELATrueDMG", "SongbirdsE1TrueDMG", "SilverWolf999BigFlippingSword"}
+    OWN_BONUS_MOVES = {"TribbieAdditionalDamage", "TribbieE1TrueDMG"}
     # Relic Settings
 
     def __init__(self, pos: int, role: Role, defaultTarget: int = -1, lc = None, r1 = None, r2 = None, pl = None, subs = None, eidolon = 6, targetPrio = Priority.BROKEN, rotation = None) -> None:
@@ -63,6 +67,37 @@ class Tribbie(Character):
         if self.eidolon >= 6:
             bl.append(Buff("TribbieE6FuaDamageBoost", StatTypes.DMG_PERCENT, 7.29, self.role, [AtkType.FUA],1,1,Role.SELF,TickDown.PERM))
         return bl, dbl, al, dl, hl, sl
+
+    @staticmethod
+    def _mergeActions(dst: tuple, src: tuple) -> tuple:
+        for d, s in zip(dst, src):
+            d.extend(s)
+        return dst
+
+    def _isAttack(self, turn: Turn) -> bool:
+        return (turn.moveName not in bonusDMG and turn.moveName not in self.OWN_BONUS_MOVES
+                and turn.moveName not in self.E1_IGNORED_MOVES)
+
+    def _zoneTurns(self, turn: Turn, result: Result) -> list:
+        tl = []
+        if not self.UltIsActive or not result.enemiesHit or result.TotalDamage <= 0:
+            return tl
+        target = max(result.enemiesHit, key=lambda e: e.currHP)
+        if self._isAttack(turn):
+            e3AdditionalMulti = 0.132 if self.eidolon >= 3 else 0.12
+            instances = len(result.enemiesHit) + (1 if self.eidolon >= 2 else 0)
+            tl.append(Turn(self.name, self.role, target.enemyID, Targeting.SINGLE, [AtkType.ADD], [self.element],
+                           [e3AdditionalMulti * instances * self.E2AddMultiplier, 0], [0, 0], 0, self.scaling, 0,
+                           "TribbieAdditionalDamage"))
+            logger.debug(f"Tribbie Zone: {instances} Additional DMG instance(s) on Enemy {target.enemyID} (highest HP among the hit)")
+        if self.eidolon >= 1 and turn.moveName not in self.E1_IGNORED_MOVES:
+            nonTrueDMG = result.TotalDamage - getattr(result, "trueDMG", 0.0)     # True DMG inside the hit does not count
+            if nonTrueDMG > 0:
+                trueDMG = self.E1_TRUE_MUL * nonTrueDMG
+                tl.append(Turn(self.name, self.role, target.enemyID, Targeting.SINGLE, [AtkType.ADD], [self.element],
+                               [trueDMG, 0], [0, 0], 0, self.scaling, 0, "TribbieE1TrueDMG"))
+                logger.debug(f"Tribbie E1: {trueDMG:.1f} True DMG ({self.E1_TRUE_MUL:.0%} of {turn.moveName}'s {nonTrueDMG:.1f} non-True DMG) on Enemy {target.enemyID}")
+        return tl
 
     def useBsc(self, enemyID=-1):
         bl, dbl, al, dl, tl, hl, sl = super().useBsc(enemyID)
@@ -91,51 +126,35 @@ class Tribbie(Character):
                      [e5MultUltimate], [20,0], 5, self.scaling, 0, "TribbieUlt"))
         bl.append(Buff("TribbieUltVuln",StatTypes.VULN,e5VulnUltimate,Role.ALL,[AtkType.ALL],3,1,self.role,TickDown.START))
         dbl.append(Debuff("TribbieUltVulnPlaceHolderDebuff", self.role, StatTypes.VULN, 0, Role.ALL, [AtkType.ALL], 4))
-        if self.eidolon >= 1:
-            bl.append(Buff("TribbieTrueDmg",StatTypes.TRUEDAMAGE,0.24,Role.ALL,[AtkType.ALL],3,1,self.role,TickDown.START))
         if self.eidolon == 6:
-            return self.useFua(-1)
+            self._mergeActions((bl, dbl, al, dl, tl, hl, sl), self.useFua(-1))
         return bl, dbl, al, dl, tl, hl, sl
 
     def allyTurn(self, turn: Turn, result: Result):
         bl, dbl, al, dl, tl, hl, sl = super().allyTurn(turn, result)
-        e3AdditionalMulti = 0.132 if self.eidolon >= 3 else 0.12
 
-        if (turn.moveName not in bonusDMG) and result.enemiesHit and self.eidolon < 2 and result.TotalDamage > 0 and self.UltIsActive == True:
-            tl.append(Turn(self.name,self.role, self.bestEnemy(enemyID=-1),Targeting.SINGLE,[AtkType.ADD],[self.element],
-                           [e3AdditionalMulti*len(result.enemiesHit),0],[0,0],0,self.scaling,0,"TribbieAdditionalDamage"))
-            #Change target to enemy with highest hp once hp for enemies and them taking damage has been coded
-        if (turn.moveName not in bonusDMG) and result.enemiesHit and result.TotalDamage > 0:
+        tl.extend(self._zoneTurns(turn, result))      # Zone Additional DMG (highest-HP hit enemy) + E1 True DMG hit
+
+        if self._isAttack(turn) and result.enemiesHit and result.TotalDamage > 0:
             bl.append(Buff(f"TribbieTrace1Energy{self.TriggerCount}", StatTypes.ERR_T, 1.5*len(result.enemiesHit), self.role, [AtkType.ALL], 1, 100, self.role, TickDown.START))
             self.TriggerCount += 1
 
-        if (turn.moveName not in bonusDMG) and result.enemiesHit and self.eidolon >= 2 and result.TotalDamage > 0 and self.UltIsActive == True:
-            tl.append(Turn(self.name,self.role, self.bestEnemy(enemyID=-1),Targeting.SINGLE,[AtkType.ADD],[self.element],
-                           [e3AdditionalMulti*(len(result.enemiesHit)+1)*self.E2AddMultiplier,0],[0,0],0,self.scaling,0,"TribbieAdditionalDamage"))
-            #Change target to enemy with highest hp once hp for enemies and them taking damage has been coded
-
         if result.turnName in UltimateList and (result.charName in self.CharacterList):
             self.CharacterList.remove(result.charName)
-            return self.useFua(-1)
+            # the Follow-up ATK comes on top of the Zone hits of that Ultimate (they used to be dropped here)
+            self._mergeActions((bl, dbl, al, dl, tl, hl, sl), self.useFua(-1))
 
         return bl, dbl, al, dl, tl, hl, sl
 
     def ownTurn(self, turn: Turn, result: Result):
         bl, dbl, al, dl, tl, hl, sl = super().ownTurn(turn, result)
-        e3AdditionalMulti = 0.132 if self.eidolon >= 3 else 0.12
-        if (turn.moveName not in bonusDMG) and result.enemiesHit and self.eidolon < 2 and result.TotalDamage > 0 and self.UltIsActive == True:
-            tl.append(Turn(self.name, self.role, self.bestEnemy(enemyID=-1), Targeting.SINGLE, [AtkType.ADD], [self.element],
-                     [e3AdditionalMulti * len(result.enemiesHit),0], [0, 0], 0, self.scaling, 0,
-                     "TribbieAdditionalDamage"))
-            # Change target to enemy with highest hp once hp for enemies and them taking damage has been coded
-        if (turn.moveName not in bonusDMG) and result.enemiesHit and result.TotalDamage > 0:
+
+        tl.extend(self._zoneTurns(turn, result))      # Zone Additional DMG (highest-HP hit enemy) + E1 True DMG hit
+
+        if self._isAttack(turn) and result.enemiesHit and result.TotalDamage > 0:
             bl.append(Buff(f"TribbieTrace1Energy{self.TriggerCount}", StatTypes.ERR_T, 1.5 * len(result.enemiesHit), self.role))
             self.TriggerCount += 1
 
-        if (turn.moveName not in bonusDMG) and result.enemiesHit and self.eidolon >= 2 and result.TotalDamage > 0 and self.UltIsActive == True:
-            tl.append(Turn(self.name,self.role, self.bestEnemy(enemyID=-1),Targeting.SINGLE,[AtkType.ADD],[self.element],
-                           [e3AdditionalMulti*(len(result.enemiesHit)+1)*self.E2AddMultiplier,0],[0,0],0,self.scaling,0,"TribbieAdditionalDamage"))
-            #Change target to enemy with highest hp once hp for enemies and them taking damage has been coded
         bl.append(Buff("TribbieTrace2HP",StatTypes.HP,0.09*self.TeamHp,self.role,[AtkType.ALL],1,1,self.role,TickDown.START))
         return bl, dbl, al, dl, tl, hl, sl
 
