@@ -85,6 +85,7 @@ class Sub:
         self.total = 0.0
         self.dmg = 0.0
         self.ela = 0.0
+        self.true = 0.0                 # True DMG (TRUEMG in the RESULT line)
         self.wb = 0.0
         self.hit = []
         self.broken = []
@@ -110,7 +111,7 @@ class Sub:
 
     def absorb(self, other):
         self.count += other.count
-        for attr in ("total", "dmg", "ela", "wb", "heal", "hp_lost", "energy_gain", "sp_change"):
+        for attr in ("total", "dmg", "ela", "true", "wb", "heal", "hp_lost", "energy_gain", "sp_change"):
             setattr(self, attr, getattr(self, attr) + getattr(other, attr))
         for k, v in other.toughness.items():
             self.toughness[k] += v
@@ -462,13 +463,15 @@ def parse_log(path: str) -> Battle:
 
             if sub is not None and s.startswith("RESULT -"):
                 body = s[len("RESULT -"):]
-                for key, attr in (("TOTALDMG", "total"), ("DMG", "dmg"), ("ELADMG", "ela"), ("WB DMG", "wb"),
-                                  ("Amount HP Healed", "heal"), ("Amount HP Lost", "hp_lost")):
+                for key, attr in (("TOTALDMG", "total"), ("DMG", "dmg"), ("ELADMG", "ela"), ("TRUEMG", "true"),
+                                  ("WB DMG", "wb"), ("Amount HP Healed", "heal"), ("Amount HP Lost", "hp_lost")):
                     mm = re.search(rf"\| {re.escape(key)}: ({_NUM})", body)
                     if mm:
                         setattr(sub, attr, _num(mm.group(1)))
+                # TOTALDMG already contains True DMG (Result.TotalDamage = DMG + ELADMG + TRUEMG); logs written before
+                # TRUEMG existed simply have no such field, so `true` stays 0 and they render as before.
                 if "| TOTALDMG:" not in body:          # logs from before TOTALDMG existed
-                    sub.total = sub.dmg + sub.ela
+                    sub.total = sub.dmg + sub.ela + sub.true
                 mm = re.search(r"Enemies Hit: (\[.*?\])", body)
                 sub.hit = _list(mm.group(1)) if mm else []
                 mm = re.search(r"Enemies Broken: (\[.*?\])", body)
@@ -500,7 +503,7 @@ def parse_log(path: str) -> Battle:
                 ex.move = m.group(1) + re.sub(r"[^A-Za-z0-9]+", "", m.group(2))
                 ex.kind = "True DMG"
                 ex.target = m.group(4)
-                ex.total = ex.dmg = _num(m.group(3))
+                ex.total = ex.true = _num(m.group(3))
                 ex.hit = [int(m.group(4))]
                 ex.note = "True DMG, logged as its own line (no RESULT line)"
                 if cur_row is not None:
@@ -926,6 +929,8 @@ def _write_team_tab(ws, F, battle, title, team_name, index):
     H.add("HIT", "h_tough", "Toughness −", 10)
     H.add("DAMAGE", "h_dmg", "DMG", 13)
     H.add("DAMAGE", "h_ela", "Elation DMG", 13)
+    if any(s.true for row in battle.rows for s in row.subs):     # only battles that actually have True DMG get the column
+        H.add("DAMAGE", "h_true", "True DMG", 13)
     H.add("DAMAGE", "h_wb", "Break DMG", 11)
     H.add("DAMAGE", "h_tot", "Hit total", 13)
     for key, label in MODIFIER_COLUMNS:
@@ -1233,6 +1238,8 @@ def _write_team_tab(ws, F, battle, title, team_name, index):
             else:
                 g.put(hit_r, H.index["h_dmg"], s.dmg or None, **{**hb2, "num_format": "#,##0"})
                 g.put(hit_r, H.index["h_ela"], s.ela or None, **{**hb2, "num_format": "#,##0"})
+                if "h_true" in H.index:
+                    g.put(hit_r, H.index["h_true"], s.true or None, **{**hb2, "num_format": "#,##0"})
                 g.put(hit_r, H.index["h_wb"], s.wb or None, **{**hb2, "num_format": "#,##0"})
                 g.put(hit_r, H.index["h_tot"], (s.total + s.wb) or None, **{**hb2, "num_format": "#,##0", "bold": True})
                 sums = defaultdict(float)

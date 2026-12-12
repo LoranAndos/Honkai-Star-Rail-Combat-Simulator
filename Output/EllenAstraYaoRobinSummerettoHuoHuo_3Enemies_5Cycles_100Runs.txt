@@ -1,0 +1,116 @@
+Simulation Results - 100 runs
+================================================================================
+
+Run    1: Team DPAV: 241927.179 | Ellen: 230829.750 | AstraYao: 7376.857 | RobinSummeretto: 0.000 | HuoHuo: 62.160 | SummerSongbirds: 3619.826
+Run    2: Team DPAV: 244092.603 | Ellen: 231506.683 | AstraYao: 8564.964 | RobinSummeretto: 0.000 | HuoHuo: 61.482 | SummerSongbirds: 3915.202
+Run    3: Team DPAV: 249304.786 | Ellen: 237062.629 | AstraYao: 8224.335 | RobinSummeretto: 0.000 | HuoHuo: 63.168 | SummerSongbirds: 3916.147
+Run    4: Team DPAV: 249304.786 | Ellen: 237062.629 | AstraYao: 8224.335 | RobinSummeretto: 0.000 | HuoHuo: 63.168 | SummerSongbirds: 3916.147
+Run    5: Team DPAV: 250458.147 | Ellen: 237677.106 | AstraYao: 8665.384 | RobinSummeretto: 0.000 | HuoHuo: 63.228 | SummerSongbirds: 4014.057
+Run    6: Team DPAV: 251461.072 | Ellen: 238570.562 | AstraYao: 8691.649 | RobinSummeretto: 0.000 | HuoHuo: 63.228 | SummerSongbirds: 4097.533
+Run    7: Team DPAV: 240299.107 | Ellen: 229256.837 | AstraYao: 7334.239 | RobinSummeretto: 0.000 | HuoHuo: 62.965 | SummerSongbirds: 3600.873
+Run    8: Team DPAV: 247351.654 | Ellen: 234961.149 | AstraYao: 8380.549 | RobinSummeretto: 0.000 | HuoHuo: 61.621 | SummerSongbirds: 3904.105
+Run    9: Team DPAV: 250100.684 | Ellen: 237932.512 | AstraYao: 8322.172 | RobinSummeretto: 0.000 | HuoHuo: 62.262 | SummerSongbirds: 3739.443
+Run   10: Team DPAV: 234568.277 | Ellen: 223386.048 | AstraYao: 7358.225 | RobinSummeretto: 0.000 | HuoHuo: 61.972 | SummerSongbirds: 3716.822
+Run   11: Team DPAV: 250464.540 | Ellen: 237775.564 | AstraYao: 8648.106 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 3933.700
+Run   12: Team DPAV: 245486.769 | Ellen: 234360.841 | AstraYao: 7438.617 | RobinSummeretto: 0.000 | HuoHuo: 61.906 | SummerSongbirds: 3580.765
+Run   13: Team DPAV: 244012.889 | Ellen: 232905.181 | AstraYao: 7436.117 | RobinSummeretto: 0.000 | HuoHuo: 61.906 | SummerSongbirds: 3564.635
+Run   14: Team DPAV: 252495.153 | Ellen: 239803.405 | AstraYao: 8581.740 | RobinSummeretto: 0.000 | HuoHuo: 63.213 | SummerSongbirds: 4008.792
+Run   15: Team DPAV: 257757.193 | Ellen: 245113.847 | AstraYao: 8620.999 | RobinSummeretto: 0.000 | HuoHuo: 62.872 | SummerSongbirds: 3915.202
+Run   16: Team DPAV: 230181.458 | Ellen: 218935.531 | AstraYao: 7525.030 | RobinSummeretto: 0.000 | HuoHuo: 62.698 | SummerSongbirds: 3613.782
+Run   17: Team DPAV: 251225.697 | Ellen: 238442.334 | AstraYao: 8640.261 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 4035.605
+Run   18: Team DPAV: 251395.344 | Ellen: 239048.012 | AstraYao: 8352.887 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3886.816
+Run   19: Team DPAV: 233427.831 | Ellen: 221108.276 | AstraYao: 8338.068 | RobinSummeretto: 0.000 | HuoHuo: 61.621 | SummerSongbirds: 3875.636
+Run   20: Team DPAV: 245007.616 | Ellen: 233698.965 | AstraYao: 7577.417 | RobinSummeretto: 0.000 | HuoHuo: 62.339 | SummerSongbirds: 3630.715
+Run   21: Team DPAV: 241481.178 | Ellen: 230285.170 | AstraYao: 7407.322 | RobinSummeretto: 0.000 | HuoHuo: 63.385 | SummerSongbirds: 3680.518
+Run   22: Team DPAV: 251289.759 | Ellen: 238755.370 | AstraYao: 8505.046 | RobinSummeretto: 0.000 | HuoHuo: 62.271 | SummerSongbirds: 3922.493
+Run   23: Team DPAV: 251380.357 | Ellen: 239034.373 | AstraYao: 8366.782 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3871.495
+Run   24: Team DPAV: 243864.159 | Ellen: 232627.799 | AstraYao: 7405.642 | RobinSummeretto: 0.000 | HuoHuo: 62.490 | SummerSongbirds: 3723.586
+Run   25: Team DPAV: 242690.982 | Ellen: 231384.853 | AstraYao: 7495.059 | RobinSummeretto: 0.000 | HuoHuo: 62.422 | SummerSongbirds: 3710.468
+Run   26: Team DPAV: 244920.002 | Ellen: 233441.093 | AstraYao: 7699.861 | RobinSummeretto: 0.000 | HuoHuo: 63.385 | SummerSongbirds: 3670.454
+Run   27: Team DPAV: 240045.251 | Ellen: 228838.255 | AstraYao: 7424.736 | RobinSummeretto: 0.000 | HuoHuo: 62.094 | SummerSongbirds: 3674.759
+Run   28: Team DPAV: 251613.781 | Ellen: 239204.138 | AstraYao: 8426.054 | RobinSummeretto: 0.000 | HuoHuo: 60.835 | SummerSongbirds: 3878.724
+Run   29: Team DPAV: 250474.096 | Ellen: 237686.063 | AstraYao: 8682.821 | RobinSummeretto: 0.000 | HuoHuo: 63.228 | SummerSongbirds: 4003.885
+Run   30: Team DPAV: 253500.580 | Ellen: 240862.691 | AstraYao: 8527.376 | RobinSummeretto: 0.000 | HuoHuo: 63.242 | SummerSongbirds: 4008.843
+Run   31: Team DPAV: 246588.889 | Ellen: 235278.203 | AstraYao: 7607.457 | RobinSummeretto: 0.000 | HuoHuo: 62.017 | SummerSongbirds: 3603.032
+Run   32: Team DPAV: 250179.346 | Ellen: 237508.389 | AstraYao: 8612.920 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 3950.216
+Run   33: Team DPAV: 251309.542 | Ellen: 238504.671 | AstraYao: 8659.033 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 4038.669
+Run   34: Team DPAV: 235535.668 | Ellen: 224375.608 | AstraYao: 7311.798 | RobinSummeretto: 0.000 | HuoHuo: 62.999 | SummerSongbirds: 3741.108
+Run   35: Team DPAV: 251329.889 | Ellen: 238746.187 | AstraYao: 8550.118 | RobinSummeretto: 0.000 | HuoHuo: 62.678 | SummerSongbirds: 3926.425
+Run   36: Team DPAV: 244076.116 | Ellen: 232968.775 | AstraYao: 7436.117 | RobinSummeretto: 0.000 | HuoHuo: 61.906 | SummerSongbirds: 3564.153
+Run   37: Team DPAV: 272002.887 | Ellen: 258820.647 | AstraYao: 9041.876 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 4032.542
+Run   38: Team DPAV: 240093.219 | Ellen: 228891.343 | AstraYao: 7488.052 | RobinSummeretto: 0.000 | HuoHuo: 63.272 | SummerSongbirds: 3605.997
+Run   39: Team DPAV: 250464.540 | Ellen: 237775.564 | AstraYao: 8648.106 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 3933.700
+Run   40: Team DPAV: 243136.179 | Ellen: 231794.432 | AstraYao: 7500.174 | RobinSummeretto: 0.000 | HuoHuo: 62.356 | SummerSongbirds: 3734.020
+Run   41: Team DPAV: 254674.519 | Ellen: 242233.441 | AstraYao: 8476.896 | RobinSummeretto: 0.000 | HuoHuo: 62.939 | SummerSongbirds: 3856.435
+Run   42: Team DPAV: 237659.310 | Ellen: 226520.701 | AstraYao: 7406.849 | RobinSummeretto: 0.000 | HuoHuo: 61.922 | SummerSongbirds: 3625.260
+Run   43: Team DPAV: 260618.682 | Ellen: 248030.102 | AstraYao: 8558.345 | RobinSummeretto: 0.000 | HuoHuo: 63.016 | SummerSongbirds: 3922.919
+Run   44: Team DPAV: 248802.354 | Ellen: 236184.791 | AstraYao: 8483.353 | RobinSummeretto: 0.000 | HuoHuo: 64.181 | SummerSongbirds: 4031.489
+Run   45: Team DPAV: 248267.681 | Ellen: 235856.169 | AstraYao: 8331.112 | RobinSummeretto: 0.000 | HuoHuo: 63.886 | SummerSongbirds: 3971.572
+Run   46: Team DPAV: 228752.470 | Ellen: 217609.049 | AstraYao: 7383.392 | RobinSummeretto: 0.000 | HuoHuo: 61.696 | SummerSongbirds: 3653.269
+Run   47: Team DPAV: 251658.957 | Ellen: 238972.613 | AstraYao: 8597.014 | RobinSummeretto: 0.000 | HuoHuo: 62.878 | SummerSongbirds: 3988.352
+Run   48: Team DPAV: 258041.988 | Ellen: 245454.267 | AstraYao: 8650.380 | RobinSummeretto: 0.000 | HuoHuo: 63.926 | SummerSongbirds: 3828.774
+Run   49: Team DPAV: 245858.953 | Ellen: 234654.823 | AstraYao: 7571.973 | RobinSummeretto: 0.000 | HuoHuo: 62.313 | SummerSongbirds: 3531.665
+Run   50: Team DPAV: 235268.116 | Ellen: 224188.787 | AstraYao: 7299.394 | RobinSummeretto: 0.000 | HuoHuo: 62.999 | SummerSongbirds: 3672.781
+Run   51: Team DPAV: 227359.001 | Ellen: 216222.195 | AstraYao: 7392.225 | RobinSummeretto: 0.000 | HuoHuo: 63.439 | SummerSongbirds: 3636.393
+Run   52: Team DPAV: 251613.781 | Ellen: 239204.138 | AstraYao: 8426.054 | RobinSummeretto: 0.000 | HuoHuo: 60.835 | SummerSongbirds: 3878.724
+Run   53: Team DPAV: 256636.787 | Ellen: 244068.327 | AstraYao: 8488.678 | RobinSummeretto: 0.000 | HuoHuo: 64.499 | SummerSongbirds: 3970.431
+Run   54: Team DPAV: 239372.270 | Ellen: 228292.232 | AstraYao: 7346.653 | RobinSummeretto: 0.000 | HuoHuo: 63.012 | SummerSongbirds: 3626.257
+Run   55: Team DPAV: 253301.237 | Ellen: 240692.772 | AstraYao: 8566.000 | RobinSummeretto: 0.000 | HuoHuo: 64.614 | SummerSongbirds: 3932.874
+Run   56: Team DPAV: 245074.270 | Ellen: 233735.067 | AstraYao: 7601.401 | RobinSummeretto: 0.000 | HuoHuo: 62.324 | SummerSongbirds: 3636.891
+Run   57: Team DPAV: 250052.408 | Ellen: 237381.202 | AstraYao: 8612.920 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 3950.699
+Run   58: Team DPAV: 259690.240 | Ellen: 247077.757 | AstraYao: 8499.143 | RobinSummeretto: 0.000 | HuoHuo: 62.812 | SummerSongbirds: 4006.256
+Run   59: Team DPAV: 241559.955 | Ellen: 230200.794 | AstraYao: 7570.331 | RobinSummeretto: 0.000 | HuoHuo: 63.385 | SummerSongbirds: 3680.518
+Run   60: Team DPAV: 233893.565 | Ellen: 222481.998 | AstraYao: 7698.416 | RobinSummeretto: 0.000 | HuoHuo: 52.981 | SummerSongbirds: 3622.011
+Run   61: Team DPAV: 245186.347 | Ellen: 234033.481 | AstraYao: 7486.835 | RobinSummeretto: 0.000 | HuoHuo: 62.116 | SummerSongbirds: 3559.274
+Run   62: Team DPAV: 239334.778 | Ellen: 228257.370 | AstraYao: 7368.842 | RobinSummeretto: 0.000 | HuoHuo: 63.012 | SummerSongbirds: 3600.873
+Run   63: Team DPAV: 250539.524 | Ellen: 238372.359 | AstraYao: 8221.075 | RobinSummeretto: 0.000 | HuoHuo: 63.641 | SummerSongbirds: 3838.192
+Run   64: Team DPAV: 241481.178 | Ellen: 230285.170 | AstraYao: 7407.322 | RobinSummeretto: 0.000 | HuoHuo: 63.385 | SummerSongbirds: 3680.518
+Run   65: Team DPAV: 250279.920 | Ellen: 237874.092 | AstraYao: 8411.749 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3886.333
+Run   66: Team DPAV: 248718.466 | Ellen: 236130.738 | AstraYao: 8531.981 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3948.565
+Run   67: Team DPAV: 252083.331 | Ellen: 239860.465 | AstraYao: 8251.431 | RobinSummeretto: 0.000 | HuoHuo: 62.821 | SummerSongbirds: 3864.099
+Run   68: Team DPAV: 250179.346 | Ellen: 237508.389 | AstraYao: 8612.920 | RobinSummeretto: 0.000 | HuoHuo: 63.015 | SummerSongbirds: 3950.216
+Run   69: Team DPAV: 219688.063 | Ellen: 208975.186 | AstraYao: 7073.613 | RobinSummeretto: 0.000 | HuoHuo: 62.607 | SummerSongbirds: 3532.170
+Run   70: Team DPAV: 254230.152 | Ellen: 241792.746 | AstraYao: 8375.442 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3954.258
+Run   71: Team DPAV: 245835.455 | Ellen: 234544.949 | AstraYao: 7577.180 | RobinSummeretto: 0.000 | HuoHuo: 62.002 | SummerSongbirds: 3613.145
+Run   72: Team DPAV: 224531.334 | Ellen: 213448.026 | AstraYao: 7362.267 | RobinSummeretto: 0.000 | HuoHuo: 62.698 | SummerSongbirds: 3613.782
+Run   73: Team DPAV: 252624.298 | Ellen: 240228.854 | AstraYao: 8428.583 | RobinSummeretto: 0.000 | HuoHuo: 62.608 | SummerSongbirds: 3860.222
+Run   74: Team DPAV: 249576.062 | Ellen: 237044.600 | AstraYao: 8451.062 | RobinSummeretto: 0.000 | HuoHuo: 63.886 | SummerSongbirds: 3971.572
+Run   75: Team DPAV: 251759.297 | Ellen: 239235.095 | AstraYao: 8532.709 | RobinSummeretto: 0.000 | HuoHuo: 62.893 | SummerSongbirds: 3883.750
+Run   76: Team DPAV: 244076.116 | Ellen: 232968.775 | AstraYao: 7436.117 | RobinSummeretto: 0.000 | HuoHuo: 61.906 | SummerSongbirds: 3564.153
+Run   77: Team DPAV: 249565.793 | Ellen: 237049.671 | AstraYao: 8443.511 | RobinSummeretto: 0.000 | HuoHuo: 63.886 | SummerSongbirds: 3964.196
+Run   78: Team DPAV: 246630.010 | Ellen: 235530.423 | AstraYao: 7401.968 | RobinSummeretto: 0.000 | HuoHuo: 62.116 | SummerSongbirds: 3590.861
+Run   79: Team DPAV: 257770.586 | Ellen: 245439.266 | AstraYao: 8261.395 | RobinSummeretto: 0.000 | HuoHuo: 62.761 | SummerSongbirds: 3962.647
+Run   80: Team DPAV: 248802.354 | Ellen: 236184.791 | AstraYao: 8483.353 | RobinSummeretto: 0.000 | HuoHuo: 64.181 | SummerSongbirds: 4031.489
+Run   81: Team DPAV: 244749.667 | Ellen: 232393.211 | AstraYao: 8402.660 | RobinSummeretto: 0.000 | HuoHuo: 60.835 | SummerSongbirds: 3848.931
+Run   82: Team DPAV: 251078.013 | Ellen: 238649.840 | AstraYao: 8370.059 | RobinSummeretto: 0.000 | HuoHuo: 62.264 | SummerSongbirds: 3951.208
+Run   83: Team DPAV: 259592.463 | Ellen: 246994.009 | AstraYao: 8450.038 | RobinSummeretto: 0.000 | HuoHuo: 62.857 | SummerSongbirds: 4041.440
+Run   84: Team DPAV: 257443.441 | Ellen: 244810.507 | AstraYao: 8611.978 | RobinSummeretto: 0.000 | HuoHuo: 61.482 | SummerSongbirds: 3915.202
+Run   85: Team DPAV: 259688.347 | Ellen: 247077.757 | AstraYao: 8497.250 | RobinSummeretto: 0.000 | HuoHuo: 62.812 | SummerSongbirds: 4006.256
+Run   86: Team DPAV: 245730.635 | Ellen: 233313.844 | AstraYao: 8292.234 | RobinSummeretto: 0.000 | HuoHuo: 64.152 | SummerSongbirds: 4022.225
+Run   87: Team DPAV: 217750.341 | Ellen: 207038.456 | AstraYao: 6967.531 | RobinSummeretto: 0.000 | HuoHuo: 62.989 | SummerSongbirds: 3636.876
+Run   88: Team DPAV: 256042.135 | Ellen: 243623.762 | AstraYao: 8433.048 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3877.579
+Run   89: Team DPAV: 259688.347 | Ellen: 247077.757 | AstraYao: 8497.250 | RobinSummeretto: 0.000 | HuoHuo: 62.812 | SummerSongbirds: 4006.256
+Run   90: Team DPAV: 245486.769 | Ellen: 234360.841 | AstraYao: 7438.617 | RobinSummeretto: 0.000 | HuoHuo: 61.906 | SummerSongbirds: 3580.765
+Run   91: Team DPAV: 259563.302 | Ellen: 246950.570 | AstraYao: 8499.143 | RobinSummeretto: 0.000 | HuoHuo: 62.812 | SummerSongbirds: 4006.739
+Run   92: Team DPAV: 224070.742 | Ellen: 213080.311 | AstraYao: 7255.988 | RobinSummeretto: 0.000 | HuoHuo: 60.968 | SummerSongbirds: 3628.981
+Run   93: Team DPAV: 247160.802 | Ellen: 235668.961 | AstraYao: 7683.331 | RobinSummeretto: 0.000 | HuoHuo: 62.479 | SummerSongbirds: 3707.946
+Run   94: Team DPAV: 246976.614 | Ellen: 234494.254 | AstraYao: 8406.009 | RobinSummeretto: 0.000 | HuoHuo: 62.871 | SummerSongbirds: 3968.743
+Run   95: Team DPAV: 241839.432 | Ellen: 230546.535 | AstraYao: 7512.325 | RobinSummeretto: 0.000 | HuoHuo: 63.304 | SummerSongbirds: 3672.627
+Run   96: Team DPAV: 257426.563 | Ellen: 244786.325 | AstraYao: 8617.891 | RobinSummeretto: 0.000 | HuoHuo: 62.872 | SummerSongbirds: 3915.202
+Run   97: Team DPAV: 250573.549 | Ellen: 238335.243 | AstraYao: 8247.031 | RobinSummeretto: 0.000 | HuoHuo: 60.955 | SummerSongbirds: 3885.826
+Run   98: Team DPAV: 250320.230 | Ellen: 237971.148 | AstraYao: 8355.003 | RobinSummeretto: 0.000 | HuoHuo: 63.027 | SummerSongbirds: 3886.333
+Run   99: Team DPAV: 245866.035 | Ellen: 233400.583 | AstraYao: 8331.270 | RobinSummeretto: 0.000 | HuoHuo: 64.152 | SummerSongbirds: 4031.489
+Run  100: Team DPAV: 250458.147 | Ellen: 237677.106 | AstraYao: 8665.384 | RobinSummeretto: 0.000 | HuoHuo: 63.228 | SummerSongbirds: 4014.057
+
+================================================================================
+AVERAGES
+================================================================================
+Average Team DPAV: 246988.537
+Average Ellen DPAV: 234982.982 Percentage: 95.139%
+Average AstraYao DPAV: 8077.122 Percentage: 3.270%
+Average RobinSummeretto DPAV: 0.000 Percentage: 0.000%
+Average HuoHuo DPAV: 62.656 Percentage: 0.025%
+Average SummerSongbirds DPAV: 3822.595 Percentage: 1.548%
+
+Min Team DPAV: 217750.341
+Max Team DPAV: 272002.887

@@ -8,6 +8,7 @@ from Characters.Abundance.Lingsha import Lingsha
 from Characters.Preservation.DanHengPermansorTerrae import DangHengPermansorTerrae
 from Characters.Destruction.Saber import Saber
 from Characters.Destruction.Gilgamesh import Gilgamesh
+from Characters.Destruction.Ellen import Ellen
 from Characters.Elation.Yao_Guang import YaoGuang
 from Characters.Elation.ElationMC import ElationMC
 from Characters.Elation.Evanescia import Evanescia
@@ -24,9 +25,12 @@ from Characters.Erudition.RinTohsaka import RinTohsaka
 from Characters.Harmony.Sparkle import Sparkle
 from Characters.Harmony.Tribbie import Tribbie
 from Characters.Harmony.Robin import Robin
+from Characters.Harmony.AstraYao import AstraYao
 from Characters.Nihility.Cipher import Cipher
 from Characters.Nihility.MortenaxBlade import MortenaxBlade
 from Characters.Nihility.Welt import Welt
+from Characters.Remembrance.RobinSummeretto import RobinSummeretto
+from Memosprites.SummerSongbirds import SummerSongbirds
 from MainFunctions import *
 from Enemy import *
 from Enemy import FINITE_ENEMY_HP, KILL_ENERGY
@@ -35,7 +39,7 @@ cycles = 5  # comment out this line if running the simulator from an external sc
 log = True
 manual = False
 
-EnemyElement = Element.IMAGINARY
+EnemyElement = Element.ICE
 FiveEnemyModule = EnemyModule(5, [95, 95, 95, 95, 95], [EnemyType.ADD, EnemyType.ELITE, EnemyType.BOSS, EnemyType.ADD, EnemyType.ADD], [110, 130, 158.4, 110, 110], [20, 100, 160, 20, 20], atkRatio, [EnemyElement], [1]) # 5 enemyModule
 ThreeEnemyModule = EnemyModule(3, [95, 95, 95], [EnemyType.ELITE, EnemyType.BOSS, EnemyType.ELITE], [130, 158.4, 130], [100, 160, 100], atkRatio, [EnemyElement], [1]) # 3 enemyModule
 TwoEnemyModule = EnemyModule(2, [95, 95], [EnemyType.ELITE, EnemyType.BOSS], [130, 158.4], [100, 160], atkRatio, [EnemyElement], [1]) # 2 enemyModule
@@ -77,11 +81,26 @@ def _openRunLog(path: str, level: int) -> None:
     root.addHandler(handler)
     root.setLevel(level)
 
+AUTO_MEMOSPRITES = {"RobinSummeretto": SummerSongbirds}
+
+
+def attachMemosprites(playerTeam: list) -> list:
+    for master in [c for c in playerTeam if c.name in AUTO_MEMOSPRITES]:
+        spriteClass = AUTO_MEMOSPRITES[master.name]
+        if any(c.name == spriteClass.name for c in playerTeam):  # already passed in through extraChars
+            continue
+        usedRoles = {c.role for c in playerTeam}
+        role = next(r for r in (Role.MEMO1, Role.MEMO2, Role.MEMO3, Role.MEMO4) if r not in usedRoles)
+        playerTeam.append(spriteClass(len(playerTeam), role, master.defaultTarget, eidolon=master.eidolon, targetPrio=Priority.DEFAULT))
+    return playerTeam
+
 
 # noinspection PyUnboundLocalVariable,PyUnusedLocal
 def startSimulator(cycleLimit=5, s1: Character = None, s2: Character = None, s3: Character = None, s4: Character = None,
                    outputLog: bool = False, enemyModule=None, manualMode=False, resultEnemies: list = None,
-                   extraChars: list = None, logPath: str = None) -> str:
+                   extraChars: list = None, logPath: str = None, resultTeam: list = None) -> str:
+    # resultTeam: pass an empty list to get the units that really fought back, i.e. the team INCLUDING the automatically added memosprites
+    # (use it to read per-character damage, see the multi run below).
     # logPath: where to write the log when outputLog is True (default: Output/<team>_<enemies>_<cycles>.log
     # next to this file). TeamCalcs passes a unique path per team so that logs never overwrite each other.
     # =============== SETTINGS ===============
@@ -124,18 +143,19 @@ def startSimulator(cycleLimit=5, s1: Character = None, s2: Character = None, s3:
     # Logging Config
 
     if all([a is None for a in [s1, s2, s3, s4]]):
-        slot1 = SilverWolf999(0, Role.DPS, 1, eidolon=2, targetPrio=Priority.DEFAULT)
-        slot2 = YaoGuang(1, Role.SUP1, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-        slot3 = Sparxie(2, Role.SUP2, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-        slot4 = Pearl(3, Role.SUS, 1, eidolon=2, targetPrio=Priority.DEFAULT)
+        slot1 = Ellen(0, Role.DPS, 1, eidolon=2, targetPrio=Priority.DEFAULT)
+        slot2 = AstraYao(1, Role.SUP1, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+        slot3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+        slot4 = HuoHuo(3, Role.SUS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
     if not s1:
         playerTeam = [slot1, slot2, slot3, slot4]
     else:
         playerTeam = [s1, s2, s3, s4]
     # Memosprites are separate units: a full team (4 characters + their memosprites) needs more than 4 entries.
-    # Pass them (in action-order position, memomaster first) through extraChars.
+    # They are added automatically (see AUTO_MEMOSPRITES); extraChars is only needed for a memosprite with non-default settings.
     if extraChars:
         playerTeam = playerTeam + [c for c in extraChars if c is not None]
+    attachMemosprites(playerTeam)
 
     if outputLog:
         if logPath is None:
@@ -601,6 +621,8 @@ def startSimulator(cycleLimit=5, s1: Character = None, s2: Character = None, s3:
 
     if resultEnemies is not None:
         resultEnemies.extend(eTeam)
+    if resultTeam is not None:
+        resultTeam.extend(playerTeam)
 
     _closeRunLog()  # flush + release the per-run log file
 
@@ -614,7 +636,7 @@ if __name__ == "__main__":
     import os
 
     # =============== TOGGLE ===============
-    multiRun = True # Set to True for multiple runs, False for single run
+    multiRun = True  # Set to True for multiple runs, False for single run
     numRuns = 100    # Number of runs (only used when multiRun = True)
     # =============== END TOGGLE ===============
 
@@ -646,10 +668,10 @@ if __name__ == "__main__":
 
         # Build filename matching log format. So basically change both characters here and next instance, but only
         # next instance of characters matters for the result.
-        slot1 = SilverWolf999(0, Role.DPS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-        slot2 = Sparxie(1, Role.SUP1, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-        slot3 = AeonAha(2, Role.SUP2, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-        slot4 = Pearl(3, Role.SUS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+        slot1 = Ellen(0, Role.DPS, 1, eidolon=6, targetPrio=Priority.DEFAULT)
+        slot2 = AstraYao(1, Role.SUP1, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+        slot3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+        slot4 = HuoHuo(3, Role.SUS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
         teamInfo = "".join([slot1.name, slot2.name, slot3.name, slot4.name])
         enemyInfo = f"_{enemyModule.numEnemies}Enemies_{cycles}Cycles"
         outputFile = f"Output/{teamInfo}{enemyInfo}_{numRuns}Runs.txt"
@@ -665,15 +687,17 @@ if __name__ == "__main__":
             f.write("=" * 80 + "\n\n")
 
             for i in range(numRuns):
-                slot1 = SilverWolf999(0, Role.DPS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-                slot2 = Sparxie(1, Role.SUP1, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-                slot3 = AeonAha(2, Role.SUP2, 1, eidolon=0, targetPrio=Priority.DEFAULT)
-                slot4 = Pearl(3, Role.SUS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+                slot1 = Ellen(0, Role.DPS, 1, eidolon=6, targetPrio=Priority.DEFAULT)
+                slot2 = AstraYao(1, Role.SUP1, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+                slot3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+                slot4 = HuoHuo(3, Role.SUS, 1, eidolon=0, targetPrio=Priority.DEFAULT)
+                resultTeam = []
                 result = startSimulator(
                     cycleLimit=cycles,
                     s1=slot1, s2=slot2, s3=slot3, s4=slot4,
                     outputLog=False,
-                    enemyModule=enemyModule
+                    enemyModule=enemyModule,
+                    resultTeam=resultTeam
                 )
 
                 # Parse team DPAV from result string
@@ -681,7 +705,7 @@ if __name__ == "__main__":
                 teamDPAVList.append(dpav)
 
                 # Get per-character DPAV
-                team = [slot1, slot2, slot3, slot4]
+                team = resultTeam
                 k = 0
                 runLine = f"Run {i+1:>4}: Team DPAV: {dpav:.3f}"
                 for char in team:

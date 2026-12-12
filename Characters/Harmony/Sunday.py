@@ -38,6 +38,7 @@ class Sunday(Character):
     targetCR = None
     firstUlt = True
     Tech = True
+    beatifiedLeft = 0
 
     # Relic Settings
     # First 12 entries are sub rolls: SPD, HP, ATK, DEF, HP%, ATK%, DEF%, BE%, EHR%, RES%, CR%, CD%
@@ -52,10 +53,10 @@ class Sunday(Character):
         self.planar = pl if pl else BrokenKeel(role)
         # Fast Sunday Build RelicStats(14, 4, 0, 4, 4, 0, 4, 4, 4, 4, 0, 6, StatTypes.CD_PERCENT, StatTypes.SPD, StatTypes.DEF_PERCENT, StatTypes.ERR_PERCENT)
         # Normal Sunday Build RelicStats(4, 4, 0, 4, 4, 0, 4, 4, 4, 10, 0, 10, StatTypes.CD_PERCENT, StatTypes.SPD, StatTypes.DEF_PERCENT, StatTypes.ERR_PERCENT)
-        self.relicStats = subs if subs else RelicStats(4, 4, 0, 4, 4, 0, 4, 4, 4, 10, 0, 10, StatTypes.CD_PERCENT, StatTypes.SPD, StatTypes.DEF_PERCENT, StatTypes.ERR_PERCENT)
-        self.eidolon = eidolon
+        self.relicStats = subs if subs else RelicStats(14, 4, 0, 4, 4, 0, 4, 4, 4, 4, 0, 6, StatTypes.CD_PERCENT, StatTypes.SPD, StatTypes.DEF_PERCENT, StatTypes.ERR_PERCENT)
         self.rotation = rotation if rotation else ["E"]
         self.targetRole = targetRole
+        self.beatifiedLeft = 0
 
     def equip(self):
         bl, dbl, al, dl, hl, sl = super().equip()
@@ -67,52 +68,75 @@ class Sunday(Character):
     def useBsc(self, enemyID=-1):
         bl, dbl, al, dl, tl, hl, sl = super().useBsc(enemyID)
         e3Mul = 1.1 if self.eidolon >= 3 else 1.0
-        tl.append(Turn(self.name, self.role, self.bestEnemy(enemyID), Targeting.SINGLE, [AtkType.BSC], [Element.IMAGINARY],[e3Mul, 0], [0, 0], 20, Scaling.ATK, 1, "SundayBasic"))
+        tl.append(Turn(self.name, self.role, self.bestEnemy(enemyID), Targeting.SINGLE, [AtkType.BSC], [Element.IMAGINARY],[e3Mul, 0], [10, 0], 20, Scaling.ATK, 1, "SundayBasic"))
         return bl, dbl, al, dl, tl, hl, sl
+
+    def takeTurn(self) -> str:
+        self.beatifiedLeft = max(0, self.beatifiedLeft - 1)
+        return super().takeTurn()
+
+    def _targetUnits(self):
+        team = Character._current_player_team or []
+        target = next((c for c in team if c.role == self.targetRole), None)
+        memo = None
+        if target is not None:
+            memo = next((m for m in team if getattr(m, "isMemosprite", False) and m.MemoSummonerName == target.name and m.MemoActive), None)
+        return target, memo
 
     def useSkl(self, enemyID=-1):
         bl, dbl, al, dl, tl, hl, sl = super().useSkl(enemyID)
-        sp = 0 if self.turn % 2 == 1 else -1
+        target, memo = self._targetUnits()
+        hasSummon = self.targetSummonRole is not None or memo is not None
         e5DMG = 0.33 if self.eidolon >= 5 else 0.30
         e5SummonBoost = 0.55 if self.eidolon >= 5 else 0.50
         e5CR = 0.22 if self.eidolon >= 5 else 0.20
         e6Stacks = 3 if self.eidolon >= 6 else 1
+        talentTurns = 4 if self.eidolon >= 6 else 3
+        dmgBoost = e5DMG + (e5SummonBoost if hasSummon else 0)
+        sp = 0 if self.beatifiedLeft > 0 else -1
         if self.Tech:
             bl.append(Buff("SundaySklTechDMG", StatTypes.DMG_PERCENT, 0.50, self.targetRole, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
         self.Tech = False
-        bl.append(Buff("SundaySklDMG", StatTypes.DMG_PERCENT, e5DMG, self.targetRole, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
-        bl.append(Buff("SundaySklCR", StatTypes.CR_PERCENT, e5CR, self.targetRole, [AtkType.ALL], 2, e6Stacks, self.targetRole, TickDown.END))
+        bl.append(Buff("SundaySklDMG", StatTypes.DMG_PERCENT, dmgBoost, self.targetRole, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
+        bl.append(Buff("SundaySklCR", StatTypes.CR_PERCENT, e5CR, self.targetRole, [AtkType.ALL], talentTurns, e6Stacks, self.targetRole, TickDown.END))
         if self.eidolon >= 1:
             bl.append(Buff("SundayE1Shred", StatTypes.SHRED, 0.16, self.targetRole, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
+        if memo is not None:
+            bl.append(Buff("SundaySklDMG", StatTypes.DMG_PERCENT, dmgBoost, memo.role, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
+            if self.eidolon >= 1:
+                bl.append(Buff("SundayE1Shred", StatTypes.SHRED, 0.40, memo.role, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
         tl.append(Turn(self.name, self.role, -1, Targeting.NA, [AtkType.SKL], [self.element], [0, 0], [0, 0], 30,self.scaling, sp, "SundaySkill"))
-        al.append(Advance("SundayTargetADV", self.targetRole, 1.0))
-        al.append(Advance("SundayTargetADV", self.targetRole, 0.1))  # Forces character to act before their summon
+        if target is None or target.path != Path.HARMONY:
+            al.append(Advance("SundayTargetADV", self.targetRole, 1.0))
+            al.append(Advance("SundayTargetADV", self.targetRole, 0.1))
+            if self.targetSummonRole is not None:
+                al.append(Advance("SundaySummonADV", self.targetSummonRole, 1.0))
+            if memo is not None and memo.currSPD > 1:
+                al.append(Advance("SundayMemoADV", memo.role, 1.0))
         return bl, dbl, al, dl, tl, hl, sl
 
     def useUlt(self, enemyID=-1):
         bl, dbl, al, dl, tl, hl, sl = super().useUlt(enemyID)
         self.currEnergy = self.currEnergy - self.ultCost
+        target, memo = self._targetUnits()
         e3Mul = 0.336 if self.eidolon >= 3 else 0.30
         e3Add = 0.128 if self.eidolon >= 3 else 0.12
-        if self.targetEnergyCap * 0.2  <= 40:
-            EnergyBuff = 40
-        else:
-            EnergyBuff = self.targetEnergyCap * 0.200
-        if self.eidolon <= 2 and self.firstUlt:
-            SPAmount = 2
-        else:
-            SPAmount = 0
+        e5CR = 0.22 if self.eidolon >= 5 else 0.20
+        EnergyBuff = max(40, self.targetEnergyCap * 0.200)
+        SPAmount = 2 if (self.eidolon >= 2 and self.firstUlt) else 0
         tl.append(Turn(self.name, self.role, -1, Targeting.NA, [AtkType.ALL], [self.element], [0, 0], [0, 0], 5,self.scaling, SPAmount, "SundayUlt"))
         self.firstUlt = False
         if self.Tech:
-            bl.append(Buff("SundaySklTechDMG", StatTypes.DMG_PERCENT, 0.50, self.targetRole, [AtkType.ALL], 2, 1, self.targetRole, TickDown.START))
+            bl.append(Buff("SundaySklTechDMG", StatTypes.DMG_PERCENT, 0.50, self.targetRole, [AtkType.ALL], 2, 1, self.targetRole, TickDown.END))
         self.Tech = False
         bl.append(Buff("SundayUltERR", StatTypes.ERR_F, EnergyBuff, self.targetRole, [AtkType.ALL]))
-        bl.append(Buff("SundayBeatified", StatTypes.CD_PERCENT, self.cdStat * e3Mul + e3Add, self.targetRole, [AtkType.ALL], 3, 1,self.role, TickDown.START))
-        if self.eidolon >= 2:
-            bl.append(Buff("SundayE2SPD", StatTypes.DMG_PERCENT, 0.30, self.targetRole, [AtkType.ALL], 3, 1, self.role, TickDown.START))
-        if self.eidolon == 6:
-            bl.append(Buff("SundaySklCR", StatTypes.CR_PERCENT, 0.22, self.targetRole, [AtkType.ALL], 2, 3, self.role,TickDown.START))
+        self.beatifiedLeft = 3
+        for role in [self.targetRole] + ([memo.role] if memo is not None else []):
+            bl.append(Buff("SundayBeatified", StatTypes.CD_PERCENT, self.cdStat * e3Mul + e3Add, role, [AtkType.ALL], 3, 1, self.role, TickDown.START))
+            if self.eidolon >= 2:
+                bl.append(Buff("SundayE2DMG", StatTypes.DMG_PERCENT, 0.30, role, [AtkType.ALL], 3, 1, self.role, TickDown.START))
+        if self.eidolon >= 6:
+            bl.append(Buff("SundaySklCR", StatTypes.CR_PERCENT, e5CR, self.targetRole, [AtkType.ALL], 4, 3, self.targetRole, TickDown.END))
         return bl, dbl, al, dl, tl, hl, sl
 
     def handleSpecialStart(self, specialRes):

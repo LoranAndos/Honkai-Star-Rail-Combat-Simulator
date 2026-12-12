@@ -17,5 +17,5 @@ class MusketeerOfWildWheat(Relic):
             bl.append(
                 Buff("MuskSPD", StatTypes.SPD_PERCENT, 0.06, self.wearerRole, [AtkType.ALL], 1, 1, Role.SELF, TickDown.PERM))
             bl.append(
-                Buff("MuskATK", StatTypes.DMG_PERCENT, 0.10, self.wearerRole, [AtkType.BSC], 1, 1, Role.SELF, TickDown.PERM))
+                Buff("MuskATK", StatTypes.DMG_PERCENT, 0.10, self.wearerRole, [AtkType.BSC,AtkType.EBSC,AtkType.UEBSC], 1, 1, Role.SELF, TickDown.PERM))
         return bl, dbl, al, dl, hl, sl

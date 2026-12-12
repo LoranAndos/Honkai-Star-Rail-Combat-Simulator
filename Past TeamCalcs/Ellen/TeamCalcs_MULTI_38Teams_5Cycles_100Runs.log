@@ -1,0 +1,1286 @@
+
+======================================================================
+  MULTI MODE  |  100 runs  |  5 cycles  |  38 team(s)
+======================================================================
+
+======================================================================
+  RESULTS  (100 runs, 5 cycles)
+======================================================================
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 73568.744  |  min: 66254.133  |  max: 84882.777  |  95% CI margin of error: +/-1.32%
+    Ellen                avg DPAV: 63410.087  (86.2%)
+      - BSC        avg DMG: 24498978.295  (70.2% of Ellen's DMG)
+      - ULT        avg DMG: 4068550.908  (11.7% of Ellen's DMG)
+      - FUA        avg DMG: 3749180.590  (10.8% of Ellen's DMG)
+    AstraYao             avg DPAV: 6675.261  (9.1%)
+      - BSC        avg DMG: 2435912.690  (66.3% of AstraYao's DMG)
+      - ULT        avg DMG: 988820.569  (26.9% of AstraYao's DMG)
+      - ADD        avg DMG: 246660.337  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.873  (0.1%)
+      - BSC        avg DMG: 32930.181  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3397.152  (4.6%)
+      - MEMO       avg DMG: 1868433.656  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1294430.1
+    Enemy 0 (ELITE)  avg Overkill: 302595.5
+    Enemy 1 (BOSS)  avg Overkill: 666623.0
+    Enemy 2 (ELITE)  avg Overkill: 325211.6
+  DPAV only (select the lines below):
+63410.087
+6675.261
+0.000
+59.873
+3397.152
+
+  Ellen e0s1 | Astra Yao e0s0 | Sunday e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 62314.138  |  min: 50357.136  |  max: 64902.134  |  95% CI margin of error: +/-0.54%
+    Ellen                avg DPAV: 58836.317  (94.4%)
+      - BSC        avg DMG: 23279335.036  (71.9% of Ellen's DMG)
+      - FUA        avg DMG: 4829803.757  (14.9% of Ellen's DMG)
+      - ULT        avg DMG: 3676822.158  (11.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 3422.154  (5.5%)
+      - BSC        avg DMG: 1237921.302  (65.8% of AstraYao's DMG)
+      - ULT        avg DMG: 514515.742  (27.3% of AstraYao's DMG)
+      - ADD        avg DMG: 129747.520  (6.9% of AstraYao's DMG)
+    Sunday               avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of Sunday's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of Sunday's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of Sunday's DMG)
+    HuoHuo               avg DPAV: 36.883  (0.1%)
+      - BSC        avg DMG: 20285.617  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+  Avg Total Overkill DMG: 1289389.0
+    Enemy 0 (ELITE)  avg Overkill: 302063.0
+    Enemy 1 (BOSS)  avg Overkill: 710853.2
+    Enemy 2 (ELITE)  avg Overkill: 276472.9
+  DPAV only (select the lines below):
+58836.317
+3422.154
+0.000
+36.883
+
+  Ellen e0s1 | Astra Yao e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 56465.704  |  min: 49998.522  |  max: 70714.235  |  95% CI margin of error: +/-1.85%
+    Ellen                avg DPAV: 47386.754  (83.9%)
+      - BSC        avg DMG: 19373554.566  (74.3% of Ellen's DMG)
+      - FUA        avg DMG: 4304908.545  (16.5% of Ellen's DMG)
+      - ULT        avg DMG: 2304621.801  (8.8% of Ellen's DMG)
+    AstraYao             avg DPAV: 5436.823  (9.6%)
+      - BSC        avg DMG: 2008433.262  (67.2% of AstraYao's DMG)
+      - ULT        avg DMG: 714651.608  (23.9% of AstraYao's DMG)
+      - ADD        avg DMG: 267167.702  (8.9% of AstraYao's DMG)
+    MortenaxBlade        avg DPAV: 3523.716  (6.2%)
+      - ULT        avg DMG: 808226.545  (41.7% of MortenaxBlade's DMG)
+      - FUA        avg DMG: 636670.955  (32.9% of MortenaxBlade's DMG)
+      - SKL        avg DMG: 476258.232  (24.6% of MortenaxBlade's DMG)
+    HuoHuo               avg DPAV: 84.917  (0.2%)
+      - BSC        avg DMG: 46704.447  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+  Avg Total Overkill DMG: 1038189.8
+    Enemy 0 (ELITE)  avg Overkill: 176199.6
+    Enemy 1 (BOSS)  avg Overkill: 691373.9
+    Enemy 2 (ELITE)  avg Overkill: 170616.3
+  DPAV only (select the lines below):
+47386.754
+5436.823
+3523.716
+84.917
+
+  Ellen e0s1 | Astra Yao e0s0 | Sparkle e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 60819.445  |  min: 57670.558  |  max: 63272.416  |  95% CI margin of error: +/-0.40%
+    Ellen                avg DPAV: 56156.457  (92.3%)
+      - BSC        avg DMG: 22830626.731  (73.9% of Ellen's DMG)
+      - FUA        avg DMG: 3592921.709  (11.6% of Ellen's DMG)
+      - ULT        avg DMG: 3171550.284  (10.3% of Ellen's DMG)
+    AstraYao             avg DPAV: 4596.034  (7.6%)
+      - BSC        avg DMG: 1653740.037  (65.4% of AstraYao's DMG)
+      - ULT        avg DMG: 703559.984  (27.8% of AstraYao's DMG)
+      - ADD        avg DMG: 170518.503  (6.7% of AstraYao's DMG)
+    Sparkle              avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+    HuoHuo               avg DPAV: 43.051  (0.1%)
+      - BSC        avg DMG: 23678.261  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+  Avg Total Overkill DMG: 1091455.7
+    Enemy 0 (ELITE)  avg Overkill: 195861.5
+    Enemy 1 (BOSS)  avg Overkill: 696501.7
+    Enemy 2 (ELITE)  avg Overkill: 199092.5
+  DPAV only (select the lines below):
+56156.457
+4596.034
+0.000
+43.051
+
+  Ellen e0s1 | SRobin e0s0 | Sunday e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 38778.405  |  min: 36313.107  |  max: 42184.043  |  95% CI margin of error: +/-0.46%
+    Ellen                avg DPAV: 36927.592  (95.2%)
+      - BSC        avg DMG: 8625856.744  (42.5% of Ellen's DMG)
+      - FUA        avg DMG: 4519632.537  (22.3% of Ellen's DMG)
+      - ULT        avg DMG: 3898481.484  (19.2% of Ellen's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    Sunday               avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of Sunday's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of Sunday's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of Sunday's DMG)
+    HuoHuo               avg DPAV: 22.482  (0.1%)
+      - BSC        avg DMG: 12365.032  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 1809.457  (4.7%)
+      - MEMO       avg DMG: 995201.148  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 618472.7
+    Enemy 0 (ELITE)  avg Overkill: 140505.0
+    Enemy 1 (BOSS)  avg Overkill: 335844.0
+    Enemy 2 (ELITE)  avg Overkill: 142123.7
+  DPAV only (select the lines below):
+36927.592
+0.000
+0.000
+22.482
+1809.457
+
+  Ellen e0s1 | SRobin e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 42692.134  |  min: 37769.001  |  max: 46759.131  |  95% CI margin of error: +/-0.98%
+    Ellen                avg DPAV: 34535.967  (80.9%)
+      - BSC        avg DMG: 9113220.291  (48.0% of Ellen's DMG)
+      - FUA        avg DMG: 4256418.626  (22.4% of Ellen's DMG)
+      - SKL        avg DMG: 2822798.404  (14.9% of Ellen's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    MortenaxBlade        avg DPAV: 3652.205  (8.6%)
+      - ULT        avg DMG: 825614.629  (41.1% of MortenaxBlade's DMG)
+      - FUA        avg DMG: 715421.897  (35.6% of MortenaxBlade's DMG)
+      - SKL        avg DMG: 450104.150  (22.4% of MortenaxBlade's DMG)
+    HuoHuo               avg DPAV: 61.128  (0.1%)
+      - BSC        avg DMG: 33620.386  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 4413.728  (10.3%)
+      - MEMO       avg DMG: 2427550.561  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 620629.5
+    Enemy 0 (ELITE)  avg Overkill: 144077.6
+    Enemy 1 (BOSS)  avg Overkill: 369893.4
+    Enemy 2 (ELITE)  avg Overkill: 106658.4
+  DPAV only (select the lines below):
+34535.967
+0.000
+3652.205
+61.128
+4413.728
+
+  Ellen e0s1 | SRobin e0s0 | Sparkle e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 36374.069  |  min: 34801.851  |  max: 38541.576  |  95% CI margin of error: +/-0.44%
+    Ellen                avg DPAV: 33820.117  (93.0%)
+      - BSC        avg DMG: 8103932.417  (43.6% of Ellen's DMG)
+      - ULT        avg DMG: 3869034.106  (20.8% of Ellen's DMG)
+      - SKL        avg DMG: 3552296.666  (19.1% of Ellen's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    Sparkle              avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+    HuoHuo               avg DPAV: 35.360  (0.1%)
+      - BSC        avg DMG: 19448.245  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 2497.295  (6.9%)
+      - MEMO       avg DMG: 1373512.205  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 429124.9
+    Enemy 0 (ELITE)  avg Overkill: 73279.5
+    Enemy 1 (BOSS)  avg Overkill: 290700.7
+    Enemy 2 (ELITE)  avg Overkill: 65144.8
+  DPAV only (select the lines below):
+33820.117
+0.000
+0.000
+35.360
+2497.295
+
+  Ellen e2s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0
+  Team DPAV  avg: 162861.155  |  min: 149414.501  |  max: 182062.790  |  95% CI margin of error: +/-1.13%
+    Ellen                avg DPAV: 118865.012  (73.0%)
+      - BSC        avg DMG: 48547845.797  (74.3% of Ellen's DMG)
+      - FUA        avg DMG: 12498474.447  (19.1% of Ellen's DMG)
+      - ULT        avg DMG: 4223174.229  (6.5% of Ellen's DMG)
+    AstraYao             avg DPAV: 6780.055  (4.2%)
+      - BSC        avg DMG: 2460045.219  (66.0% of AstraYao's DMG)
+      - ULT        avg DMG: 922734.796  (24.7% of AstraYao's DMG)
+      - ADD        avg DMG: 346250.052  (9.3% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 60.461  (0.0%)
+      - BSC        avg DMG: 33253.784  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 37118.364  (22.8%)
+      - MEMO       avg DMG: 20415100.469  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 3933976.1
+    Enemy 0 (ELITE)  avg Overkill: 835701.8
+    Enemy 1 (BOSS)  avg Overkill: 2257968.1
+    Enemy 2 (ELITE)  avg Overkill: 840306.2
+  DPAV only (select the lines below):
+118865.012
+6780.055
+0.000
+60.461
+37118.364
+
+  Ellen e2s1 | Astra Yao e0s0 | Sunday e1s0 | HuoHuo e0s0
+  Team DPAV  avg: 125936.993  |  min: 118021.927  |  max: 135095.667  |  95% CI margin of error: +/-0.65%
+    Ellen                avg DPAV: 122358.505  (97.2%)
+      - BSC        avg DMG: 48726175.022  (72.4% of Ellen's DMG)
+      - FUA        avg DMG: 14326258.215  (21.3% of Ellen's DMG)
+      - ULT        avg DMG: 4152325.979  (6.2% of Ellen's DMG)
+    AstraYao             avg DPAV: 3517.136  (2.8%)
+      - BSC        avg DMG: 1256463.125  (65.0% of AstraYao's DMG)
+      - ULT        avg DMG: 501247.211  (25.9% of AstraYao's DMG)
+      - ADD        avg DMG: 176714.634  (9.1% of AstraYao's DMG)
+    Sunday               avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of Sunday's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of Sunday's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of Sunday's DMG)
+    HuoHuo               avg DPAV: 37.762  (0.0%)
+      - BSC        avg DMG: 20769.165  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+  Avg Total Overkill DMG: 2877670.4
+    Enemy 0 (ELITE)  avg Overkill: 615696.5
+    Enemy 1 (BOSS)  avg Overkill: 1687581.1
+    Enemy 2 (ELITE)  avg Overkill: 574392.8
+  DPAV only (select the lines below):
+122358.505
+3517.136
+0.000
+37.762
+
+  Ellen e2s1 | Astra Yao e0s0 | Sparkle e1s0 | HuoHuo e0s0
+  Team DPAV  avg: 126700.811  |  min: 118360.525  |  max: 135065.970  |  95% CI margin of error: +/-0.49%
+    Ellen                avg DPAV: 121247.917  (95.7%)
+      - BSC        avg DMG: 50397659.549  (75.6% of Ellen's DMG)
+      - FUA        avg DMG: 12436243.938  (18.6% of Ellen's DMG)
+      - ULT        avg DMG: 3747094.033  (5.6% of Ellen's DMG)
+    AstraYao             avg DPAV: 5375.679  (4.2%)
+      - BSC        avg DMG: 1934901.409  (65.4% of AstraYao's DMG)
+      - ULT        avg DMG: 749033.748  (25.3% of AstraYao's DMG)
+      - ADD        avg DMG: 272688.128  (9.2% of AstraYao's DMG)
+    Sparkle              avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of Sparkle's DMG)
+    HuoHuo               avg DPAV: 44.642  (0.0%)
+      - BSC        avg DMG: 24553.202  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+  Avg Total Overkill DMG: 2267255.1
+    Enemy 0 (ELITE)  avg Overkill: 399720.6
+    Enemy 1 (BOSS)  avg Overkill: 1473327.9
+    Enemy 2 (ELITE)  avg Overkill: 394206.6
+  DPAV only (select the lines below):
+121247.917
+5375.679
+0.000
+44.642
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | Lingsha e0s0
+  Team DPAV  avg: 58023.259  |  min: 54400.168  |  max: 64462.692  |  95% CI margin of error: +/-0.62%
+    Ellen                avg DPAV: 49412.805  (85.2%)
+      - BSC        avg DMG: 19475173.915  (71.7% of Ellen's DMG)
+      - FUA        avg DMG: 3290204.798  (12.1% of Ellen's DMG)
+      - ULT        avg DMG: 2914780.795  (10.7% of Ellen's DMG)
+    AstraYao             avg DPAV: 5161.389  (8.9%)
+      - BSC        avg DMG: 1891696.852  (66.6% of AstraYao's DMG)
+      - ULT        avg DMG: 732445.186  (25.8% of AstraYao's DMG)
+      - ADD        avg DMG: 214622.129  (7.6% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    Lingsha              avg DPAV: 387.952  (0.7%)
+      - FUA        avg DMG: 129989.560  (60.9% of Lingsha's DMG)
+      - BSC        avg DMG: 49956.429  (23.4% of Lingsha's DMG)
+      - SKL        avg DMG: 33427.568  (15.7% of Lingsha's DMG)
+    SummerSongbirds      avg DPAV: 3036.352  (5.2%)
+      - MEMO       avg DMG: 1669993.532  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 506752.2
+    Enemy 0 (ELITE)  avg Overkill: 124931.8
+    Enemy 1 (BOSS)  avg Overkill: 290860.2
+    Enemy 2 (ELITE)  avg Overkill: 90960.2
+  DPAV only (select the lines below):
+49412.805
+5161.389
+0.000
+387.952
+3036.352
+
+  Ellen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 66962.186  |  min: 59790.410  |  max: 76605.769  |  95% CI margin of error: +/-0.98%
+    Ellen                avg DPAV: 56809.289  (84.8%)
+      - BSC        avg DMG: 21342676.481  (68.3% of Ellen's DMG)
+      - FUA        avg DMG: 3849991.015  (12.3% of Ellen's DMG)
+      - ULT        avg DMG: 3399863.884  (10.9% of Ellen's DMG)
+    AstraYao             avg DPAV: 6666.474  (10.0%)
+      - BSC        avg DMG: 2420964.306  (66.0% of AstraYao's DMG)
+      - ULT        avg DMG: 1001844.607  (27.3% of AstraYao's DMG)
+      - ADD        avg DMG: 243751.956  (6.6% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.623  (0.1%)
+      - BSC        avg DMG: 32792.800  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3401.718  (5.1%)
+      - MEMO       avg DMG: 1870944.863  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 817146.0
+    Enemy 0 (ELITE)  avg Overkill: 242115.2
+    Enemy 1 (BOSS)  avg Overkill: 353764.1
+    Enemy 2 (ELITE)  avg Overkill: 221266.7
+  DPAV only (select the lines below):
+56809.289
+6666.474
+0.000
+59.623
+3401.718
+
+  Ellen e1s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 82117.960  |  min: 76103.075  |  max: 91347.743  |  95% CI margin of error: +/-1.01%
+    Ellen                avg DPAV: 72197.129  (87.9%)
+      - BSC        avg DMG: 32414679.898  (81.6% of Ellen's DMG)
+      - FUA        avg DMG: 3942781.074  (9.9% of Ellen's DMG)
+      - ULT        avg DMG: 3257454.682  (8.2% of Ellen's DMG)
+    AstraYao             avg DPAV: 6466.392  (7.9%)
+      - BSC        avg DMG: 2326659.893  (65.4% of AstraYao's DMG)
+      - ULT        avg DMG: 929100.114  (26.1% of AstraYao's DMG)
+      - ADD        avg DMG: 300755.737  (8.5% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 58.875  (0.1%)
+      - BSC        avg DMG: 32381.305  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3368.021  (4.1%)
+      - MEMO       avg DMG: 1852411.351  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1323424.6
+    Enemy 0 (ELITE)  avg Overkill: 213658.5
+    Enemy 1 (BOSS)  avg Overkill: 859146.5
+    Enemy 2 (ELITE)  avg Overkill: 250619.6
+  DPAV only (select the lines below):
+72197.129
+6466.392
+0.000
+58.875
+3368.021
+
+  Ellen e1s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 92332.989  |  min: 82665.917  |  max: 110187.822  |  95% CI margin of error: +/-1.09%
+    Ellen                avg DPAV: 82287.423  (89.1%)
+      - BSC        avg DMG: 37393599.884  (82.6% of Ellen's DMG)
+      - ULT        avg DMG: 3946887.251  (8.7% of Ellen's DMG)
+      - FUA        avg DMG: 3822081.782  (8.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 6587.815  (7.1%)
+      - BSC        avg DMG: 2371651.714  (65.5% of AstraYao's DMG)
+      - ULT        avg DMG: 944289.036  (26.1% of AstraYao's DMG)
+      - ADD        avg DMG: 307357.398  (8.5% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.229  (0.1%)
+      - BSC        avg DMG: 32575.767  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3369.875  (3.6%)
+      - MEMO       avg DMG: 1853431.045  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1671908.8
+    Enemy 0 (ELITE)  avg Overkill: 284128.6
+    Enemy 1 (BOSS)  avg Overkill: 1048254.1
+    Enemy 2 (ELITE)  avg Overkill: 339526.1
+  DPAV only (select the lines below):
+82287.423
+6587.815
+0.000
+59.229
+3369.875
+
+  Ellen e2s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 119731.375  |  min: 110182.303  |  max: 132799.549  |  95% CI margin of error: +/-0.85%
+    Ellen                avg DPAV: 109074.522  (91.1%)
+      - BSC        avg DMG: 43283259.137  (72.1% of Ellen's DMG)
+      - FUA        avg DMG: 13049344.688  (21.8% of Ellen's DMG)
+      - ULT        avg DMG: 3552663.578  (5.9% of Ellen's DMG)
+    AstraYao             avg DPAV: 6871.251  (5.7%)
+      - BSC        avg DMG: 2453559.170  (64.9% of AstraYao's DMG)
+      - ULT        avg DMG: 976848.781  (25.8% of AstraYao's DMG)
+      - ADD        avg DMG: 348780.151  (9.2% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 60.950  (0.1%)
+      - BSC        avg DMG: 33522.248  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3686.892  (3.1%)
+      - MEMO       avg DMG: 2027790.837  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 2497224.3
+    Enemy 0 (ELITE)  avg Overkill: 459941.4
+    Enemy 1 (BOSS)  avg Overkill: 1539067.1
+    Enemy 2 (ELITE)  avg Overkill: 498215.7
+  DPAV only (select the lines below):
+109074.522
+6871.251
+0.000
+60.950
+3686.892
+
+  Ellen e2s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 131052.212  |  min: 119182.007  |  max: 144997.784  |  95% CI margin of error: +/-1.17%
+    Ellen                avg DPAV: 120369.270  (91.8%)
+      - BSC        avg DMG: 49224277.104  (74.4% of Ellen's DMG)
+      - FUA        avg DMG: 12623869.674  (19.1% of Ellen's DMG)
+      - ULT        avg DMG: 4248187.783  (6.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 6914.182  (5.3%)
+      - BSC        avg DMG: 2497620.588  (65.7% of AstraYao's DMG)
+      - ULT        avg DMG: 953822.153  (25.1% of AstraYao's DMG)
+      - ADD        avg DMG: 351357.597  (9.2% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 60.664  (0.0%)
+      - BSC        avg DMG: 33365.471  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3671.381  (2.8%)
+      - MEMO       avg DMG: 2019259.375  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 2808091.6
+    Enemy 0 (ELITE)  avg Overkill: 690270.7
+    Enemy 1 (BOSS)  avg Overkill: 1433871.7
+    Enemy 2 (ELITE)  avg Overkill: 683949.2
+  DPAV only (select the lines below):
+120369.270
+6914.182
+0.000
+60.664
+3671.381
+
+  Ellen e3s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 134753.837  |  min: 121911.610  |  max: 147743.382  |  95% CI margin of error: +/-1.24%
+    Ellen                avg DPAV: 124011.946  (92.0%)
+      - BSC        avg DMG: 49867766.577  (73.1% of Ellen's DMG)
+      - FUA        avg DMG: 13895586.890  (20.4% of Ellen's DMG)
+      - ULT        avg DMG: 4335459.795  (6.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 6951.957  (5.2%)
+      - BSC        avg DMG: 2519625.541  (65.9% of AstraYao's DMG)
+      - ULT        avg DMG: 951477.651  (24.9% of AstraYao's DMG)
+      - ADD        avg DMG: 352473.226  (9.2% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 61.409  (0.0%)
+      - BSC        avg DMG: 33775.119  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3690.694  (2.7%)
+      - MEMO       avg DMG: 2029881.527  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 3201467.5
+    Enemy 0 (ELITE)  avg Overkill: 707912.2
+    Enemy 1 (BOSS)  avg Overkill: 1805189.9
+    Enemy 2 (ELITE)  avg Overkill: 688365.3
+  DPAV only (select the lines below):
+124011.946
+6951.957
+0.000
+61.409
+3690.694
+
+  Ellen e4s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 152678.893  |  min: 137518.755  |  max: 169515.532  |  95% CI margin of error: +/-1.13%
+    Ellen                avg DPAV: 142011.341  (93.0%)
+      - BSC        avg DMG: 59876838.770  (76.7% of Ellen's DMG)
+      - FUA        avg DMG: 13860523.919  (17.7% of Ellen's DMG)
+      - ULT        avg DMG: 4260621.441  (5.5% of Ellen's DMG)
+    AstraYao             avg DPAV: 6902.318  (4.5%)
+      - BSC        avg DMG: 2505309.419  (66.0% of AstraYao's DMG)
+      - ULT        avg DMG: 941070.028  (24.8% of AstraYao's DMG)
+      - ADD        avg DMG: 349895.237  (9.2% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 61.290  (0.0%)
+      - BSC        avg DMG: 33709.424  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3666.892  (2.4%)
+      - MEMO       avg DMG: 2016790.645  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 3822434.4
+    Enemy 0 (ELITE)  avg Overkill: 614870.1
+    Enemy 1 (BOSS)  avg Overkill: 2476055.7
+    Enemy 2 (ELITE)  avg Overkill: 731508.5
+  DPAV only (select the lines below):
+142011.341
+6902.318
+0.000
+61.290
+3666.892
+
+  Ellen e5s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 165170.427  |  min: 148264.254  |  max: 187199.844  |  95% CI margin of error: +/-1.29%
+    Ellen                avg DPAV: 154458.578  (93.5%)
+      - BSC        avg DMG: 66211849.315  (77.9% of Ellen's DMG)
+      - FUA        avg DMG: 13864830.238  (16.3% of Ellen's DMG)
+      - ULT        avg DMG: 4767455.118  (5.6% of Ellen's DMG)
+    AstraYao             avg DPAV: 6943.339  (4.2%)
+      - BSC        avg DMG: 2515510.648  (65.9% of AstraYao's DMG)
+      - ULT        avg DMG: 952054.434  (24.9% of AstraYao's DMG)
+      - ADD        avg DMG: 351271.318  (9.2% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 61.236  (0.0%)
+      - BSC        avg DMG: 33679.822  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3670.074  (2.2%)
+      - MEMO       avg DMG: 2018540.702  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 5203899.2
+    Enemy 0 (ELITE)  avg Overkill: 965720.0
+    Enemy 1 (BOSS)  avg Overkill: 3244322.0
+    Enemy 2 (ELITE)  avg Overkill: 993857.3
+  DPAV only (select the lines below):
+154458.578
+6943.339
+0.000
+61.236
+3670.074
+
+  Ellen e6s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 245205.462  |  min: 224101.502  |  max: 269987.323  |  95% CI margin of error: +/-0.66%
+    Ellen                avg DPAV: 233662.105  (95.3%)
+      - BSC        avg DMG: 105384771.364  (82.0% of Ellen's DMG)
+      - FUA        avg DMG: 17413219.333  (13.5% of Ellen's DMG)
+      - ULT        avg DMG: 5594943.736  (4.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 7670.051  (3.1%)
+      - BSC        avg DMG: 2731920.988  (64.8% of AstraYao's DMG)
+      - ULT        avg DMG: 1018939.818  (24.2% of AstraYao's DMG)
+      - ADD        avg DMG: 467667.516  (11.1% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 62.283  (0.0%)
+      - BSC        avg DMG: 34255.862  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3766.857  (1.5%)
+      - MEMO       avg DMG: 2071771.478  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 9642070.7
+    Enemy 0 (ELITE)  avg Overkill: 1949953.2
+    Enemy 1 (BOSS)  avg Overkill: 5831785.2
+    Enemy 2 (ELITE)  avg Overkill: 1860332.3
+  DPAV only (select the lines below):
+233662.105
+7670.051
+0.000
+62.283
+3766.857
+
+  GlacialForestEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 68855.798  |  min: 61301.988  |  max: 79410.477  |  95% CI margin of error: +/-1.12%
+    Ellen                avg DPAV: 58687.424  (85.2%)
+      - BSC        avg DMG: 21914440.380  (67.9% of Ellen's DMG)
+      - ULT        avg DMG: 4080611.791  (12.6% of Ellen's DMG)
+      - FUA        avg DMG: 3779184.823  (11.7% of Ellen's DMG)
+    AstraYao             avg DPAV: 6672.738  (9.7%)
+      - BSC        avg DMG: 2429821.139  (66.2% of AstraYao's DMG)
+      - ULT        avg DMG: 994477.499  (27.1% of AstraYao's DMG)
+      - ADD        avg DMG: 245707.255  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.893  (0.1%)
+      - BSC        avg DMG: 32941.053  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3408.750  (5.0%)
+      - MEMO       avg DMG: 1874812.411  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1294911.7
+    Enemy 0 (ELITE)  avg Overkill: 406978.2
+    Enemy 1 (BOSS)  avg Overkill: 518869.7
+    Enemy 2 (ELITE)  avg Overkill: 369063.9
+  DPAV only (select the lines below):
+58687.424
+6672.738
+0.000
+59.893
+3408.750
+
+  MusketeerEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 65641.772  |  min: 58683.921  |  max: 75388.136  |  95% CI margin of error: +/-1.37%
+    Ellen                avg DPAV: 55576.187  (84.7%)
+      - BSC        avg DMG: 21030266.949  (68.8% of Ellen's DMG)
+      - ULT        avg DMG: 3753667.724  (12.3% of Ellen's DMG)
+      - FUA        avg DMG: 3467680.834  (11.3% of Ellen's DMG)
+    AstraYao             avg DPAV: 6600.051  (10.1%)
+      - BSC        avg DMG: 2415145.096  (66.5% of AstraYao's DMG)
+      - ULT        avg DMG: 967319.185  (26.6% of AstraYao's DMG)
+      - ADD        avg DMG: 247563.918  (6.8% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.660  (0.1%)
+      - BSC        avg DMG: 32812.858  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3379.015  (5.1%)
+      - MEMO       avg DMG: 1858458.413  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1041369.9
+    Enemy 0 (ELITE)  avg Overkill: 229191.3
+    Enemy 1 (BOSS)  avg Overkill: 600363.3
+    Enemy 2 (ELITE)  avg Overkill: 211815.3
+  DPAV only (select the lines below):
+55576.187
+6600.051
+0.000
+59.660
+3379.015
+
+  RutilantArenaEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 72747.050  |  min: 65196.368  |  max: 83373.418  |  95% CI margin of error: +/-1.35%
+    Ellen                avg DPAV: 62541.031  (86.0%)
+      - BSC        avg DMG: 24456424.751  (71.1% of Ellen's DMG)
+      - ULT        avg DMG: 3830078.511  (11.1% of Ellen's DMG)
+      - FUA        avg DMG: 3520555.775  (10.2% of Ellen's DMG)
+    AstraYao             avg DPAV: 6704.467  (9.2%)
+      - BSC        avg DMG: 2446219.211  (66.3% of AstraYao's DMG)
+      - ULT        avg DMG: 993178.065  (26.9% of AstraYao's DMG)
+      - ADD        avg DMG: 248059.546  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.801  (0.1%)
+      - BSC        avg DMG: 32890.696  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3415.347  (4.7%)
+      - MEMO       avg DMG: 1878440.854  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1155995.7
+    Enemy 0 (ELITE)  avg Overkill: 265155.2
+    Enemy 1 (BOSS)  avg Overkill: 631571.9
+    Enemy 2 (ELITE)  avg Overkill: 259268.6
+  DPAV only (select the lines below):
+62541.031
+6704.467
+0.000
+59.801
+3415.347
+
+  DhilLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 69075.283  |  min: 62126.381  |  max: 79650.268  |  95% CI margin of error: +/-1.19%
+    Ellen                avg DPAV: 59024.661  (85.4%)
+      - BSC        avg DMG: 22104943.385  (68.1% of Ellen's DMG)
+      - FUA        avg DMG: 3994420.548  (12.3% of Ellen's DMG)
+      - ULT        avg DMG: 3688719.239  (11.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 6566.585  (9.5%)
+      - BSC        avg DMG: 2408338.280  (66.7% of AstraYao's DMG)
+      - ULT        avg DMG: 958158.717  (26.5% of AstraYao's DMG)
+      - ADD        avg DMG: 245124.772  (6.8% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.722  (0.1%)
+      - BSC        avg DMG: 32846.888  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3397.673  (4.9%)
+      - MEMO       avg DMG: 1868720.204  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1304032.2
+    Enemy 0 (ELITE)  avg Overkill: 378408.5
+    Enemy 1 (BOSS)  avg Overkill: 590872.6
+    Enemy 2 (ELITE)  avg Overkill: 334751.1
+  DPAV only (select the lines below):
+59024.661
+6566.585
+0.000
+59.722
+3397.673
+
+  GilgameshLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 68927.996  |  min: 61197.344  |  max: 79246.585  |  95% CI margin of error: +/-1.19%
+    Ellen                avg DPAV: 58160.473  (84.4%)
+      - BSC        avg DMG: 21120409.357  (66.0% of Ellen's DMG)
+      - ULT        avg DMG: 4435774.054  (13.9% of Ellen's DMG)
+      - FUA        avg DMG: 3852061.686  (12.0% of Ellen's DMG)
+    AstraYao             avg DPAV: 7071.288  (10.3%)
+      - BSC        avg DMG: 2574468.085  (66.2% of AstraYao's DMG)
+      - ULT        avg DMG: 1053912.208  (27.1% of AstraYao's DMG)
+      - ADD        avg DMG: 260827.894  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 60.999  (0.1%)
+      - BSC        avg DMG: 33549.274  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3609.148  (5.2%)
+      - MEMO       avg DMG: 1985031.539  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1224047.8
+    Enemy 0 (ELITE)  avg Overkill: 410772.9
+    Enemy 1 (BOSS)  avg Overkill: 439493.7
+    Enemy 2 (ELITE)  avg Overkill: 373781.2
+  DPAV only (select the lines below):
+58160.473
+7071.288
+0.000
+60.999
+3609.148
+
+  SecretVowEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 67189.031  |  min: 60887.969  |  max: 77380.221  |  95% CI margin of error: +/-1.01%
+    Ellen                avg DPAV: 57040.319  (84.9%)
+      - BSC        avg DMG: 21241436.931  (67.7% of Ellen's DMG)
+      - FUA        avg DMG: 4051898.379  (12.9% of Ellen's DMG)
+      - ULT        avg DMG: 3479760.260  (11.1% of Ellen's DMG)
+    AstraYao             avg DPAV: 6664.208  (9.9%)
+      - BSC        avg DMG: 2416684.250  (65.9% of AstraYao's DMG)
+      - ULT        avg DMG: 1003847.909  (27.4% of AstraYao's DMG)
+      - ADD        avg DMG: 244781.974  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.654  (0.1%)
+      - BSC        avg DMG: 32809.760  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3399.947  (5.1%)
+      - MEMO       avg DMG: 1869970.686  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1009662.8
+    Enemy 0 (ELITE)  avg Overkill: 223974.1
+    Enemy 1 (BOSS)  avg Overkill: 584400.9
+    Enemy 2 (ELITE)  avg Overkill: 201287.8
+  DPAV only (select the lines below):
+57040.319
+6664.208
+0.000
+59.654
+3399.947
+
+  ATKOrbEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 69406.154  |  min: 63237.179  |  max: 80669.132  |  95% CI margin of error: +/-1.21%
+    Ellen                avg DPAV: 59315.710  (85.5%)
+      - BSC        avg DMG: 23205283.607  (71.1% of Ellen's DMG)
+      - ULT        avg DMG: 3686550.744  (11.3% of Ellen's DMG)
+      - FUA        avg DMG: 3459391.004  (10.6% of Ellen's DMG)
+    AstraYao             avg DPAV: 6597.255  (9.5%)
+      - BSC        avg DMG: 2412797.329  (66.5% of AstraYao's DMG)
+      - ULT        avg DMG: 971495.842  (26.8% of AstraYao's DMG)
+      - ADD        avg DMG: 244196.809  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.638  (0.1%)
+      - BSC        avg DMG: 32800.723  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3407.148  (4.9%)
+      - MEMO       avg DMG: 1873931.166  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1245588.2
+    Enemy 0 (ELITE)  avg Overkill: 270529.6
+    Enemy 1 (BOSS)  avg Overkill: 717097.2
+    Enemy 2 (ELITE)  avg Overkill: 257961.4
+  DPAV only (select the lines below):
+59315.710
+6597.255
+0.000
+59.638
+3407.148
+
+  ErrRopeEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 72711.545  |  min: 59897.997  |  max: 79425.311  |  95% CI margin of error: +/-1.32%
+    Ellen                avg DPAV: 62119.350  (85.4%)
+      - BSC        avg DMG: 24171013.718  (70.7% of Ellen's DMG)
+      - ULT        avg DMG: 4366755.654  (12.8% of Ellen's DMG)
+      - FUA        avg DMG: 3483836.631  (10.2% of Ellen's DMG)
+    AstraYao             avg DPAV: 7061.022  (9.7%)
+      - BSC        avg DMG: 2585269.643  (66.6% of AstraYao's DMG)
+      - ULT        avg DMG: 1034338.366  (26.6% of AstraYao's DMG)
+      - ADD        avg DMG: 263953.922  (6.8% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 60.077  (0.1%)
+      - BSC        avg DMG: 33042.238  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3439.434  (4.7%)
+      - MEMO       avg DMG: 1891688.473  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1060237.1
+    Enemy 0 (ELITE)  avg Overkill: 280456.3
+    Enemy 1 (BOSS)  avg Overkill: 524972.1
+    Enemy 2 (ELITE)  avg Overkill: 254808.6
+  DPAV only (select the lines below):
+62119.350
+7061.022
+0.000
+60.077
+3439.434
+
+  Ellen e0s1 | Astra Yao e0s1 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 77152.391  |  min: 69400.603  |  max: 89814.229  |  95% CI margin of error: +/-1.24%
+    Ellen                avg DPAV: 65153.279  (84.4%)
+      - BSC        avg DMG: 25181580.291  (70.3% of Ellen's DMG)
+      - ULT        avg DMG: 4163401.673  (11.6% of Ellen's DMG)
+      - FUA        avg DMG: 3865001.301  (10.8% of Ellen's DMG)
+    AstraYao             avg DPAV: 8499.615  (11.0%)
+      - BSC        avg DMG: 3101388.440  (66.3% of AstraYao's DMG)
+      - ULT        avg DMG: 1258366.421  (26.9% of AstraYao's DMG)
+      - ADD        avg DMG: 315033.433  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.789  (0.1%)
+      - BSC        avg DMG: 32884.014  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3412.966  (4.4%)
+      - MEMO       avg DMG: 1877131.568  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1593907.2
+    Enemy 0 (ELITE)  avg Overkill: 484332.4
+    Enemy 1 (BOSS)  avg Overkill: 645381.3
+    Enemy 2 (ELITE)  avg Overkill: 464193.5
+  DPAV only (select the lines below):
+65153.279
+8499.615
+0.000
+59.789
+3412.966
+
+  Ellen e0s1 | Astra Yao e1s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 92790.765  |  min: 80917.260  |  max: 102730.037  |  95% CI margin of error: +/-1.52%
+    Ellen                avg DPAV: 72431.838  (78.1%)
+      - BSC        avg DMG: 28813491.501  (72.3% of Ellen's DMG)
+      - ULT        avg DMG: 4573336.028  (11.5% of Ellen's DMG)
+      - FUA        avg DMG: 3834779.675  (9.6% of Ellen's DMG)
+    AstraYao             avg DPAV: 16702.266  (18.0%)
+      - ADD        avg DMG: 5187679.073  (56.5% of AstraYao's DMG)
+      - BSC        avg DMG: 2758237.242  (30.0% of AstraYao's DMG)
+      - ULT        avg DMG: 1240329.745  (13.5% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 62.158  (0.1%)
+      - BSC        avg DMG: 34187.175  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3565.601  (3.8%)
+      - MEMO       avg DMG: 1961080.584  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1789815.6
+    Enemy 0 (ELITE)  avg Overkill: 400656.2
+    Enemy 1 (BOSS)  avg Overkill: 1038511.2
+    Enemy 2 (ELITE)  avg Overkill: 350648.2
+  DPAV only (select the lines below):
+72431.838
+16702.266
+0.000
+62.158
+3565.601
+
+  Ellen e0s1 | Astra Yao e1s1 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 99182.085  |  min: 84935.709  |  max: 108836.471  |  95% CI margin of error: +/-1.43%
+    Ellen                avg DPAV: 75672.660  (76.3%)
+      - BSC        avg DMG: 30276305.002  (72.7% of Ellen's DMG)
+      - ULT        avg DMG: 4822880.847  (11.6% of Ellen's DMG)
+      - FUA        avg DMG: 3909002.462  (9.4% of Ellen's DMG)
+    AstraYao             avg DPAV: 19843.843  (20.0%)
+      - ADD        avg DMG: 5717410.649  (52.4% of AstraYao's DMG)
+      - BSC        avg DMG: 3573578.130  (32.7% of AstraYao's DMG)
+      - ULT        avg DMG: 1623124.621  (14.9% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 62.282  (0.1%)
+      - BSC        avg DMG: 34255.053  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3574.375  (3.6%)
+      - MEMO       avg DMG: 1965906.387  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1870962.5
+    Enemy 0 (ELITE)  avg Overkill: 314549.8
+    Enemy 1 (BOSS)  avg Overkill: 1119400.3
+    Enemy 2 (ELITE)  avg Overkill: 437012.4
+  DPAV only (select the lines below):
+75672.660
+19843.843
+0.000
+62.282
+3574.375
+
+  Ellen e0s1 | Astra Yao e2s0 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 105483.094  |  min: 93012.562  |  max: 118243.920  |  95% CI margin of error: +/-1.50%
+    Ellen                avg DPAV: 82381.884  (78.1%)
+      - BSC        avg DMG: 32757632.222  (72.3% of Ellen's DMG)
+      - ULT        avg DMG: 5265970.608  (11.6% of Ellen's DMG)
+      - FUA        avg DMG: 4385426.417  (9.7% of Ellen's DMG)
+    AstraYao             avg DPAV: 19046.721  (18.1%)
+      - ADD        avg DMG: 5934440.897  (56.6% of AstraYao's DMG)
+      - BSC        avg DMG: 3151614.156  (30.1% of AstraYao's DMG)
+      - ULT        avg DMG: 1389641.433  (13.3% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 64.300  (0.1%)
+      - BSC        avg DMG: 35365.146  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3961.106  (3.8%)
+      - MEMO       avg DMG: 2178608.297  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 2398325.2
+    Enemy 0 (ELITE)  avg Overkill: 413932.5
+    Enemy 1 (BOSS)  avg Overkill: 1546897.5
+    Enemy 2 (ELITE)  avg Overkill: 437495.2
+  DPAV only (select the lines below):
+82381.884
+19046.721
+0.000
+64.300
+3961.106
+
+  Ellen e0s1 | Astra Yao e2s1 | SRobin e0s0 | HuoHuo e0s0
+  Team DPAV  avg: 113275.792  |  min: 98122.675  |  max: 125723.989  |  95% CI margin of error: +/-1.57%
+    Ellen                avg DPAV: 86785.787  (76.6%)
+      - BSC        avg DMG: 34597110.818  (72.5% of Ellen's DMG)
+      - ULT        avg DMG: 5483127.197  (11.5% of Ellen's DMG)
+      - FUA        avg DMG: 4570064.008  (9.6% of Ellen's DMG)
+    AstraYao             avg DPAV: 22429.319  (19.8%)
+      - ADD        avg DMG: 6486853.186  (52.6% of AstraYao's DMG)
+      - BSC        avg DMG: 4032028.180  (32.7% of AstraYao's DMG)
+      - ULT        avg DMG: 1817243.918  (14.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 64.114  (0.1%)
+      - BSC        avg DMG: 35262.966  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 3967.478  (3.5%)
+      - MEMO       avg DMG: 2182112.695  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 2327149.4
+    Enemy 0 (ELITE)  avg Overkill: 558700.7
+    Enemy 1 (BOSS)  avg Overkill: 1225430.0
+    Enemy 2 (ELITE)  avg Overkill: 543018.7
+  DPAV only (select the lines below):
+86785.787
+22429.319
+0.000
+64.114
+3967.478
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e0s1 | HuoHuo e0s0
+  Team DPAV  avg: 84142.812  |  min: 72408.246  |  max: 90818.532  |  95% CI margin of error: +/-0.90%
+    Ellen                avg DPAV: 72341.953  (86.0%)
+      - BSC        avg DMG: 28210179.813  (70.9% of Ellen's DMG)
+      - ULT        avg DMG: 4928151.672  (12.4% of Ellen's DMG)
+      - FUA        avg DMG: 3918550.792  (9.8% of Ellen's DMG)
+    AstraYao             avg DPAV: 7325.635  (8.7%)
+      - BSC        avg DMG: 2672437.434  (66.3% of AstraYao's DMG)
+      - ULT        avg DMG: 1074994.508  (26.7% of AstraYao's DMG)
+      - ADD        avg DMG: 281667.430  (7.0% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 58.531  (0.1%)
+      - BSC        avg DMG: 32192.053  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 4391.580  (5.2%)
+      - MEMO       avg DMG: 2415369.230  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1762700.6
+    Enemy 0 (ELITE)  avg Overkill: 445144.7
+    Enemy 1 (BOSS)  avg Overkill: 861841.8
+    Enemy 2 (ELITE)  avg Overkill: 455714.1
+  DPAV only (select the lines below):
+72341.953
+7325.635
+0.000
+58.531
+4391.580
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0
+  Team DPAV  avg: 91098.858  |  min: 83836.289  |  max: 104131.364  |  95% CI margin of error: +/-0.91%
+    Ellen                avg DPAV: 62842.363  (69.0%)
+      - BSC        avg DMG: 24320555.777  (70.4% of Ellen's DMG)
+      - ULT        avg DMG: 3937392.280  (11.4% of Ellen's DMG)
+      - FUA        avg DMG: 3783394.325  (10.9% of Ellen's DMG)
+    AstraYao             avg DPAV: 6616.444  (7.3%)
+      - BSC        avg DMG: 2412459.510  (66.3% of AstraYao's DMG)
+      - ULT        avg DMG: 982377.056  (27.0% of AstraYao's DMG)
+      - ADD        avg DMG: 244207.402  (6.7% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 59.766  (0.1%)
+      - BSC        avg DMG: 32871.173  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 21553.292  (23.7%)
+      - MEMO       avg DMG: 11854310.408  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 1742945.6
+    Enemy 0 (ELITE)  avg Overkill: 323107.3
+    Enemy 1 (BOSS)  avg Overkill: 991963.1
+    Enemy 2 (ELITE)  avg Overkill: 427875.2
+  DPAV only (select the lines below):
+62842.363
+6616.444
+0.000
+59.766
+21553.292
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e1s1 | HuoHuo e0s0
+  Team DPAV  avg: 104909.344  |  min: 88295.188  |  max: 109996.680  |  95% CI margin of error: +/-0.82%
+    Ellen                avg DPAV: 72147.154  (68.8%)
+      - BSC        avg DMG: 28150231.511  (70.9% of Ellen's DMG)
+      - ULT        avg DMG: 4868980.483  (12.3% of Ellen's DMG)
+      - FUA        avg DMG: 3935917.091  (9.9% of Ellen's DMG)
+    AstraYao             avg DPAV: 7366.861  (7.0%)
+      - BSC        avg DMG: 2673765.069  (66.0% of AstraYao's DMG)
+      - ULT        avg DMG: 1096576.052  (27.1% of AstraYao's DMG)
+      - ADD        avg DMG: 281432.638  (6.9% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 58.539  (0.1%)
+      - BSC        avg DMG: 32196.554  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 25311.122  (24.1%)
+      - MEMO       avg DMG: 13921116.913  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 2205065.7
+    Enemy 0 (ELITE)  avg Overkill: 491697.5
+    Enemy 1 (BOSS)  avg Overkill: 1321606.0
+    Enemy 2 (ELITE)  avg Overkill: 391762.2
+  DPAV only (select the lines below):
+72147.154
+7366.861
+0.000
+58.539
+25311.122
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e2s0 | HuoHuo e0s0
+  Team DPAV  avg: 128228.949  |  min: 116315.456  |  max: 146484.812  |  95% CI margin of error: +/-1.27%
+    Ellen                avg DPAV: 84864.438  (66.2%)
+      - BSC        avg DMG: 32821832.164  (70.3% of Ellen's DMG)
+      - ULT        avg DMG: 5406605.659  (11.6% of Ellen's DMG)
+      - FUA        avg DMG: 5005994.147  (10.7% of Ellen's DMG)
+    AstraYao             avg DPAV: 9199.694  (7.2%)
+      - BSC        avg DMG: 3373896.394  (66.7% of AstraYao's DMG)
+      - ULT        avg DMG: 1342646.302  (26.5% of AstraYao's DMG)
+      - ADD        avg DMG: 343289.250  (6.8% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 78.757  (0.1%)
+      - BSC        avg DMG: 43316.524  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 34052.570  (26.6%)
+      - MEMO       avg DMG: 18728913.619  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 3557524.7
+    Enemy 0 (ELITE)  avg Overkill: 719704.2
+    Enemy 1 (BOSS)  avg Overkill: 1949065.1
+    Enemy 2 (ELITE)  avg Overkill: 888755.3
+  DPAV only (select the lines below):
+84864.438
+9199.694
+0.000
+78.757
+34052.570
+
+  Ellen e0s1 | Astra Yao e0s0 | SRobin e2s1 | HuoHuo e0s0
+  Team DPAV  avg: 150014.734  |  min: 130998.508  |  max: 158389.334  |  95% CI margin of error: +/-0.75%
+    Ellen                avg DPAV: 99371.601  (66.2%)
+      - BSC        avg DMG: 39759770.788  (72.7% of Ellen's DMG)
+      - ULT        avg DMG: 6576962.120  (12.0% of Ellen's DMG)
+      - FUA        avg DMG: 4953353.457  (9.1% of Ellen's DMG)
+    AstraYao             avg DPAV: 10856.334  (7.2%)
+      - BSC        avg DMG: 3982105.274  (66.7% of AstraYao's DMG)
+      - ULT        avg DMG: 1577358.089  (26.4% of AstraYao's DMG)
+      - ADD        avg DMG: 411520.422  (6.9% of AstraYao's DMG)
+    RobinSummeretto      avg DPAV: 0.000  (0.0%)
+      - BSC        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of RobinSummeretto's DMG)
+    HuoHuo               avg DPAV: 77.270  (0.1%)
+      - BSC        avg DMG: 42498.315  (100.0% of HuoHuo's DMG)
+      - SKL        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+      - ULT        avg DMG: 0.000  (0.0% of HuoHuo's DMG)
+    SummerSongbirds      avg DPAV: 39675.167  (26.4%)
+      - MEMO       avg DMG: 21821341.885  (100.0% of SummerSongbirds's DMG)
+      - SPECIAL    avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+      - BRK        avg DMG: 0.000  (0.0% of SummerSongbirds's DMG)
+  Avg Total Overkill DMG: 3815346.0
+    Enemy 0 (ELITE)  avg Overkill: 1034276.2
+    Enemy 1 (BOSS)  avg Overkill: 2063461.6
+    Enemy 2 (ELITE)  avg Overkill: 717608.3
+  DPAV only (select the lines below):
+99371.601
+10856.334
+0.000
+77.270
+39675.167
+
+  Sheet-layout export written to: TeamCalcs_SheetExport.xlsx
+
+  Battle sheets written to: C:\Users\rapet\Documents\GitHub\Honkai-Star-Rail-Combat-Simulator\TeamCalcs_BattleSheets.xlsx  (38 tab(s), 17s)
+
+======================================================================
+  TEAM ORDER (as defined)
+======================================================================
+  #1  73568.744  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #2  62314.138  —  Ellen e0s1 | Astra Yao e0s0 | Sunday e0s0 | HuoHuo e0s0
+  #3  56465.704  —  Ellen e0s1 | Astra Yao e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0
+  #4  60819.445  —  Ellen e0s1 | Astra Yao e0s0 | Sparkle e0s0 | HuoHuo e0s0
+  #5  38778.405  —  Ellen e0s1 | SRobin e0s0 | Sunday e0s0 | HuoHuo e0s0
+  #6  42692.134  —  Ellen e0s1 | SRobin e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0
+  #7  36374.069  —  Ellen e0s1 | SRobin e0s0 | Sparkle e0s0 | HuoHuo e0s0
+  #8  162861.155  —  Ellen e2s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0
+  #9  125936.993  —  Ellen e2s1 | Astra Yao e0s0 | Sunday e1s0 | HuoHuo e0s0
+  #10  126700.811  —  Ellen e2s1 | Astra Yao e0s0 | Sparkle e1s0 | HuoHuo e0s0
+  #11  58023.259  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | Lingsha e0s0
+  #12  66962.186  —  Ellen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #13  82117.960  —  Ellen e1s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #14  92332.989  —  Ellen e1s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #15  119731.375  —  Ellen e2s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #16  131052.212  —  Ellen e2s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #17  134753.837  —  Ellen e3s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #18  152678.893  —  Ellen e4s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #19  165170.427  —  Ellen e5s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #20  245205.462  —  Ellen e6s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #21  68855.798  —  GlacialForestEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #22  65641.772  —  MusketeerEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #23  72747.050  —  RutilantArenaEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #24  69075.283  —  DhilLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #25  68927.996  —  GilgameshLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #26  67189.031  —  SecretVowEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #27  69406.154  —  ATKOrbEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #28  72711.545  —  ErrRopeEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0
+  #29  77152.391  —  Ellen e0s1 | Astra Yao e0s1 | SRobin e0s0 | HuoHuo e0s0
+  #30  92790.765  —  Ellen e0s1 | Astra Yao e1s0 | SRobin e0s0 | HuoHuo e0s0
+  #31  99182.085  —  Ellen e0s1 | Astra Yao e1s1 | SRobin e0s0 | HuoHuo e0s0
+  #32  105483.094  —  Ellen e0s1 | Astra Yao e2s0 | SRobin e0s0 | HuoHuo e0s0
+  #33  113275.792  —  Ellen e0s1 | Astra Yao e2s1 | SRobin e0s0 | HuoHuo e0s0
+  #34  84142.812  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e0s1 | HuoHuo e0s0
+  #35  91098.858  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0
+  #36  104909.344  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e1s1 | HuoHuo e0s0
+  #37  128228.949  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e2s0 | HuoHuo e0s0
+  #38  150014.734  —  Ellen e0s1 | Astra Yao e0s0 | SRobin e2s1 | HuoHuo e0s0
+
+======================================================================
+

@@ -27,27 +27,32 @@ from Characters.Abundance.HuoHuo import HuoHuo
 from Characters.Abundance.Lingsha import Lingsha
 from Characters.Destruction.Saber import Saber
 from Characters.Destruction.Gilgamesh import Gilgamesh
+from Characters.Destruction.Ellen import Ellen
 from Characters.Harmony.RuanMei import RuanMei
 from Characters.Harmony.Tribbie import Tribbie
 from Characters.Harmony.Robin import Robin
 from Characters.Harmony.Sparkle import Sparkle
+from Characters.Harmony.Sunday import Sunday
+from Characters.Harmony.AstraYao import AstraYao
 from Characters.Elation.ElationMC import ElationMC
 from Characters.Elation.Pearl import Pearl
 from Characters.Elation.Yao_Guang import YaoGuang
 from Characters.Elation.AventurineWaveflair import AventurineWaveflair
 from Characters.Elation.AeonAha import AeonAha
 from Characters.Nihility.MortenaxBlade import MortenaxBlade
-from Relics.EverGloriousMagicalGirl import EverGloriousMagicalGirl
 from Characters.Elation import AventurineWaveflair
 from Characters.Elation.AeonAha import AeonAha
 from Characters.Elation.SilverWolf999 import SilverWolf999
 from Characters.Elation.Sparxie import Sparxie
 from Characters.Hunt.Ashveil import Ashveil
+from Characters.Remembrance.RobinSummeretto import RobinSummeretto
 from Combat_Simulator import startSimulator
+import inspect
+# startSimulator(resultTeam=...) hands back the whole team of the run, including memosprites it attached itself (Robin's Summer Songbirds)
+_SIM_HAS_RESULT_TEAM = "resultTeam" in inspect.signature(startSimulator).parameters
 from MainFunctions import *
 from Enemy import EnemyModule, EnemyType, FINITE_ENEMY_HP
 from Attributes import *
-from Planars.TengokuLivestream import TengokuLivestream
 from RelicStats import RelicStats
 import Relics
 import Lightcones
@@ -80,7 +85,7 @@ BATTLE_LOG_FOLDER  = os.path.join(LOG_FOLDER, "BattleLogs")   # one .log per tea
 KEEP_LOGS          = True    # False = delete the per-team .log files again once the workbook has been written
 
 # Enemy setup — shared across all teams
-EnemyElement = Element.QUANTUM
+EnemyElement = Element.ICE
 FiveEnemyModule = EnemyModule(5, [95, 95, 95, 95, 95], [EnemyType.ADD, EnemyType.ELITE, EnemyType.BOSS, EnemyType.ADD, EnemyType.ADD], [110, 130, 158.4, 110, 110], [20, 100, 160, 20, 20], atkRatio, [EnemyElement], [1]) # 5 enemyModule
 ThreeEnemyModule = EnemyModule(3, [95, 95, 95], [EnemyType.ELITE, EnemyType.BOSS, EnemyType.ELITE], [130, 158.4, 130], [100, 160, 100], atkRatio, [EnemyElement], [1]) # 3 enemyModule
 TwoEnemyModule = EnemyModule(2, [95, 95], [EnemyType.ELITE, EnemyType.BOSS], [130, 158.4], [100, 160], atkRatio, [EnemyElement], [1]) # 2 enemyModule
@@ -96,462 +101,397 @@ ENEMY_MODULE = ThreeEnemyModule
 # ============================================================
 
 
-def team_SilverWolf999_Yaoguang_AeonAha_Pearl():
+def team_Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_Sparxie_AeonAha_Pearl():
+def team_Ellen_AstraYao_Sunday_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="dps")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 8, 13, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.DMG_PERCENT, StatTypes.ATK_PERCENT))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = Sunday(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_Yaoguang_Sparxie_Pearl():
+def team_Ellen_AstraYao_MortenaxBlade_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = Sparxie(2, Role.SUP2, 1, eidolon=0,r1=EverGloriousMagicalGirl(Role.SUP2,4),pl=TengokuLivestream(Role.SUP2),subs=RelicStats(6, 2, 2, 2, 2, 8, 2, 2, 2, 2, 9, 9, StatTypes.CR_PERCENT, StatTypes.SPD, StatTypes.ATK_PERCENT, StatTypes.ERR_PERCENT))
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0)
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = MortenaxBlade(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_Yaoguang_e2s0AeonAha_Pearl():
+def team_Ellen_AstraYao_Sparkle_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = Sparkle(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_Sparxie_e2s0AeonAha_Pearl():
+def team_Ellen_SRobin_Sunday_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="sparxie")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 8, 13, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.DMG_PERCENT, StatTypes.ATK_PERCENT))
+    s2 = RobinSummeretto(1, Role.SUP1, 1, eidolon=0)
+    s3 = Sunday(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_e2s0Yaoguang_e2s0AeonAha_Pearl():
+def team_Ellen_SRobin_MortenaxBlade_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=2)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = RobinSummeretto(1, Role.SUP1, 1, eidolon=0)
+    s3 = MortenaxBlade(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_e2s0Sparxie_e2s0AeonAha_Pearl():
+def team_Ellen_SRobin_Sparkle_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=2)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="sparxie")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = RobinSummeretto(1, Role.SUP1, 1, eidolon=0)
+    s3 = Sparkle(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_Yaoguang_e2s0AeonAha_e2s0Pearl():
+def team_e2s1Ellen_AstraYao_e1s0SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=2)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=1)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_Sparxie_e2s0AeonAha_e2s0Pearl():
+def team_e2s1Ellen_AstraYao_e1s0Sunday_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="sparxie")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=2, subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 8, 13, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.DMG_PERCENT, StatTypes.ATK_PERCENT))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = Sunday(2, Role.SUP2, 1, eidolon=1)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_e2s0Yaoguang_e2s0AeonAha_e2s0Pearl():
+def team_e2s1Ellen_AstraYao_e1s0Sparkle_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=2)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=2)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = Sparkle(2, Role.SUP2, 1, eidolon=1)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_e2s1Sparxie_e2s1AeonAha_e2s1Pearl():
+def team_Ellen_AstraYao_SRobin_Lingsha():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=2)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=2)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="sparxie")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = Lingsha(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
+def team_e0s0Ellen_AstraYao_SRobin_Huohuo():
 
-def team_SilverWolf999_e0s1AeonAha_YaoGuang_Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=0)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, lc=Lightcones.Destruction.OnTheFallOfAnAeon.OnTheFallOfAnAeon(Role.DPS,5))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e1s0AeonAha_YaoGuang_Pearl():
+def team_e1s0Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1, eidolon=1)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=1, lc=Lightcones.Destruction.OnTheFallOfAnAeon.OnTheFallOfAnAeon(Role.DPS,5))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e1s1AeonAha_YaoGuang_Pearl():
+def team_e1s1Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=1)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=1)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e2s0AeonAha_YaoGuang_Pearl():
+def team_e2s0Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1, eidolon=2)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=2, lc=Lightcones.Destruction.OnTheFallOfAnAeon.OnTheFallOfAnAeon(Role.DPS,5))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e2s1AeonAha_YaoGuang_Pearl():
+def team_e2s1Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=2)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=2)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e3s1AeonAha_YaoGuang_Pearl():
+def team_e3s1Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=3)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=3)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e4s1AeonAha_YaoGuang_Pearl():
+def team_e4s1Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=4)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=4)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e5s1AeonAha_YaoGuang_Pearl():
+def team_e5s1Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=5)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=5)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e6s1AeonAha_YaoGuang_Pearl():
+def team_e6s1Ellen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUBDPS, 1,lc=Lightcones.Elation.UponTheFirstEchoOfAha.UponTheFirstEchoOfAha(Role.SUP1,1), eidolon=6)
-    s3 = YaoGuang(2, Role.SUP1, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=6)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_EagleAeonAha_YaoGuang_Pearl():
+def team_GlacialForestEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, r1=Relics.EagleOfTwilightLine.EagleOfTwilightLine(Role.SUP1,4), eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1,eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, r1=Relics.HunterOfGlacialForest.HunterOfGlacialForest(Role.DPS,4,Element.ICE))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_BrokenKeelAeonAha_YaoGuang_Pearl():
+def team_MusketeerEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, pl=Planars.BrokenKeel.BrokenKeel(Role.SUP1), eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, r1=Relics.MusketeerOfWildWheat.MusketeerOfWildWheat(Role.DPS,4))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_SWLCAeonAha_YaoGuang_Pearl():
+def team_RutilantEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, lc=Lightcones.Elation.WelcomeToTheCosmicCity.WelcometotheCosmicCity(Role.SUP1,1), rotation=["E","A","A"],subs=RelicStats(5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 10, 10, StatTypes.CR_PERCENT, StatTypes.SPD, StatTypes.HP_PERCENT, StatTypes.DEF_PERCENT) ,eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, pl=Planars.RutilantArena.RutilantArena(Role.DPS), subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 12, 10, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.DMG_PERCENT, StatTypes.ATK_PERCENT))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_ElationBrimmingAeonAha_YaoGuang_Pearl():
+def team_DhilLCEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, lc=Lightcones.Elation.ElationBrimmingWithBlessings.ElationBrimmingWithBlessingsAha(Role.SUP1,5), eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, lc=Lightcones.Destruction.BrighterThanTheSun.BrighterThanTheSun(Role.DPS,1), subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 9, 12, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.DMG_PERCENT, StatTypes.ATK_PERCENT))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_WorldsEndAeonAha_YaoGuang_Pearl():
+def team_GilgameshLCEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, lc=Lightcones.Elation.SeeYouAtTheWorldsEnd.SeeYouAtTheWorldsEnd(Role.SUP1,5), eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, lc=Lightcones.Destruction.IAmAsYouBehold.IAmAsYouBehold(Role.DPS,1))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e0s0SilverWolf999_AeonAha_YaoGuang_Pearl():
+def team_SecretVowEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,1, lc=Lightcones.Elation.MushyShroomyAdventures.MushyShroomysAdventuresSilverWolf999(Role.DPS,5), eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, lc=Lightcones.Destruction.ASecretVow.ASecretVow(Role.DPS,5))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e1s0SilverWolf999_AeonAha_YaoGuang_Pearl():
+def team_ATKOrbEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,1, lc=Lightcones.Elation.MushyShroomyAdventures.MushyShroomysAdventuresSilverWolf999(Role.DPS,5), eidolon=1)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 15, 6, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.ATK_PERCENT, StatTypes.ATK_PERCENT))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e1s1SilverWolf999_AeonAha_YaoGuang_Pearl():
+def team_ErrRopeEllen_AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,1, eidolon=1)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0, subs = RelicStats(2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 15, 6, StatTypes.CR_PERCENT, StatTypes.ATK_PERCENT,
+                                                       StatTypes.DMG_PERCENT, StatTypes.ERR_PERCENT))
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s0SilverWolf999_AeonAha_YaoGuang_Pearl():
+def team_Ellen_e0s1AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,1, lc=Lightcones.Elation.MushyShroomyAdventures.MushyShroomysAdventuresSilverWolf999(Role.DPS,5), eidolon=2)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0, lc=Lightcones.Harmony.ShineBrightLikeHer.ShineBrightLikeHer(Role.SUP1,1))
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_e2s1SilverWolf999_AeonAha_YaoGuang_Pearl():
+def team_Ellen_e1s0AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,1, eidolon=2)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=1)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_AeonAha_e0s1YaoGuang_Pearl():
+def team_Ellen_e1s1AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, lc=Lightcones.Elation.WhenSheDecidedToSee.WhenSheDecidedToSee(Role.SUP2,1),eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=1, lc=Lightcones.Harmony.ShineBrightLikeHer.ShineBrightLikeHer(Role.SUP1,1))
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_AeonAha_e1s0YaoGuang_Pearl():
+def team_Ellen_e2s0AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1,eidolon=1)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=2)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_AeonAha_e1s1YaoGuang_Pearl():
+def team_Ellen_e2s1AstraYao_SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, lc=Lightcones.Elation.WhenSheDecidedToSee.WhenSheDecidedToSee(Role.SUP2,1),eidolon=1)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=2, lc=Lightcones.Harmony.ShineBrightLikeHer.ShineBrightLikeHer(Role.SUP1,1))
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_AeonAha_e2s0YaoGuang_Pearl():
+def team_Ellen_AstraYao_e0s1SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=0, lc=Lightcones.Remembrance.RiseAndSing.RiseAndSing(Role.SUP2,1))
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_AeonAha_e2s1YaoGuang_Pearl():
+def team_Ellen_AstraYao_e1s0SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = AeonAha(1, Role.SUP1, 1, eidolon=0)
-    s3 = YaoGuang(2, Role.SUP2, 1, lc=Lightcones.Elation.WhenSheDecidedToSee.WhenSheDecidedToSee(Role.SUP2,1),eidolon=2)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=1)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e0s1Sparxie_AeonAha_Pearl():
+def team_Ellen_AstraYao_e1s1SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = Sparxie(1, Role.SUP1, 1, lc=Lightcones.Elation.DazzledByAFloweryWorld.DazzledByAFloweryWorld(Role.SUP1,1), eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="dps")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=1, lc=Lightcones.Remembrance.RiseAndSing.RiseAndSing(Role.SUP2,1))
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e1s0Sparxie_AeonAha_Pearl():
+def team_Ellen_AstraYao_e2s0SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=1)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="dps")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=2)
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
 
-def team_SilverWolf999_e1s1Sparxie_AeonAha_Pearl():
+def team_Ellen_AstraYao_e2s1SRobin_Huohuo():
 
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = Sparxie(1, Role.SUP1, 1, lc=Lightcones.Elation.DazzledByAFloweryWorld.DazzledByAFloweryWorld(Role.SUP1,1), eidolon=1)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="dps")
+    s1 = Ellen(0, Role.DPS,   1, eidolon=0)
+    s2 = AstraYao(1, Role.SUP1, 1, eidolon=0)
+    s3 = RobinSummeretto(2, Role.SUP2, 1, eidolon=2, lc=Lightcones.Remembrance.RiseAndSing.RiseAndSing(Role.SUP2,1))
+    s4 = HuoHuo(3, Role.SUS,   1, eidolon=0)
     return s1, s2, s3, s4
-
-def team_SilverWolf999_e2s0Sparxie_AeonAha_Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = Sparxie(1, Role.SUP1, 1, eidolon=2)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="dps")
-    return s1, s2, s3, s4
-
-def team_SilverWolf999_e2s1Sparxie_AeonAha_Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = Sparxie(1, Role.SUP1, 1, lc=Lightcones.Elation.DazzledByAFloweryWorld.DazzledByAFloweryWorld(Role.SUP1,1), eidolon=2)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="dps")
-    return s1, s2, s3, s4
-
-def team_SilverWolf999_Yaoguang_AeonAha_e0s1Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=0, ultTargetMode="energy",lc=Lightcones.Elation.ColorsForTomorrow.ColorsForTomorrow(Role.SUS,1))
-    return s1, s2, s3, s4
-
-def team_SilverWolf999_Yaoguang_AeonAha_e1s0Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=1, ultTargetMode="energy")
-    return s1, s2, s3, s4
-
-def team_SilverWolf999_Yaoguang_AeonAha_e1s1Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=1, ultTargetMode="energy",lc=Lightcones.Elation.ColorsForTomorrow.ColorsForTomorrow(Role.SUS,1))
-    return s1, s2, s3, s4
-
-def team_SilverWolf999_Yaoguang_AeonAha_e2s0Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="energy")
-    return s1, s2, s3, s4
-
-def team_SilverWolf999_Yaoguang_AeonAha_e2s1Pearl():
-
-    s1 = SilverWolf999(0, Role.DPS,   1, eidolon=0)
-    s2 = YaoGuang(1, Role.SUP1, 1, eidolon=0)
-    s3 = AeonAha(2, Role.SUP2, 1, eidolon=0)
-    s4 = Pearl(3, Role.SUS,   1, eidolon=2, ultTargetMode="energy",lc=Lightcones.Elation.ColorsForTomorrow.ColorsForTomorrow(Role.SUS,1))
-    return s1, s2, s3, s4
-
 
 
 
 # ── Register teams here ──────────────────────────────────────
 TEAMS = [
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_Yaoguang_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Sparxie e0s0 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_Sparxie_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | Sparxie e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_Yaoguang_Sparxie_Pearl},
-    {"name": "SilverWolf999 e2s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e2s0",
-     "factory": team_e2s1SilverWolf999_Yaoguang_e2s0AeonAha_Pearl},
-    {"name": "SilverWolf999 e2s1 | Sparxie e0s0 | AeonAha e0s0 | Pearl e2s0",
-     "factory": team_e2s1SilverWolf999_Sparxie_e2s0AeonAha_Pearl},
-    {"name": "SilverWolf999 e2s1 | Yao Guang e2s0 | AeonAha e2s0 | Pearl e0s0",
-     "factory": team_e2s1SilverWolf999_e2s0Yaoguang_e2s0AeonAha_Pearl},
-    {"name": "SilverWolf999 e2s1 | Sparxie e2s0 | AeonAha e2s0 | Pearl e0s0",
-     "factory": team_e2s1SilverWolf999_e2s0Sparxie_e2s0AeonAha_Pearl},
-    {"name": "SilverWolf999 e2s1 | Yao Guang e0s0 | AeonAha e2s0 | Pearl e2s0",
-     "factory": team_e2s1SilverWolf999_Yaoguang_e2s0AeonAha_e2s0Pearl},
-    {"name": "SilverWolf999 e2s1 | Sparxie e0s0 | AeonAha e2s0 | Pearl e2s0",
-     "factory": team_e2s1SilverWolf999_Sparxie_e2s0AeonAha_e2s0Pearl},
-    {"name": "SilverWolf999 e2s1 | Yao Guang e2s0 | AeonAha e2s0 | Pearl e2s0",
-     "factory": team_e2s1SilverWolf999_e2s0Yaoguang_e2s0AeonAha_e2s0Pearl},
-    {"name": "SilverWolf999 e2s1 | Sparxie e2s0 | AeonAha e2s0 | Pearl e2s0",
-     "factory": team_e2s1SilverWolf999_e2s1Sparxie_e2s1AeonAha_e2s1Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e0s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e0s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e1s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e1s0AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e1s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e1s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e2s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e2s0AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e2s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e2s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e3s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e3s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e4s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e4s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e5s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e5s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e6s1 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e6s1AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | EagleAeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_EagleAeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | BrokenKeelAeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_BrokenKeelAeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | SWLCAeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_SWLCAeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | ElationBrimmingAeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_ElationBrimmingAeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | WorldsEndAeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_WorldsEndAeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s0 | AeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_e0s0SilverWolf999_AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e1s0 | AeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_e1s0SilverWolf999_AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e1s1 | AeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_e1s1SilverWolf999_AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e2s0 | AeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_e2s0SilverWolf999_AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e2s1 | AeonAha e0s0 | Yao Guang e0s0 | Pearl e0s0",
-     "factory": team_e2s1SilverWolf999_AeonAha_YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e0s0 | Yao Guang e0s1 | Pearl e0s0",
-     "factory": team_SilverWolf999_AeonAha_e0s1YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e0s0 | Yao Guang e1s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_AeonAha_e1s0YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e0s0 | Yao Guang e1s1 | Pearl e0s0",
-     "factory": team_SilverWolf999_AeonAha_e1s1YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e0s0 | Yao Guang e2s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_AeonAha_e2s0YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | AeonAha e0s0 | Yao Guang e2s1 | Pearl e0s0",
-     "factory": team_SilverWolf999_AeonAha_e2s1YaoGuang_Pearl},
-    {"name": "SilverWolf999 e0s1 | Sparxie e0s1 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e0s1Sparxie_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Sparxie e1s0 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e1s0Sparxie_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Sparxie e1s1 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e1s1Sparxie_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Sparxie e2s0 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e2s0Sparxie_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Sparxie e2s1 | AeonAha e0s0 | Pearl e0s0",
-     "factory": team_SilverWolf999_e2s1Sparxie_AeonAha_Pearl},
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e0s1",
-     "factory": team_SilverWolf999_Yaoguang_AeonAha_e0s1Pearl},
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e1s0",
-     "factory": team_SilverWolf999_Yaoguang_AeonAha_e1s0Pearl},
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e1s1",
-     "factory": team_SilverWolf999_Yaoguang_AeonAha_e1s1Pearl},
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e2s0",
-     "factory": team_SilverWolf999_Yaoguang_AeonAha_e2s0Pearl},
-    {"name": "SilverWolf999 e0s1 | Yao Guang e0s0 | AeonAha e0s0 | Pearl e2s1",
-     "factory": team_SilverWolf999_Yaoguang_AeonAha_e2s1Pearl},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | Sunday e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_Sunday_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_MortenaxBlade_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | Sparkle e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_Sparkle_Huohuo},
+    {"name": "Ellen e0s1 | SRobin e0s0 | Sunday e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_SRobin_Sunday_Huohuo},
+    {"name": "Ellen e0s1 | SRobin e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_SRobin_MortenaxBlade_Huohuo},
+    {"name": "Ellen e0s1 | SRobin e0s0 | Sparkle e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_SRobin_Sparkle_Huohuo},
+    {"name": "Ellen e2s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0",
+     "factory": team_e2s1Ellen_AstraYao_e1s0SRobin_Huohuo},
+    {"name": "Ellen e2s1 | Astra Yao e0s0 | Sunday e1s0 | HuoHuo e0s0",
+     "factory": team_e2s1Ellen_AstraYao_e1s0Sunday_Huohuo},
+    {"name": "Ellen e2s1 | Astra Yao e0s0 | Sparkle e1s0 | HuoHuo e0s0",
+     "factory": team_e2s1Ellen_AstraYao_e1s0Sparkle_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | Lingsha e0s0",
+     "factory": team_Ellen_AstraYao_SRobin_Lingsha},
+    {"name": "Ellen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e0s0Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e1s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e1s0Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e1s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e1s1Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e2s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e2s0Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e2s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e2s1Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e3s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e3s1Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e4s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e4s1Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e5s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e5s1Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e6s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_e6s1Ellen_AstraYao_SRobin_Huohuo},
+    {"name": "GlacialForestEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_GlacialForestEllen_AstraYao_SRobin_Huohuo},
+    {"name": "MusketeerEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_MusketeerEllen_AstraYao_SRobin_Huohuo},
+    {"name": "RutilantArenaEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_RutilantEllen_AstraYao_SRobin_Huohuo},
+    {"name": "DhilLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_DhilLCEllen_AstraYao_SRobin_Huohuo},
+    {"name": "GilgameshLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_GilgameshLCEllen_AstraYao_SRobin_Huohuo},
+    {"name": "SecretVowEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_SecretVowEllen_AstraYao_SRobin_Huohuo},
+    {"name": "ATKOrbEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_ATKOrbEllen_AstraYao_SRobin_Huohuo},
+    {"name": "ErrRopeEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_ErrRopeEllen_AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s1 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_e0s1AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e1s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_e1s0AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e1s1 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_e1s1AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e2s0 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_e2s0AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e2s1 | SRobin e0s0 | HuoHuo e0s0",
+     "factory": team_Ellen_e2s1AstraYao_SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e0s1 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_e0s1SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_e1s0SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e1s1 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_e1s1SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e2s0 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_e2s0SRobin_Huohuo},
+    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e2s1 | HuoHuo e0s0",
+     "factory": team_Ellen_AstraYao_e2s1SRobin_Huohuo},
 ]
 
 
@@ -757,7 +697,7 @@ def export_sheet_xlsx(all_results: list, filename: str = "TeamCalcs_SheetExport.
 
     for i, r in enumerate(all_results):
         row_base, col_base = _sheet_team_anchor(i)
-        char_names = r["char_names"]
+        char_names = r["char_names"][:4]      # the sheet layout has room for the 4 team slots only (memosprites are in the log summary)
 
         # Stats row: avg / min / max (size 10), margin (size 9)
         # Written as text (not numeric) so a narrow destination column
@@ -887,13 +827,7 @@ def run_multi(teams, num_runs, cycles, enemy_module):
             for i in range(num_runs):
                 s1, s2, s3, s4 = team["factory"]()
                 slots = [s1, s2, s3, s4]
-
-                # Collect char names on first run
-                if i == 0:
-                    char_names = [c.name for c in slots]
-                    for n in char_names:
-                        char_dpavs[n] = []
-                        char_dmg_dcts[n] = []
+                resultTeam = []      # the 4 slots + memosprites that startSimulator attached on its own
 
                 resultEnemies = []
                 log_first_battle = BATTLE_SHEET and i == 0     # only the first battle of each team is logged
@@ -905,14 +839,23 @@ def run_multi(teams, num_runs, cycles, enemy_module):
                     enemyModule=enemy_module,
                     resultEnemies=resultEnemies,
                     logPath=battle_log,
+                    **({"resultTeam": resultTeam} if _SIM_HAS_RESULT_TEAM else {}),
                 )
                 if log_first_battle:
                     battle_entries.append((team_index, team["name"], battle_log))
 
+                # Collect char names on first run (after the run: it may have attached memosprites)
+                chars = resultTeam if resultTeam else slots
+                if i == 0:
+                    char_names = [c.name for c in chars]
+                    for n in char_names:
+                        char_dpavs[n] = []
+                        char_dmg_dcts[n] = []
+
                 team_dpav = _parse_dpav(result)
                 team_dpavs.append(team_dpav)
 
-                for char in slots:
+                for char in chars:
                     _, total_dmg = char.getTotalDMG()
                     char_dpavs[char.name].append(total_dmg / av_limit)
                     # dmgDct is per-instance state on Character; snapshot a copy since

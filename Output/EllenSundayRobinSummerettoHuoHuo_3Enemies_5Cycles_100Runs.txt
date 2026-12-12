@@ -1,0 +1,116 @@
+Simulation Results - 100 runs
+================================================================================
+
+Run    1: Team DPAV: 37483.300 | Ellen: 35789.630 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.651 | SummerSongbirds: 1653.366
+Run    2: Team DPAV: 38015.284 | Ellen: 36349.251 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.592 | SummerSongbirds: 1625.788
+Run    3: Team DPAV: 37061.662 | Ellen: 35405.364 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.686 | SummerSongbirds: 1615.959
+Run    4: Team DPAV: 36981.639 | Ellen: 35287.623 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.756 | SummerSongbirds: 1653.607
+Run    5: Team DPAV: 36156.802 | Ellen: 34473.379 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.751 | SummerSongbirds: 1643.019
+Run    6: Team DPAV: 36603.817 | Ellen: 34946.038 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1617.465
+Run    7: Team DPAV: 37138.588 | Ellen: 35494.675 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.705 | SummerSongbirds: 1603.555
+Run    8: Team DPAV: 38058.687 | Ellen: 36404.369 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 22.247 | SummerSongbirds: 1618.081
+Run    9: Team DPAV: 37487.296 | Ellen: 35811.814 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.745 | SummerSongbirds: 1635.084
+Run   10: Team DPAV: 37832.831 | Ellen: 36194.379 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.722 | SummerSongbirds: 1598.078
+Run   11: Team DPAV: 37708.843 | Ellen: 36039.172 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 22.190 | SummerSongbirds: 1633.492
+Run   12: Team DPAV: 37231.691 | Ellen: 35552.112 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.726 | SummerSongbirds: 1639.200
+Run   13: Team DPAV: 36762.157 | Ellen: 35100.459 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.678 | SummerSongbirds: 1621.368
+Run   14: Team DPAV: 35103.825 | Ellen: 33444.875 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.665 | SummerSongbirds: 1618.632
+Run   15: Team DPAV: 36652.057 | Ellen: 34982.104 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.692 | SummerSongbirds: 1629.608
+Run   16: Team DPAV: 36013.638 | Ellen: 34345.572 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.617 | SummerSongbirds: 1627.796
+Run   17: Team DPAV: 38178.546 | Ellen: 36524.329 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.657 | SummerSongbirds: 1613.907
+Run   18: Team DPAV: 37289.596 | Ellen: 35611.736 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.751 | SummerSongbirds: 1637.456
+Run   19: Team DPAV: 37516.293 | Ellen: 35853.591 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.686 | SummerSongbirds: 1622.363
+Run   20: Team DPAV: 35901.165 | Ellen: 34249.015 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.748 | SummerSongbirds: 1611.748
+Run   21: Team DPAV: 36418.437 | Ellen: 34751.752 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.641 | SummerSongbirds: 1626.392
+Run   22: Team DPAV: 36426.509 | Ellen: 34774.971 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.670 | SummerSongbirds: 1611.215
+Run   23: Team DPAV: 37472.150 | Ellen: 35813.620 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.676 | SummerSongbirds: 1618.201
+Run   24: Team DPAV: 36220.035 | Ellen: 34560.670 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.670 | SummerSongbirds: 1619.042
+Run   25: Team DPAV: 36745.242 | Ellen: 35106.240 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.689 | SummerSongbirds: 1598.660
+Run   26: Team DPAV: 37068.126 | Ellen: 35398.127 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.721 | SummerSongbirds: 1629.626
+Run   27: Team DPAV: 36432.416 | Ellen: 34785.511 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.743 | SummerSongbirds: 1606.509
+Run   28: Team DPAV: 37273.059 | Ellen: 35608.638 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1624.106
+Run   29: Team DPAV: 36001.913 | Ellen: 34349.850 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.684 | SummerSongbirds: 1611.727
+Run   30: Team DPAV: 38050.173 | Ellen: 36391.214 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.700 | SummerSongbirds: 1618.605
+Run   31: Team DPAV: 36217.508 | Ellen: 34533.562 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.735 | SummerSongbirds: 1643.558
+Run   32: Team DPAV: 36886.552 | Ellen: 35248.084 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.738 | SummerSongbirds: 1598.078
+Run   33: Team DPAV: 36146.334 | Ellen: 34507.338 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.684 | SummerSongbirds: 1598.660
+Run   34: Team DPAV: 35205.501 | Ellen: 33548.934 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.740 | SummerSongbirds: 1616.174
+Run   35: Team DPAV: 37274.450 | Ellen: 35613.543 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.681 | SummerSongbirds: 1620.573
+Run   36: Team DPAV: 36459.518 | Ellen: 34793.151 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.686 | SummerSongbirds: 1626.028
+Run   37: Team DPAV: 36831.793 | Ellen: 35150.235 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.762 | SummerSongbirds: 1641.143
+Run   38: Team DPAV: 37041.852 | Ellen: 35384.073 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1617.465
+Run   39: Team DPAV: 37193.769 | Ellen: 35549.516 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.700 | SummerSongbirds: 1603.900
+Run   40: Team DPAV: 37274.845 | Ellen: 35617.066 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1617.465
+Run   41: Team DPAV: 35675.915 | Ellen: 34018.771 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.735 | SummerSongbirds: 1616.756
+Run   42: Team DPAV: 36793.696 | Ellen: 35130.994 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.686 | SummerSongbirds: 1622.363
+Run   43: Team DPAV: 36218.133 | Ellen: 34533.562 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.735 | SummerSongbirds: 1644.184
+Run   44: Team DPAV: 36886.552 | Ellen: 35248.084 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.738 | SummerSongbirds: 1598.078
+Run   45: Team DPAV: 35436.493 | Ellen: 33779.333 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.751 | SummerSongbirds: 1616.756
+Run   46: Team DPAV: 37054.574 | Ellen: 35416.207 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.657 | SummerSongbirds: 1598.058
+Run   47: Team DPAV: 35645.633 | Ellen: 33979.330 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.601 | SummerSongbirds: 1626.050
+Run   48: Team DPAV: 36662.048 | Ellen: 35012.842 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.738 | SummerSongbirds: 1608.816
+Run   49: Team DPAV: 36863.978 | Ellen: 35211.828 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.748 | SummerSongbirds: 1611.748
+Run   50: Team DPAV: 36882.550 | Ellen: 35237.058 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.754 | SummerSongbirds: 1605.086
+Run   51: Team DPAV: 36214.564 | Ellen: 34551.901 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.694 | SummerSongbirds: 1622.316
+Run   52: Team DPAV: 38133.488 | Ellen: 36484.805 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.754 | SummerSongbirds: 1608.277
+Run   53: Team DPAV: 36319.501 | Ellen: 34679.318 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.684 | SummerSongbirds: 1599.846
+Run   54: Team DPAV: 36931.753 | Ellen: 35253.878 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.726 | SummerSongbirds: 1637.496
+Run   55: Team DPAV: 36343.377 | Ellen: 34697.065 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.754 | SummerSongbirds: 1605.905
+Run   56: Team DPAV: 36804.300 | Ellen: 35142.997 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.738 | SummerSongbirds: 1620.913
+Run   57: Team DPAV: 36414.584 | Ellen: 34772.525 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.641 | SummerSongbirds: 1601.765
+Run   58: Team DPAV: 36325.398 | Ellen: 34651.914 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.729 | SummerSongbirds: 1633.101
+Run   59: Team DPAV: 37183.567 | Ellen: 35503.417 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.737 | SummerSongbirds: 1639.760
+Run   60: Team DPAV: 37233.763 | Ellen: 35586.923 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.700 | SummerSongbirds: 1606.487
+Run   61: Team DPAV: 37516.293 | Ellen: 35853.591 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.686 | SummerSongbirds: 1622.363
+Run   62: Team DPAV: 36251.666 | Ellen: 34580.047 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.676 | SummerSongbirds: 1631.290
+Run   63: Team DPAV: 40052.168 | Ellen: 38401.457 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.668 | SummerSongbirds: 1610.390
+Run   64: Team DPAV: 37490.382 | Ellen: 35849.541 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.630 | SummerSongbirds: 1600.557
+Run   65: Team DPAV: 37192.690 | Ellen: 35547.640 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.700 | SummerSongbirds: 1604.697
+Run   66: Team DPAV: 36318.884 | Ellen: 34669.056 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.710 | SummerSongbirds: 1609.465
+Run   67: Team DPAV: 36450.267 | Ellen: 34765.156 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.692 | SummerSongbirds: 1644.766
+Run   68: Team DPAV: 36627.760 | Ellen: 34969.981 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1617.465
+Run   69: Team DPAV: 36830.410 | Ellen: 35183.505 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.743 | SummerSongbirds: 1606.509
+Run   70: Team DPAV: 37693.167 | Ellen: 36039.923 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 22.252 | SummerSongbirds: 1617.003
+Run   71: Team DPAV: 37209.049 | Ellen: 35531.346 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.726 | SummerSongbirds: 1637.324
+Run   72: Team DPAV: 36655.097 | Ellen: 34968.100 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.767 | SummerSongbirds: 1646.577
+Run   73: Team DPAV: 35125.213 | Ellen: 33453.611 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.660 | SummerSongbirds: 1631.290
+Run   74: Team DPAV: 37345.445 | Ellen: 35706.977 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.738 | SummerSongbirds: 1598.078
+Run   75: Team DPAV: 36622.424 | Ellen: 34976.716 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.732 | SummerSongbirds: 1605.323
+Run   76: Team DPAV: 37847.258 | Ellen: 36174.320 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.726 | SummerSongbirds: 1632.558
+Run   77: Team DPAV: 37191.118 | Ellen: 35509.652 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.737 | SummerSongbirds: 1641.075
+Run   78: Team DPAV: 35910.644 | Ellen: 34264.931 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.738 | SummerSongbirds: 1605.323
+Run   79: Team DPAV: 37356.603 | Ellen: 35698.823 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1617.465
+Run   80: Team DPAV: 37274.450 | Ellen: 35613.543 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.681 | SummerSongbirds: 1620.573
+Run   81: Team DPAV: 36243.227 | Ellen: 34579.966 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.667 | SummerSongbirds: 1622.942
+Run   82: Team DPAV: 35872.836 | Ellen: 34218.013 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.705 | SummerSongbirds: 1614.465
+Run   83: Team DPAV: 35882.703 | Ellen: 34234.610 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.719 | SummerSongbirds: 1607.721
+Run   84: Team DPAV: 36122.458 | Ellen: 34460.511 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.665 | SummerSongbirds: 1621.629
+Run   85: Team DPAV: 38131.607 | Ellen: 36488.325 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.700 | SummerSongbirds: 1602.929
+Run   86: Team DPAV: 37838.505 | Ellen: 36171.804 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.657 | SummerSongbirds: 1626.392
+Run   87: Team DPAV: 35487.452 | Ellen: 33817.516 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.676 | SummerSongbirds: 1629.608
+Run   88: Team DPAV: 38007.229 | Ellen: 36366.489 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.657 | SummerSongbirds: 1600.430
+Run   89: Team DPAV: 37966.641 | Ellen: 36310.571 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 22.209 | SummerSongbirds: 1619.870
+Run   90: Team DPAV: 36858.733 | Ellen: 35211.828 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.743 | SummerSongbirds: 1606.509
+Run   91: Team DPAV: 35516.604 | Ellen: 33857.654 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.665 | SummerSongbirds: 1618.632
+Run   92: Team DPAV: 36509.259 | Ellen: 34853.721 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.681 | SummerSongbirds: 1615.204
+Run   93: Team DPAV: 35681.160 | Ellen: 34018.771 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.740 | SummerSongbirds: 1621.996
+Run   94: Team DPAV: 37044.342 | Ellen: 35391.465 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.700 | SummerSongbirds: 1612.525
+Run   95: Team DPAV: 35866.383 | Ellen: 34220.071 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.754 | SummerSongbirds: 1605.905
+Run   96: Team DPAV: 35577.594 | Ellen: 33921.043 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.724 | SummerSongbirds: 1616.174
+Run   97: Team DPAV: 37102.585 | Ellen: 35438.164 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1624.106
+Run   98: Team DPAV: 37041.852 | Ellen: 35384.073 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.662 | SummerSongbirds: 1617.465
+Run   99: Team DPAV: 36818.401 | Ellen: 35138.654 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.762 | SummerSongbirds: 1639.332
+Run  100: Team DPAV: 36479.370 | Ellen: 34816.668 | Sunday: 0.000 | RobinSummeretto: 0.000 | HuoHuo: 21.686 | SummerSongbirds: 1622.363
+
+================================================================================
+AVERAGES
+================================================================================
+Average Team DPAV: 36808.517
+Average Ellen DPAV: 35148.962 Percentage: 95.491%
+Average Sunday DPAV: 0.000 Percentage: 0.000%
+Average RobinSummeretto DPAV: 0.000 Percentage: 0.000%
+Average HuoHuo DPAV: 21.722 Percentage: 0.059%
+Average SummerSongbirds DPAV: 1619.367 Percentage: 4.399%
+
+Min Team DPAV: 35103.825
+Max Team DPAV: 40052.168

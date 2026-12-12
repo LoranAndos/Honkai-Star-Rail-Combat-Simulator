@@ -1,0 +1,115 @@
+Simulation Results - 100 runs
+================================================================================
+
+Run    1: Team DPAV: 66894.115 | Ellen: 63237.926 | AstraYao: 3600.456 | Sunday: 0.000 | HuoHuo: 36.949
+Run    2: Team DPAV: 66923.215 | Ellen: 63303.710 | AstraYao: 3564.433 | Sunday: 0.000 | HuoHuo: 36.287
+Run    3: Team DPAV: 65375.537 | Ellen: 61702.994 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run    4: Team DPAV: 63951.127 | Ellen: 60277.252 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run    5: Team DPAV: 64314.787 | Ellen: 60637.952 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run    6: Team DPAV: 66925.294 | Ellen: 63339.849 | AstraYao: 3530.374 | Sunday: 0.000 | HuoHuo: 36.287
+Run    7: Team DPAV: 65978.709 | Ellen: 62331.856 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run    8: Team DPAV: 65375.537 | Ellen: 61702.994 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run    9: Team DPAV: 65052.194 | Ellen: 61375.359 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run   10: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   11: Team DPAV: 66504.694 | Ellen: 62794.728 | AstraYao: 3654.232 | Sunday: 0.000 | HuoHuo: 36.949
+Run   12: Team DPAV: 63070.536 | Ellen: 59446.926 | AstraYao: 3567.214 | Sunday: 0.000 | HuoHuo: 37.612
+Run   13: Team DPAV: 64677.679 | Ellen: 61003.804 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   14: Team DPAV: 66675.330 | Ellen: 63028.477 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   15: Team DPAV: 60218.814 | Ellen: 56654.720 | AstraYao: 3508.360 | Sunday: 0.000 | HuoHuo: 36.949
+Run   16: Team DPAV: 64775.370 | Ellen: 61101.495 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   17: Team DPAV: 65095.879 | Ellen: 61399.991 | AstraYao: 3640.153 | Sunday: 0.000 | HuoHuo: 36.949
+Run   18: Team DPAV: 65095.879 | Ellen: 61399.991 | AstraYao: 3640.153 | Sunday: 0.000 | HuoHuo: 36.949
+Run   19: Team DPAV: 64862.267 | Ellen: 61112.612 | AstraYao: 3693.921 | Sunday: 0.000 | HuoHuo: 36.949
+Run   20: Team DPAV: 65978.709 | Ellen: 62331.856 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   21: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   22: Team DPAV: 65598.039 | Ellen: 61985.573 | AstraYao: 3557.395 | Sunday: 0.000 | HuoHuo: 36.287
+Run   23: Team DPAV: 65154.502 | Ellen: 61480.627 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   24: Team DPAV: 66923.215 | Ellen: 63303.710 | AstraYao: 3564.433 | Sunday: 0.000 | HuoHuo: 36.287
+Run   25: Team DPAV: 65375.537 | Ellen: 61702.994 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   26: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   27: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   28: Team DPAV: 65375.537 | Ellen: 61702.994 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   29: Team DPAV: 65500.348 | Ellen: 61887.882 | AstraYao: 3557.395 | Sunday: 0.000 | HuoHuo: 36.287
+Run   30: Team DPAV: 65529.018 | Ellen: 61852.182 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run   31: Team DPAV: 63951.127 | Ellen: 60277.252 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   32: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   33: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   34: Team DPAV: 63836.901 | Ellen: 60141.039 | AstraYao: 3640.128 | Sunday: 0.000 | HuoHuo: 36.949
+Run   35: Team DPAV: 62364.405 | Ellen: 58739.487 | AstraYao: 3569.184 | Sunday: 0.000 | HuoHuo: 36.949
+Run   36: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   37: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   38: Team DPAV: 66114.663 | Ellen: 62402.845 | AstraYao: 3660.117 | Sunday: 0.000 | HuoHuo: 37.612
+Run   39: Team DPAV: 66925.294 | Ellen: 63339.849 | AstraYao: 3530.374 | Sunday: 0.000 | HuoHuo: 36.287
+Run   40: Team DPAV: 66455.532 | Ellen: 62808.679 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   41: Team DPAV: 65978.709 | Ellen: 62331.856 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   42: Team DPAV: 65349.848 | Ellen: 61702.994 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   43: Team DPAV: 66481.221 | Ellen: 62808.679 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   44: Team DPAV: 65978.709 | Ellen: 62331.856 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   45: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   46: Team DPAV: 65095.879 | Ellen: 61399.991 | AstraYao: 3640.153 | Sunday: 0.000 | HuoHuo: 36.949
+Run   47: Team DPAV: 65598.039 | Ellen: 61985.573 | AstraYao: 3557.395 | Sunday: 0.000 | HuoHuo: 36.287
+Run   48: Team DPAV: 65815.376 | Ellen: 62198.536 | AstraYao: 3561.769 | Sunday: 0.000 | HuoHuo: 36.287
+Run   49: Team DPAV: 65598.039 | Ellen: 61985.573 | AstraYao: 3557.395 | Sunday: 0.000 | HuoHuo: 36.287
+Run   50: Team DPAV: 63951.127 | Ellen: 60277.252 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   51: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   52: Team DPAV: 64854.688 | Ellen: 61171.477 | AstraYao: 3627.477 | Sunday: 0.000 | HuoHuo: 36.949
+Run   53: Team DPAV: 66205.797 | Ellen: 62541.304 | AstraYao: 3608.758 | Sunday: 0.000 | HuoHuo: 36.949
+Run   54: Team DPAV: 65375.537 | Ellen: 61702.994 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   55: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   56: Team DPAV: 60879.696 | Ellen: 57293.219 | AstraYao: 3530.744 | Sunday: 0.000 | HuoHuo: 36.949
+Run   57: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   58: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   59: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   60: Team DPAV: 66675.330 | Ellen: 63028.477 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   61: Team DPAV: 64084.044 | Ellen: 60410.169 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   62: Team DPAV: 66925.294 | Ellen: 63339.849 | AstraYao: 3530.374 | Sunday: 0.000 | HuoHuo: 36.287
+Run   63: Team DPAV: 66675.330 | Ellen: 63028.477 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   64: Team DPAV: 63951.127 | Ellen: 60277.252 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   65: Team DPAV: 65529.018 | Ellen: 61852.182 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run   66: Team DPAV: 66675.330 | Ellen: 63028.477 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   67: Team DPAV: 65598.039 | Ellen: 61985.573 | AstraYao: 3557.395 | Sunday: 0.000 | HuoHuo: 36.287
+Run   68: Team DPAV: 65349.848 | Ellen: 61702.994 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   69: Team DPAV: 52436.586 | Ellen: 49435.856 | AstraYao: 2945.659 | Sunday: 0.000 | HuoHuo: 36.287
+Run   70: Team DPAV: 65095.879 | Ellen: 61399.991 | AstraYao: 3640.153 | Sunday: 0.000 | HuoHuo: 36.949
+Run   71: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   72: Team DPAV: 63951.127 | Ellen: 60277.252 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   73: Team DPAV: 65154.502 | Ellen: 61480.627 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   74: Team DPAV: 65501.680 | Ellen: 61887.882 | AstraYao: 3558.728 | Sunday: 0.000 | HuoHuo: 36.287
+Run   75: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   76: Team DPAV: 64314.787 | Ellen: 60637.952 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run   77: Team DPAV: 66481.221 | Ellen: 62808.679 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   78: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   79: Team DPAV: 66102.089 | Ellen: 62429.547 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   80: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   81: Team DPAV: 64888.621 | Ellen: 61204.107 | AstraYao: 3628.780 | Sunday: 0.000 | HuoHuo: 36.949
+Run   82: Team DPAV: 65993.978 | Ellen: 62378.699 | AstraYao: 3560.208 | Sunday: 0.000 | HuoHuo: 36.287
+Run   83: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   84: Team DPAV: 65095.879 | Ellen: 61399.991 | AstraYao: 3640.153 | Sunday: 0.000 | HuoHuo: 36.949
+Run   85: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   86: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   87: Team DPAV: 64677.679 | Ellen: 61003.804 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   88: Team DPAV: 64423.333 | Ellen: 60746.497 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run   89: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   90: Team DPAV: 66357.841 | Ellen: 62710.988 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   91: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   92: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   93: Team DPAV: 64048.818 | Ellen: 60374.943 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run   94: Team DPAV: 66675.330 | Ellen: 63028.477 | AstraYao: 3591.119 | Sunday: 0.000 | HuoHuo: 36.949
+Run   95: Team DPAV: 66481.221 | Ellen: 62808.679 | AstraYao: 3616.809 | Sunday: 0.000 | HuoHuo: 36.949
+Run   96: Team DPAV: 65529.018 | Ellen: 61852.182 | AstraYao: 3621.102 | Sunday: 0.000 | HuoHuo: 36.949
+Run   97: Team DPAV: 64449.725 | Ellen: 60805.536 | AstraYao: 3588.455 | Sunday: 0.000 | HuoHuo: 36.949
+Run   98: Team DPAV: 66245.163 | Ellen: 62580.753 | AstraYao: 3608.675 | Sunday: 0.000 | HuoHuo: 36.949
+Run   99: Team DPAV: 63951.127 | Ellen: 60277.252 | AstraYao: 3618.141 | Sunday: 0.000 | HuoHuo: 36.949
+Run  100: Team DPAV: 65961.530 | Ellen: 62279.918 | AstraYao: 3625.878 | Sunday: 0.000 | HuoHuo: 36.949
+
+================================================================================
+AVERAGES
+================================================================================
+Average Team DPAV: 65054.341
+Average Ellen DPAV: 61403.691 Percentage: 94.388%
+Average AstraYao DPAV: 3595.043 Percentage: 5.526%
+Average Sunday DPAV: 0.000 Percentage: 0.000%
+Average HuoHuo DPAV: 36.870 Percentage: 0.057%
+
+Min Team DPAV: 52436.586
+Max Team DPAV: 66925.294

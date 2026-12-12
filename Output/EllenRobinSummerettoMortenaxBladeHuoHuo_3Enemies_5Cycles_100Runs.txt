@@ -1,0 +1,116 @@
+Simulation Results - 100 runs
+================================================================================
+
+Run    1: Team DPAV: 29930.843 | Ellen: 20783.063 | RobinSummeretto: 0.000 | MortenaxBlade: 4038.312 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run    2: Team DPAV: 30717.155 | Ellen: 21696.185 | RobinSummeretto: 0.000 | MortenaxBlade: 3923.981 | HuoHuo: 64.420 | SummerSongbirds: 5008.076
+Run    3: Team DPAV: 30398.443 | Ellen: 21497.420 | RobinSummeretto: 0.000 | MortenaxBlade: 3850.641 | HuoHuo: 64.409 | SummerSongbirds: 4961.478
+Run    4: Team DPAV: 31123.559 | Ellen: 21627.471 | RobinSummeretto: 0.000 | MortenaxBlade: 4330.621 | HuoHuo: 67.832 | SummerSongbirds: 5073.142
+Run    5: Team DPAV: 31850.522 | Ellen: 22759.798 | RobinSummeretto: 0.000 | MortenaxBlade: 3953.013 | HuoHuo: 67.597 | SummerSongbirds: 5042.501
+Run    6: Team DPAV: 33120.174 | Ellen: 23969.096 | RobinSummeretto: 0.000 | MortenaxBlade: 4006.424 | HuoHuo: 66.654 | SummerSongbirds: 5050.387
+Run    7: Team DPAV: 31201.175 | Ellen: 21706.865 | RobinSummeretto: 0.000 | MortenaxBlade: 4342.135 | HuoHuo: 67.691 | SummerSongbirds: 5059.992
+Run    8: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run    9: Team DPAV: 33707.846 | Ellen: 24372.437 | RobinSummeretto: 0.000 | MortenaxBlade: 4186.479 | HuoHuo: 66.654 | SummerSongbirds: 5054.662
+Run   10: Team DPAV: 30978.815 | Ellen: 21720.546 | RobinSummeretto: 0.000 | MortenaxBlade: 4109.673 | HuoHuo: 66.622 | SummerSongbirds: 5055.920
+Run   11: Team DPAV: 32731.658 | Ellen: 23121.297 | RobinSummeretto: 0.000 | MortenaxBlade: 4416.333 | HuoHuo: 61.236 | SummerSongbirds: 5106.739
+Run   12: Team DPAV: 31532.963 | Ellen: 22181.969 | RobinSummeretto: 0.000 | MortenaxBlade: 4185.428 | HuoHuo: 67.673 | SummerSongbirds: 5073.400
+Run   13: Team DPAV: 31668.351 | Ellen: 22455.608 | RobinSummeretto: 0.000 | MortenaxBlade: 4095.551 | HuoHuo: 66.464 | SummerSongbirds: 5024.675
+Run   14: Team DPAV: 31879.561 | Ellen: 22565.720 | RobinSummeretto: 0.000 | MortenaxBlade: 4141.526 | HuoHuo: 66.606 | SummerSongbirds: 5079.655
+Run   15: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   16: Team DPAV: 29257.290 | Ellen: 20255.774 | RobinSummeretto: 0.000 | MortenaxBlade: 3897.948 | HuoHuo: 64.541 | SummerSongbirds: 5014.535
+Run   17: Team DPAV: 31406.532 | Ellen: 21947.747 | RobinSummeretto: 0.000 | MortenaxBlade: 4384.708 | HuoHuo: 66.480 | SummerSongbirds: 4981.544
+Run   18: Team DPAV: 33083.415 | Ellen: 24018.324 | RobinSummeretto: 0.000 | MortenaxBlade: 3955.328 | HuoHuo: 67.454 | SummerSongbirds: 5014.695
+Run   19: Team DPAV: 33516.809 | Ellen: 24130.229 | RobinSummeretto: 0.000 | MortenaxBlade: 4047.940 | HuoHuo: 74.488 | SummerSongbirds: 5236.537
+Run   20: Team DPAV: 30781.126 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 3988.391 | HuoHuo: 66.622 | SummerSongbirds: 4947.834
+Run   21: Team DPAV: 30978.815 | Ellen: 21720.546 | RobinSummeretto: 0.000 | MortenaxBlade: 4109.673 | HuoHuo: 66.622 | SummerSongbirds: 5055.920
+Run   22: Team DPAV: 33229.511 | Ellen: 23981.328 | RobinSummeretto: 0.000 | MortenaxBlade: 4036.493 | HuoHuo: 67.805 | SummerSongbirds: 5116.271
+Run   23: Team DPAV: 29725.112 | Ellen: 20853.734 | RobinSummeretto: 0.000 | MortenaxBlade: 3827.470 | HuoHuo: 64.311 | SummerSongbirds: 4955.104
+Run   24: Team DPAV: 31472.248 | Ellen: 21729.015 | RobinSummeretto: 0.000 | MortenaxBlade: 4267.150 | HuoHuo: 77.528 | SummerSongbirds: 5370.942
+Run   25: Team DPAV: 32131.093 | Ellen: 22920.099 | RobinSummeretto: 0.000 | MortenaxBlade: 4025.505 | HuoHuo: 66.654 | SummerSongbirds: 5092.782
+Run   26: Team DPAV: 30001.194 | Ellen: 20949.832 | RobinSummeretto: 0.000 | MortenaxBlade: 3957.968 | HuoHuo: 63.494 | SummerSongbirds: 5003.848
+Run   27: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   28: Team DPAV: 29257.290 | Ellen: 20255.774 | RobinSummeretto: 0.000 | MortenaxBlade: 3897.948 | HuoHuo: 64.541 | SummerSongbirds: 5014.535
+Run   29: Team DPAV: 34601.080 | Ellen: 23902.491 | RobinSummeretto: 0.000 | MortenaxBlade: 4505.941 | HuoHuo: 79.222 | SummerSongbirds: 6085.813
+Run   30: Team DPAV: 30568.109 | Ellen: 21673.714 | RobinSummeretto: 0.000 | MortenaxBlade: 3866.318 | HuoHuo: 63.363 | SummerSongbirds: 4938.661
+Run   31: Team DPAV: 31856.942 | Ellen: 22545.103 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   32: Team DPAV: 31066.961 | Ellen: 21674.200 | RobinSummeretto: 0.000 | MortenaxBlade: 4212.638 | HuoHuo: 67.832 | SummerSongbirds: 5087.798
+Run   33: Team DPAV: 31593.499 | Ellen: 22545.103 | RobinSummeretto: 0.000 | MortenaxBlade: 4007.886 | HuoHuo: 66.622 | SummerSongbirds: 4947.834
+Run   34: Team DPAV: 29726.162 | Ellen: 20199.346 | RobinSummeretto: 0.000 | MortenaxBlade: 4394.178 | HuoHuo: 66.622 | SummerSongbirds: 5039.963
+Run   35: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   36: Team DPAV: 32561.468 | Ellen: 23165.533 | RobinSummeretto: 0.000 | MortenaxBlade: 4206.171 | HuoHuo: 66.654 | SummerSongbirds: 5097.056
+Run   37: Team DPAV: 30398.892 | Ellen: 21523.551 | RobinSummeretto: 0.000 | MortenaxBlade: 3852.912 | HuoHuo: 64.264 | SummerSongbirds: 4933.672
+Run   38: Team DPAV: 29257.290 | Ellen: 20255.774 | RobinSummeretto: 0.000 | MortenaxBlade: 3897.948 | HuoHuo: 64.541 | SummerSongbirds: 5014.535
+Run   39: Team DPAV: 29605.905 | Ellen: 20225.208 | RobinSummeretto: 0.000 | MortenaxBlade: 4260.050 | HuoHuo: 66.480 | SummerSongbirds: 5028.114
+Run   40: Team DPAV: 32113.187 | Ellen: 22950.676 | RobinSummeretto: 0.000 | MortenaxBlade: 4143.192 | HuoHuo: 66.654 | SummerSongbirds: 4926.612
+Run   41: Team DPAV: 32131.093 | Ellen: 22920.099 | RobinSummeretto: 0.000 | MortenaxBlade: 4025.505 | HuoHuo: 66.654 | SummerSongbirds: 5092.782
+Run   42: Team DPAV: 29930.843 | Ellen: 20783.063 | RobinSummeretto: 0.000 | MortenaxBlade: 4038.312 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run   43: Team DPAV: 33707.846 | Ellen: 24372.437 | RobinSummeretto: 0.000 | MortenaxBlade: 4186.479 | HuoHuo: 66.654 | SummerSongbirds: 5054.662
+Run   44: Team DPAV: 30856.374 | Ellen: 21335.484 | RobinSummeretto: 0.000 | MortenaxBlade: 4289.802 | HuoHuo: 66.654 | SummerSongbirds: 5138.381
+Run   45: Team DPAV: 29224.677 | Ellen: 20440.503 | RobinSummeretto: 0.000 | MortenaxBlade: 3740.340 | HuoHuo: 64.393 | SummerSongbirds: 4954.948
+Run   46: Team DPAV: 29653.377 | Ellen: 20195.521 | RobinSummeretto: 0.000 | MortenaxBlade: 4296.741 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   47: Team DPAV: 30398.443 | Ellen: 21497.420 | RobinSummeretto: 0.000 | MortenaxBlade: 3850.641 | HuoHuo: 64.409 | SummerSongbirds: 4961.478
+Run   48: Team DPAV: 29839.755 | Ellen: 20783.063 | RobinSummeretto: 0.000 | MortenaxBlade: 3947.224 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run   49: Team DPAV: 31719.803 | Ellen: 22673.949 | RobinSummeretto: 0.000 | MortenaxBlade: 3950.747 | HuoHuo: 67.454 | SummerSongbirds: 5000.040
+Run   50: Team DPAV: 32648.939 | Ellen: 23253.004 | RobinSummeretto: 0.000 | MortenaxBlade: 4206.171 | HuoHuo: 66.654 | SummerSongbirds: 5097.056
+Run   51: Team DPAV: 32561.468 | Ellen: 23165.533 | RobinSummeretto: 0.000 | MortenaxBlade: 4206.171 | HuoHuo: 66.654 | SummerSongbirds: 5097.056
+Run   52: Team DPAV: 31301.910 | Ellen: 21953.867 | RobinSummeretto: 0.000 | MortenaxBlade: 4094.073 | HuoHuo: 67.902 | SummerSongbirds: 5161.574
+Run   53: Team DPAV: 31856.942 | Ellen: 22545.103 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   54: Team DPAV: 29702.208 | Ellen: 20546.017 | RobinSummeretto: 0.000 | MortenaxBlade: 4046.723 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run   55: Team DPAV: 29726.162 | Ellen: 20199.346 | RobinSummeretto: 0.000 | MortenaxBlade: 4394.178 | HuoHuo: 66.622 | SummerSongbirds: 5039.963
+Run   56: Team DPAV: 30187.984 | Ellen: 21431.410 | RobinSummeretto: 0.000 | MortenaxBlade: 3754.990 | HuoHuo: 63.354 | SummerSongbirds: 4912.176
+Run   57: Team DPAV: 29739.934 | Ellen: 20524.996 | RobinSummeretto: 0.000 | MortenaxBlade: 4085.870 | HuoHuo: 63.641 | SummerSongbirds: 5039.375
+Run   58: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   59: Team DPAV: 33588.235 | Ellen: 24372.437 | RobinSummeretto: 0.000 | MortenaxBlade: 4186.479 | HuoHuo: 66.654 | SummerSongbirds: 4935.051
+Run   60: Team DPAV: 29429.852 | Ellen: 20138.748 | RobinSummeretto: 0.000 | MortenaxBlade: 3990.080 | HuoHuo: 74.494 | SummerSongbirds: 5198.916
+Run   61: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   62: Team DPAV: 30586.242 | Ellen: 21118.878 | RobinSummeretto: 0.000 | MortenaxBlade: 4263.633 | HuoHuo: 61.220 | SummerSongbirds: 5114.897
+Run   63: Team DPAV: 28926.469 | Ellen: 19876.926 | RobinSummeretto: 0.000 | MortenaxBlade: 3910.001 | HuoHuo: 64.457 | SummerSongbirds: 5050.591
+Run   64: Team DPAV: 31526.906 | Ellen: 22338.408 | RobinSummeretto: 0.000 | MortenaxBlade: 4058.598 | HuoHuo: 64.420 | SummerSongbirds: 5040.987
+Run   65: Team DPAV: 32561.468 | Ellen: 23165.533 | RobinSummeretto: 0.000 | MortenaxBlade: 4206.171 | HuoHuo: 66.654 | SummerSongbirds: 5097.056
+Run   66: Team DPAV: 29611.119 | Ellen: 20546.017 | RobinSummeretto: 0.000 | MortenaxBlade: 3955.635 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run   67: Team DPAV: 31064.065 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4150.725 | HuoHuo: 66.622 | SummerSongbirds: 5068.439
+Run   68: Team DPAV: 29677.705 | Ellen: 20217.847 | RobinSummeretto: 0.000 | MortenaxBlade: 4287.543 | HuoHuo: 66.606 | SummerSongbirds: 5079.655
+Run   69: Team DPAV: 30862.269 | Ellen: 21513.437 | RobinSummeretto: 0.000 | MortenaxBlade: 3964.339 | HuoHuo: 74.412 | SummerSongbirds: 5282.468
+Run   70: Team DPAV: 29930.843 | Ellen: 20783.063 | RobinSummeretto: 0.000 | MortenaxBlade: 4038.312 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run   71: Team DPAV: 32561.468 | Ellen: 23165.533 | RobinSummeretto: 0.000 | MortenaxBlade: 4206.171 | HuoHuo: 66.654 | SummerSongbirds: 5097.056
+Run   72: Team DPAV: 32047.375 | Ellen: 22533.035 | RobinSummeretto: 0.000 | MortenaxBlade: 4314.196 | HuoHuo: 66.654 | SummerSongbirds: 5107.437
+Run   73: Team DPAV: 30995.900 | Ellen: 21502.413 | RobinSummeretto: 0.000 | MortenaxBlade: 4321.292 | HuoHuo: 66.511 | SummerSongbirds: 5079.631
+Run   74: Team DPAV: 33707.846 | Ellen: 24372.437 | RobinSummeretto: 0.000 | MortenaxBlade: 4186.479 | HuoHuo: 66.654 | SummerSongbirds: 5054.662
+Run   75: Team DPAV: 30800.621 | Ellen: 21752.225 | RobinSummeretto: 0.000 | MortenaxBlade: 4007.886 | HuoHuo: 66.622 | SummerSongbirds: 4947.834
+Run   76: Team DPAV: 30564.199 | Ellen: 21356.096 | RobinSummeretto: 0.000 | MortenaxBlade: 4068.819 | HuoHuo: 64.446 | SummerSongbirds: 5050.345
+Run   77: Team DPAV: 29930.843 | Ellen: 20783.063 | RobinSummeretto: 0.000 | MortenaxBlade: 4038.312 | HuoHuo: 63.641 | SummerSongbirds: 5019.774
+Run   78: Team DPAV: 29198.079 | Ellen: 20015.081 | RobinSummeretto: 0.000 | MortenaxBlade: 4043.373 | HuoHuo: 64.541 | SummerSongbirds: 5050.591
+Run   79: Team DPAV: 31694.435 | Ellen: 22762.516 | RobinSummeretto: 0.000 | MortenaxBlade: 3687.856 | HuoHuo: 65.241 | SummerSongbirds: 5156.456
+Run   80: Team DPAV: 30846.759 | Ellen: 21635.983 | RobinSummeretto: 0.000 | MortenaxBlade: 4104.785 | HuoHuo: 66.480 | SummerSongbirds: 5013.459
+Run   81: Team DPAV: 32138.408 | Ellen: 22732.035 | RobinSummeretto: 0.000 | MortenaxBlade: 4294.752 | HuoHuo: 66.511 | SummerSongbirds: 5017.495
+Run   82: Team DPAV: 31664.366 | Ellen: 22425.956 | RobinSummeretto: 0.000 | MortenaxBlade: 4093.270 | HuoHuo: 66.606 | SummerSongbirds: 5052.481
+Run   83: Team DPAV: 33074.350 | Ellen: 23983.627 | RobinSummeretto: 0.000 | MortenaxBlade: 3953.013 | HuoHuo: 67.597 | SummerSongbirds: 5042.501
+Run   84: Team DPAV: 37159.466 | Ellen: 27278.693 | RobinSummeretto: 0.000 | MortenaxBlade: 4403.753 | HuoHuo: 77.604 | SummerSongbirds: 5371.802
+Run   85: Team DPAV: 30978.815 | Ellen: 21720.546 | RobinSummeretto: 0.000 | MortenaxBlade: 4109.673 | HuoHuo: 66.622 | SummerSongbirds: 5055.920
+Run   86: Team DPAV: 33535.634 | Ellen: 24231.876 | RobinSummeretto: 0.000 | MortenaxBlade: 4147.984 | HuoHuo: 66.654 | SummerSongbirds: 5061.506
+Run   87: Team DPAV: 31879.561 | Ellen: 22565.720 | RobinSummeretto: 0.000 | MortenaxBlade: 4141.526 | HuoHuo: 66.606 | SummerSongbirds: 5079.655
+Run   88: Team DPAV: 29420.695 | Ellen: 20399.578 | RobinSummeretto: 0.000 | MortenaxBlade: 3897.948 | HuoHuo: 64.541 | SummerSongbirds: 5034.136
+Run   89: Team DPAV: 32215.949 | Ellen: 23004.954 | RobinSummeretto: 0.000 | MortenaxBlade: 4025.505 | HuoHuo: 66.654 | SummerSongbirds: 5092.782
+Run   90: Team DPAV: 31879.561 | Ellen: 22565.720 | RobinSummeretto: 0.000 | MortenaxBlade: 4141.526 | HuoHuo: 66.606 | SummerSongbirds: 5079.655
+Run   91: Team DPAV: 29619.532 | Ellen: 20188.838 | RobinSummeretto: 0.000 | MortenaxBlade: 4243.368 | HuoHuo: 65.237 | SummerSongbirds: 5097.785
+Run   92: Team DPAV: 29980.012 | Ellen: 20818.395 | RobinSummeretto: 0.000 | MortenaxBlade: 4038.312 | HuoHuo: 63.641 | SummerSongbirds: 5033.611
+Run   93: Team DPAV: 29726.162 | Ellen: 20199.346 | RobinSummeretto: 0.000 | MortenaxBlade: 4394.178 | HuoHuo: 66.622 | SummerSongbirds: 5039.963
+Run   94: Team DPAV: 30320.652 | Ellen: 21186.878 | RobinSummeretto: 0.000 | MortenaxBlade: 4040.380 | HuoHuo: 63.494 | SummerSongbirds: 5003.848
+Run   95: Team DPAV: 29732.741 | Ellen: 20442.404 | RobinSummeretto: 0.000 | MortenaxBlade: 4058.833 | HuoHuo: 64.363 | SummerSongbirds: 5142.647
+Run   96: Team DPAV: 34024.096 | Ellen: 23562.686 | RobinSummeretto: 0.000 | MortenaxBlade: 4351.756 | HuoHuo: 76.087 | SummerSongbirds: 6005.954
+Run   97: Team DPAV: 32229.347 | Ellen: 23119.739 | RobinSummeretto: 0.000 | MortenaxBlade: 4030.069 | HuoHuo: 66.654 | SummerSongbirds: 4986.832
+Run   98: Team DPAV: 31812.299 | Ellen: 22312.066 | RobinSummeretto: 0.000 | MortenaxBlade: 4246.263 | HuoHuo: 67.902 | SummerSongbirds: 5161.574
+Run   99: Team DPAV: 30665.811 | Ellen: 21739.076 | RobinSummeretto: 0.000 | MortenaxBlade: 3861.287 | HuoHuo: 63.368 | SummerSongbirds: 4976.027
+Run  100: Team DPAV: 32229.347 | Ellen: 23119.739 | RobinSummeretto: 0.000 | MortenaxBlade: 4030.069 | HuoHuo: 66.654 | SummerSongbirds: 4986.832
+
+================================================================================
+AVERAGES
+================================================================================
+Average Team DPAV: 31250.026
+Average Ellen DPAV: 21980.667 Percentage: 70.338%
+Average RobinSummeretto DPAV: 0.000 Percentage: 0.000%
+Average MortenaxBlade DPAV: 4101.378 Percentage: 13.124%
+Average HuoHuo DPAV: 66.522 Percentage: 0.213%
+Average SummerSongbirds DPAV: 5075.476 Percentage: 16.242%
+
+Min Team DPAV: 28926.469
+Max Team DPAV: 37159.466

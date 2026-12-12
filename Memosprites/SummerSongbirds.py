@@ -69,6 +69,7 @@ class SummerSongbirds(Memosprite):
     removeOnDisappear = ("SongbirdsE4SPD",)
     mirrorMasterGear = True
     ACT_OUTSIDE_FEVER = False
+    DRAIN_ROUND_UP = False           # countdown turn: 50% of the Vibes (min 12) is spent; the kit does not say how a half Vibe is rounded - the spreadsheet (37 -> 19, 47 -> 24) rounds the spent amount DOWN. True = round the spent amount up
 
     def __init__(self, pos: int, role: Role, defaultTarget: int = -1, lc=None, r1=None, r2=None, pl=None, subs=None,
                  MemTarget=None, eidolon=6, targetPrio=Priority.BROKEN, rotation=None) -> None:
@@ -297,7 +298,7 @@ class SummerSongbirds(Memosprite):
 
         if self._e() >= 1 and self.recordedDMG > 0:
             tl.append(Turn(self.name, self.role, -1, Targeting.SINGLE, [AtkType.MEMO], [self.element],
-                           [0.11 + 0.01 * master.vibes, 0], [0, 0], 0, self.scaling, 0,
+                           [0.11 + 0.001 * master.vibes, 0], [0, 0], 0, self.scaling, 0,
                            "SongbirdsE1TrueDMG"))
         return bl, dbl, al, dl, tl, hl, sl
 
@@ -311,7 +312,8 @@ class SummerSongbirds(Memosprite):
             bl.append(Buff("SongbirdsE6Energy", StatTypes.ERR_F, 140, master.role, [AtkType.ALL], 1, 1, master.role, TickDown.END))
 
         before = master.vibes
-        spent = min(before, max(math.ceil(before * 0.5), 12))
+        half = math.ceil(before * 0.5) if self.DRAIN_ROUND_UP else math.floor(before * 0.5)
+        spent = min(before, max(half, 12))
         master.vibes = before - spent
         logger.info(f"{self.name}: countdown turn, Vibes {before} -> {master.vibes}")
 

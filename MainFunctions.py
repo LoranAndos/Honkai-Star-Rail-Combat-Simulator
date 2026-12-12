@@ -656,6 +656,18 @@ def avAdjustment(teamList: list[Character], advList: list[Advance]):
         logger.info(f"ADV    > {char.name} advanced by {adv.advPercent * 100:.3f}% from {adv.name} | NewAV: {char.currAV:.3f} | Priority: {char.priority}")
     return
 
+def splitHeldAdvances(teamList: list, advList: list[Advance]) -> tuple[list[Advance], list[Advance]]:
+    """Splits advList into (ready, held).
+
+    An advance aimed at a unit that is in the middle of its own turn and has set `holdAdvance` (Ellen) is held back: the AV reset at the end of
+    that turn would overwrite it. Held advances stay in advList until the main loop has reset the unit's AV; the avAdjustment() right after
+    that reset then applies them, so the advance counts for the unit's NEXT turn."""
+    ready, held = [], []
+    for adv in advList:
+        target = findCharRole(teamList, adv.targetRole)
+        (held if getattr(target, "holdAdvance", False) else ready).append(adv)
+    return ready, held
+
 def sortUnits(allUnits: list) -> list:
     return sorted(allUnits, key=lambda x: (x.currAV, -x.priority))
 
@@ -1162,6 +1174,11 @@ def handleAdditions(playerTeam: list, enemyTeam: list[Enemy], buffList: list[Buf
     if shieldToAdd:
         resolvedShields = parseShield(shieldToAdd, playerTeam)
         applyShields(resolvedShields, playerTeam, buffList)
+        # "An ally provides a Shield" (Robin - Summeretto reads this): remember that it happened, in which action and who provided it
+        shielders = [s.applier for s in resolvedShields if s.val != 0 and s.val != [0, 0]]
+        if shielders:
+            Character.shieldEventSeq = getattr(Character, "shieldEventSeq", 0) + 1
+            Character.shieldEvent = (Character.shieldEventSeq, Character.actionId, shielders)
 
     shieldList = [s for c in playerTeam for s in (c.shields if hasattr(c, 'shields') and c.shields else [])]
 
@@ -1501,9 +1518,17 @@ def handleTurn(turn: Turn, playerTeam: list[Character], enemyTeam: list[Enemy], 
                         Total_HPLoss += abs(healAmt)
                         character.ChangeHpValue(healAmt)
 
-    res = Result(turn.charName, turn.charRole, turn.atkType, turn.element, anyBroken, turnDmg, ElationturnDmg, wbDmg, Total_HPGain, Total_HPLoss, turn.errGain * charERR, turn.moveName, enemiesHit, preHitStatus)
+    res = Result(turn.charName, turn.charRole, turn.atkType, turn.element, anyBroken, turnDmg, ElationturnDmg, trueDmg, wbDmg, Total_HPGain, Total_HPLoss, turn.errGain * charERR, turn.moveName, enemiesHit, preHitStatus)
     res.numKills = numKills
-    res.TrueDmg = trueDmg
+    res.TrueDmg = trueDmg      # part of the DMG that is True DMG through TRUEDAMAGE buffs (read by Tribbie's E1)
+    # Who provided the healing of this Turn. Healing entries wait in healingList until the next Turn is processed, so Turn.charRole is not
+    # necessarily the healer. Read by Robin - Summeretto ("an ally provides healing", Special Guest bonus).
+    res.healerRoles = []
+    if Total_HPGain > 0:
+        for heal in healingList:
+            healVal = heal.val[0] if isinstance(heal.val, (list, tuple)) else heal.val
+            if healVal and healVal > 0 and heal.applier not in res.healerRoles:
+                res.healerRoles.append(heal.applier)
     return res, newDebuff, newDelay
 
 
@@ -1823,11 +1848,14 @@ def handleSpec(specStr, unit, playerTeam, summons, enemyTeam, buffList, debuffLi
 
             case "Ashveil":
                 LowestEnemyHPID = min(enemyTeam, key=lambda e: e.currHP).enemyID
+
                 return Special(name=specStr, attr1=LowestEnemyHPID, enemies=gauge)
 
             case "AstraYao":
-                atk = getBaseValue(specChar, buffList, placeHolderTurn)
-                return Special(name=specStr, attr1=atk, enemies=gauge)
+                atk = getScalingValues(specChar, buffList, [AtkType.ALL])
+                ignored = sumBuffs([b for b in buffList if b.target == specChar.role and b.buffType == StatTypes.ATK
+                                    and b.name in ("RobinDeviatedATK", "AstraYaoSkillATK")])
+                return Special(name=specStr, attr1=atk, attr2=atk - ignored, enemies=gauge)
 
             case "Aventurine":
                 avenDef = getBaseValue(specChar, buffList, placeHolderTurn)
@@ -1917,6 +1945,22 @@ def handleSpec(specStr, unit, playerTeam, summons, enemyTeam, buffList, debuffLi
                 targetElaSkillTurn = elaSkillTurnMap.get(targetChar.name, "")
                 charELA = getCharStat(StatTypes.ELA, specChar, enemyTeam[0], buffList, debuffList, placeHolderTurn)
                 return Special(name=specStr, attr1=AHASpdBuffAmount, attr2=TotalElationChar, attr3=atkStat, attr4=TotalSPD, attr5=charBanger, attr6=BangerDict, attr7=targetHasElaSkill, attr8=targetElaSkillTurn, attr9=EvanesciaInTeam, attr10=AhaInTeam, attr11=AhaEidolon, attr12=charELA, enemies=gauge)
+
+            case "Ellen":
+                # Enemy with the highest current HP -> candidate for Ellen's "Bite Mark" (she keeps the first one she picks)
+                HighestEnemyHPID = max(enemyTeam, key=lambda e: e.currHP).enemyID
+                buffGivers = set()
+                for b in buffList:
+                    if b.target != specChar.role or b.val == 0 or b.name.startswith("Ellen"):
+                        continue
+                    others = [a for a in playerTeam if a.role != specChar.role]
+                    giver = next((a for a in others if b.tickDown == a.role), None)
+                    if giver is None:
+                        named = [a for a in others if b.name.startswith(a.name)]
+                        giver = max(named, key=lambda a: len(a.name)) if named else None
+                    if giver is not None:
+                        buffGivers.add(giver.role)
+                return Special(name=specStr, attr1=HighestEnemyHPID, attr2=len(buffGivers), attr3=(getattr(unit, "role", None) == specChar.role), enemies=gauge)
 
             case "Evanescia":
                 SpdList = []
@@ -2039,21 +2083,6 @@ def handleSpec(specStr, unit, playerTeam, summons, enemyTeam, buffList, debuffLi
                 return Special(name=specStr, attr1=RmcBuffs, attr2=masterRole, attr3=cdStat, attr4=targetMaxEnergy,
                                attr5=targetMemoRoles, attr6=SpecialEnergyCharacter, attr7=targetZeroEnergy, attr8=unit.name,
                                enemies=gauge)
-
-            case "SummerSongbirds":
-                master = findCharName(playerTeam, specChar.MemoSummonerName)
-                inheritable = (StatTypes.CR_PERCENT, StatTypes.CD_PERCENT, StatTypes.DMG_PERCENT, StatTypes.BE_PERCENT,
-                               StatTypes.WB_EFF, StatTypes.BRK_DMG, StatTypes.WINPEN)
-                masterPerm = [b for b in buffList if master is not None and b.target == master.role and b.tdType == TickDown.PERM]
-                permBuffs = [b for b in masterPerm if b.buffType in inheritable]
-                # Out-of-combat stats of the memomaster (base + gear + permanent buffs only; temporary combat buffs excluded)
-                oocHP, permFlatSPD = 0.0, 0.0
-                if master is not None:
-                    hpPct = master.getHPPercent() + sumBuffs([b for b in masterPerm if b.buffType == StatTypes.HP_PERCENT])
-                    hpFlat = master.getHPFlat() + sumBuffs([b for b in masterPerm if b.buffType == StatTypes.HP])
-                    oocHP = (master.baseHP + master.lightcone.baseHP) * (1 + hpPct) + hpFlat
-                    permFlatSPD = sumBuffs([b for b in masterPerm if b.buffType == StatTypes.SPD])
-                return Special(name=specStr, attr1=permBuffs, attr2=oocHP, attr3=permFlatSPD, enemies=gauge)
 
             case "MortenaxBlade":
                 NihilityCount = 0
@@ -2211,13 +2240,23 @@ def handleSpec(specStr, unit, playerTeam, summons, enemyTeam, buffList, debuffLi
                 charCR = getCharStat(StatTypes.CR_PERCENT, specChar, enemyTeam[0], buffList, debuffList,placeHolderTurn)
                 return Special(name=specStr, attr1=AHASpdBuffAmount, attr2=TotalElationChar, attr3=charELA, attr4=charPunch, attr5=charSPD, attr6=charBanger, attr7=charCR, attr8=AhaInTeam, attr9=AhaEidolon, enemies=gauge)
 
+            case "SummerSongbirds":
+                master = findCharName(playerTeam, specChar.MemoSummonerName)
+                inheritable = (StatTypes.CR_PERCENT, StatTypes.CD_PERCENT, StatTypes.DMG_PERCENT, StatTypes.BE_PERCENT,
+                               StatTypes.WB_EFF, StatTypes.BRK_DMG, StatTypes.WINPEN)
+                masterPerm = [b for b in buffList if master is not None and b.target == master.role and b.tdType == TickDown.PERM]
+                permBuffs = [b for b in masterPerm if b.buffType in inheritable]
+                # Out-of-combat stats of the memomaster (base + gear + permanent buffs only; temporary combat buffs excluded)
+                oocHP, permFlatSPD = 0.0, 0.0
+                if master is not None:
+                    hpPct = master.getHPPercent() + sumBuffs([b for b in masterPerm if b.buffType == StatTypes.HP_PERCENT])
+                    hpFlat = master.getHPFlat() + sumBuffs([b for b in masterPerm if b.buffType == StatTypes.HP])
+                    oocHP = (master.baseHP + master.lightcone.baseHP) * (1 + hpPct) + hpFlat
+                    permFlatSPD = sumBuffs([b for b in masterPerm if b.buffType == StatTypes.SPD])
+                return Special(name=specStr, attr1=permBuffs, attr2=oocHP, attr3=permFlatSPD, enemies=gauge)
+
             case "Sunday":
-                if inTeam(playerTeam, "JingYuan"):
-                    summonRole = Role.LIGHTNINGLORD
-                elif inTeam(playerTeam, "Topaz"):
-                    summonRole = Role.NUMBY
-                else:
-                    summonRole = None
+                summonRole = next((s.role for s in summons if s.ownerRole == specChar.targetRole and s.name in SummonNames), None)
                 energyCap = findCharRole(playerTeam, specChar.targetRole).maxEnergy
                 cdStat = getCharStat(StatTypes.CD_PERCENT, specChar, enemyTeam[0], buffList, [], placeHolderTurn)
                 sundayTurn = unit.name == "Sunday"
@@ -2292,6 +2331,10 @@ def handleSpec(specStr, unit, playerTeam, summons, enemyTeam, buffList, debuffLi
                 targetChar = findCharRole(playerTeam, specChar.targetRole)
                 targetCRStat = getCharStat(StatTypes.CR_PERCENT, targetChar, enemyTeam[0], buffList, [], placeHolderTurn)
                 return Special(name=specStr, attr1=targetCRStat)
+
+            case "Ellen":
+                # attr1: Ellen's own turn just ended (E6: Revelry Instant -> extra turn)
+                return Special(name=specStr, attr1=(getattr(unit, "role", None) == specChar.role))
 
             case _:
                 return Special(name=specStr)
@@ -2459,8 +2502,9 @@ def processTurnList(turnList: list[Turn], playerTeam, summons, eTeam, teamBuffs,
         # Apply advances immediately after all ownTurn/allyTurn callbacks so summons
         # like Numby can act between hits rather than receiving all advances at end of turn
         if advList:
-            avAdjustment(playerTeam + summons, advList)
-            advList = []
+            # advances aimed at a unit that is still in its own turn (holdAdvance) wait for that unit's AV reset, see splitHeldAdvances()
+            readyAdv, advList = splitHeldAdvances(playerTeam + summons, advList)
+            avAdjustment(playerTeam + summons, readyAdv)
             # If any summon is now ready to act (AV <= 0), stop processing and return
             # control to the main AV loop so the summon can be scheduled immediately.
             # Summons with breakMidTurn=False (e.g. Souldragon) wait until the full

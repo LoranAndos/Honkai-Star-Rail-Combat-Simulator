@@ -1,0 +1,115 @@
+Simulation Results - 100 runs
+================================================================================
+
+Run    1: Team DPAV: 50282.279 | Ellen: 41500.332 | AstraYao: 5115.254 | MortenaxBlade: 3545.629 | HuoHuo: 86.712
+Run    2: Team DPAV: 52636.340 | Ellen: 43390.747 | AstraYao: 5546.945 | MortenaxBlade: 3579.007 | HuoHuo: 85.288
+Run    3: Team DPAV: 53045.831 | Ellen: 43904.376 | AstraYao: 5471.442 | MortenaxBlade: 3557.537 | HuoHuo: 86.712
+Run    4: Team DPAV: 49406.726 | Ellen: 40461.522 | AstraYao: 5261.514 | MortenaxBlade: 3564.050 | HuoHuo: 85.288
+Run    5: Team DPAV: 48657.078 | Ellen: 40029.344 | AstraYao: 5091.023 | MortenaxBlade: 3424.236 | HuoHuo: 86.712
+Run    6: Team DPAV: 68318.870 | Ellen: 57478.245 | AstraYao: 6983.645 | MortenaxBlade: 3735.916 | HuoHuo: 86.712
+Run    7: Team DPAV: 58326.332 | Ellen: 48503.970 | AstraYao: 6137.248 | MortenaxBlade: 3564.050 | HuoHuo: 86.712
+Run    8: Team DPAV: 49102.673 | Ellen: 40212.332 | AstraYao: 5225.072 | MortenaxBlade: 3545.629 | HuoHuo: 85.288
+Run    9: Team DPAV: 51729.045 | Ellen: 42786.352 | AstraYao: 5266.838 | MortenaxBlade: 3554.790 | HuoHuo: 86.712
+Run   10: Team DPAV: 64530.035 | Ellen: 54238.475 | AstraYao: 6481.390 | MortenaxBlade: 3689.106 | HuoHuo: 86.712
+Run   11: Team DPAV: 63369.224 | Ellen: 53174.119 | AstraYao: 6640.588 | MortenaxBlade: 3433.453 | HuoHuo: 86.712
+Run   12: Team DPAV: 53716.381 | Ellen: 44330.403 | AstraYao: 5546.404 | MortenaxBlade: 3718.510 | HuoHuo: 86.712
+Run   13: Team DPAV: 48379.181 | Ellen: 39718.627 | AstraYao: 5115.254 | MortenaxBlade: 3424.236 | HuoHuo: 86.712
+Run   14: Team DPAV: 53873.199 | Ellen: 44524.002 | AstraYao: 5534.142 | MortenaxBlade: 3693.990 | HuoHuo: 86.712
+Run   15: Team DPAV: 60392.620 | Ellen: 50055.529 | AstraYao: 6506.408 | MortenaxBlade: 3718.207 | HuoHuo: 86.712
+Run   16: Team DPAV: 50303.749 | Ellen: 41500.332 | AstraYao: 5115.254 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   17: Team DPAV: 50613.062 | Ellen: 41779.948 | AstraYao: 5148.000 | MortenaxBlade: 3564.050 | HuoHuo: 86.712
+Run   18: Team DPAV: 50303.749 | Ellen: 41500.332 | AstraYao: 5115.254 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   19: Team DPAV: 57002.335 | Ellen: 47126.303 | AstraYao: 6220.976 | MortenaxBlade: 3542.579 | HuoHuo: 86.712
+Run   20: Team DPAV: 50303.749 | Ellen: 41500.332 | AstraYao: 5115.254 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   21: Team DPAV: 53172.901 | Ellen: 44248.420 | AstraYao: 5371.212 | MortenaxBlade: 3432.205 | HuoHuo: 86.712
+Run   22: Team DPAV: 64514.474 | Ellen: 54106.702 | AstraYao: 6612.473 | MortenaxBlade: 3674.234 | HuoHuo: 86.712
+Run   23: Team DPAV: 64560.567 | Ellen: 54170.951 | AstraYao: 6611.511 | MortenaxBlade: 3657.041 | HuoHuo: 86.712
+Run   24: Team DPAV: 65407.715 | Ellen: 54954.811 | AstraYao: 6649.058 | MortenaxBlade: 3682.781 | HuoHuo: 86.712
+Run   25: Team DPAV: 49669.952 | Ellen: 41074.512 | AstraYao: 5057.840 | MortenaxBlade: 3416.536 | HuoHuo: 86.712
+Run   26: Team DPAV: 50500.823 | Ellen: 41463.370 | AstraYao: 5365.064 | MortenaxBlade: 3552.749 | HuoHuo: 85.288
+Run   27: Team DPAV: 49633.711 | Ellen: 41058.906 | AstraYao: 5061.352 | MortenaxBlade: 3392.390 | HuoHuo: 86.712
+Run   28: Team DPAV: 49673.354 | Ellen: 40975.151 | AstraYao: 5186.011 | MortenaxBlade: 3399.716 | HuoHuo: 86.712
+Run   29: Team DPAV: 48560.239 | Ellen: 39939.124 | AstraYao: 5105.873 | MortenaxBlade: 3402.765 | HuoHuo: 86.712
+Run   30: Team DPAV: 64225.558 | Ellen: 53815.144 | AstraYao: 6590.377 | MortenaxBlade: 3698.973 | HuoHuo: 86.712
+Run   31: Team DPAV: 64220.721 | Ellen: 53958.859 | AstraYao: 6448.643 | MortenaxBlade: 3692.155 | HuoHuo: 86.712
+Run   32: Team DPAV: 49796.389 | Ellen: 41197.615 | AstraYao: 5061.174 | MortenaxBlade: 3416.536 | HuoHuo: 86.712
+Run   33: Team DPAV: 50056.956 | Ellen: 41420.679 | AstraYao: 5101.967 | MortenaxBlade: 3413.246 | HuoHuo: 86.712
+Run   34: Team DPAV: 62214.369 | Ellen: 52112.424 | AstraYao: 6435.252 | MortenaxBlade: 3545.629 | HuoHuo: 86.712
+Run   35: Team DPAV: 49407.824 | Ellen: 40715.523 | AstraYao: 5039.958 | MortenaxBlade: 3531.278 | HuoHuo: 86.712
+Run   36: Team DPAV: 65344.191 | Ellen: 54990.534 | AstraYao: 6510.420 | MortenaxBlade: 3722.173 | HuoHuo: 86.712
+Run   37: Team DPAV: 51942.709 | Ellen: 42820.650 | AstraYao: 5416.489 | MortenaxBlade: 3584.505 | HuoHuo: 86.712
+Run   38: Team DPAV: 67074.342 | Ellen: 56190.148 | AstraYao: 6930.366 | MortenaxBlade: 3832.764 | HuoHuo: 86.712
+Run   39: Team DPAV: 49612.595 | Ellen: 41153.451 | AstraYao: 5085.781 | MortenaxBlade: 3252.300 | HuoHuo: 86.712
+Run   40: Team DPAV: 49462.999 | Ellen: 40804.328 | AstraYao: 5036.254 | MortenaxBlade: 3501.353 | HuoHuo: 86.712
+Run   41: Team DPAV: 63717.232 | Ellen: 53562.210 | AstraYao: 6499.966 | MortenaxBlade: 3542.579 | HuoHuo: 86.712
+Run   42: Team DPAV: 63717.232 | Ellen: 53562.210 | AstraYao: 6499.966 | MortenaxBlade: 3542.579 | HuoHuo: 86.712
+Run   43: Team DPAV: 58017.019 | Ellen: 48224.354 | AstraYao: 6104.501 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   44: Team DPAV: 49877.261 | Ellen: 41153.451 | AstraYao: 5067.191 | MortenaxBlade: 3535.555 | HuoHuo: 86.712
+Run   45: Team DPAV: 51854.867 | Ellen: 42909.455 | AstraYao: 5270.172 | MortenaxBlade: 3554.176 | HuoHuo: 86.712
+Run   46: Team DPAV: 49544.789 | Ellen: 41074.512 | AstraYao: 5076.430 | MortenaxBlade: 3272.783 | HuoHuo: 86.712
+Run   47: Team DPAV: 67256.164 | Ellen: 56435.073 | AstraYao: 6842.317 | MortenaxBlade: 3857.710 | HuoHuo: 86.712
+Run   48: Team DPAV: 53413.938 | Ellen: 44324.304 | AstraYao: 5384.064 | MortenaxBlade: 3584.505 | HuoHuo: 86.712
+Run   49: Team DPAV: 50013.757 | Ellen: 40887.949 | AstraYao: 5440.694 | MortenaxBlade: 3564.050 | HuoHuo: 86.712
+Run   50: Team DPAV: 53839.627 | Ellen: 44709.173 | AstraYao: 5433.431 | MortenaxBlade: 3575.958 | HuoHuo: 86.712
+Run   51: Team DPAV: 52202.469 | Ellen: 43339.684 | AstraYao: 5345.052 | MortenaxBlade: 3396.669 | HuoHuo: 86.712
+Run   52: Team DPAV: 61543.180 | Ellen: 51303.736 | AstraYao: 6395.896 | MortenaxBlade: 3722.484 | HuoHuo: 86.712
+Run   53: Team DPAV: 53839.627 | Ellen: 44709.173 | AstraYao: 5433.431 | MortenaxBlade: 3575.958 | HuoHuo: 86.712
+Run   54: Team DPAV: 53395.082 | Ellen: 43793.099 | AstraYao: 5758.434 | MortenaxBlade: 3722.484 | HuoHuo: 86.712
+Run   55: Team DPAV: 50322.118 | Ellen: 41427.033 | AstraYao: 5239.360 | MortenaxBlade: 3534.660 | HuoHuo: 86.712
+Run   56: Team DPAV: 49991.067 | Ellen: 41286.419 | AstraYao: 5057.470 | MortenaxBlade: 3526.113 | HuoHuo: 86.712
+Run   57: Team DPAV: 50394.302 | Ellen: 41477.552 | AstraYao: 5259.500 | MortenaxBlade: 3536.185 | HuoHuo: 86.712
+Run   58: Team DPAV: 68342.717 | Ellen: 57337.685 | AstraYao: 6903.154 | MortenaxBlade: 3980.813 | HuoHuo: 86.712
+Run   59: Team DPAV: 68823.357 | Ellen: 58007.640 | AstraYao: 6992.418 | MortenaxBlade: 3702.235 | HuoHuo: 86.712
+Run   60: Team DPAV: 48629.463 | Ellen: 39956.155 | AstraYao: 5131.058 | MortenaxBlade: 3421.186 | HuoHuo: 86.712
+Run   61: Team DPAV: 65371.755 | Ellen: 54955.944 | AstraYao: 6747.602 | MortenaxBlade: 3547.144 | HuoHuo: 86.712
+Run   62: Team DPAV: 49562.303 | Ellen: 41068.158 | AstraYao: 5085.781 | MortenaxBlade: 3287.300 | HuoHuo: 86.712
+Run   63: Team DPAV: 53700.420 | Ellen: 44709.173 | AstraYao: 5294.225 | MortenaxBlade: 3575.958 | HuoHuo: 86.712
+Run   64: Team DPAV: 58017.019 | Ellen: 48224.354 | AstraYao: 6104.501 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   65: Team DPAV: 58326.332 | Ellen: 48503.970 | AstraYao: 6137.248 | MortenaxBlade: 3564.050 | HuoHuo: 86.712
+Run   66: Team DPAV: 50634.256 | Ellen: 41660.170 | AstraYao: 5328.853 | MortenaxBlade: 3524.400 | HuoHuo: 86.481
+Run   67: Team DPAV: 64384.811 | Ellen: 54022.330 | AstraYao: 6522.294 | MortenaxBlade: 3719.123 | HuoHuo: 86.712
+Run   68: Team DPAV: 49843.818 | Ellen: 40721.292 | AstraYao: 5434.363 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   69: Team DPAV: 56062.129 | Ellen: 46313.190 | AstraYao: 6060.776 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   70: Team DPAV: 53181.103 | Ellen: 44141.049 | AstraYao: 5355.955 | MortenaxBlade: 3563.035 | HuoHuo: 86.712
+Run   71: Team DPAV: 48357.711 | Ellen: 39718.627 | AstraYao: 5115.254 | MortenaxBlade: 3402.765 | HuoHuo: 86.712
+Run   72: Team DPAV: 64572.413 | Ellen: 54201.217 | AstraYao: 6682.185 | MortenaxBlade: 3567.947 | HuoHuo: 86.712
+Run   73: Team DPAV: 71012.169 | Ellen: 59923.533 | AstraYao: 7109.960 | MortenaxBlade: 3857.611 | HuoHuo: 86.712
+Run   74: Team DPAV: 68281.757 | Ellen: 57480.171 | AstraYao: 6991.747 | MortenaxBlade: 3688.775 | HuoHuo: 86.712
+Run   75: Team DPAV: 50613.062 | Ellen: 41779.948 | AstraYao: 5148.000 | MortenaxBlade: 3564.050 | HuoHuo: 86.712
+Run   76: Team DPAV: 64075.497 | Ellen: 53742.713 | AstraYao: 6489.547 | MortenaxBlade: 3722.173 | HuoHuo: 86.712
+Run   77: Team DPAV: 60374.813 | Ellen: 50055.529 | AstraYao: 6506.408 | MortenaxBlade: 3700.400 | HuoHuo: 86.712
+Run   78: Team DPAV: 53842.676 | Ellen: 44709.173 | AstraYao: 5433.431 | MortenaxBlade: 3579.007 | HuoHuo: 86.712
+Run   79: Team DPAV: 49102.673 | Ellen: 40212.332 | AstraYao: 5225.072 | MortenaxBlade: 3545.629 | HuoHuo: 85.288
+Run   80: Team DPAV: 67228.301 | Ellen: 56568.084 | AstraYao: 6845.465 | MortenaxBlade: 3693.688 | HuoHuo: 86.712
+Run   81: Team DPAV: 53699.806 | Ellen: 44709.173 | AstraYao: 5294.225 | MortenaxBlade: 3575.344 | HuoHuo: 86.712
+Run   82: Team DPAV: 68120.166 | Ellen: 57171.617 | AstraYao: 7000.827 | MortenaxBlade: 3826.658 | HuoHuo: 86.712
+Run   83: Team DPAV: 53045.831 | Ellen: 43904.376 | AstraYao: 5471.442 | MortenaxBlade: 3557.537 | HuoHuo: 86.712
+Run   84: Team DPAV: 50282.279 | Ellen: 41500.332 | AstraYao: 5115.254 | MortenaxBlade: 3545.629 | HuoHuo: 86.712
+Run   85: Team DPAV: 66689.514 | Ellen: 56014.748 | AstraYao: 6838.241 | MortenaxBlade: 3715.460 | HuoHuo: 86.712
+Run   86: Team DPAV: 49669.952 | Ellen: 41074.512 | AstraYao: 5057.840 | MortenaxBlade: 3416.536 | HuoHuo: 86.712
+Run   87: Team DPAV: 50303.749 | Ellen: 41500.332 | AstraYao: 5115.254 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   88: Team DPAV: 49406.726 | Ellen: 40461.522 | AstraYao: 5261.514 | MortenaxBlade: 3564.050 | HuoHuo: 85.288
+Run   89: Team DPAV: 51959.037 | Ellen: 42820.650 | AstraYao: 5433.431 | MortenaxBlade: 3583.891 | HuoHuo: 86.712
+Run   90: Team DPAV: 50634.549 | Ellen: 41666.523 | AstraYao: 5319.503 | MortenaxBlade: 3527.690 | HuoHuo: 86.481
+Run   91: Team DPAV: 53796.646 | Ellen: 44395.132 | AstraYao: 5557.965 | MortenaxBlade: 3722.484 | HuoHuo: 86.712
+Run   92: Team DPAV: 58326.332 | Ellen: 48503.970 | AstraYao: 6137.248 | MortenaxBlade: 3564.050 | HuoHuo: 86.712
+Run   93: Team DPAV: 64284.474 | Ellen: 53981.397 | AstraYao: 6619.280 | MortenaxBlade: 3562.733 | HuoHuo: 86.712
+Run   94: Team DPAV: 47970.483 | Ellen: 39530.795 | AstraYao: 4937.405 | MortenaxBlade: 3381.219 | HuoHuo: 86.712
+Run   95: Team DPAV: 49406.726 | Ellen: 40461.522 | AstraYao: 5261.514 | MortenaxBlade: 3564.050 | HuoHuo: 85.288
+Run   96: Team DPAV: 48362.239 | Ellen: 39718.627 | AstraYao: 5098.311 | MortenaxBlade: 3424.236 | HuoHuo: 86.712
+Run   97: Team DPAV: 58017.019 | Ellen: 48224.354 | AstraYao: 6104.501 | MortenaxBlade: 3567.099 | HuoHuo: 86.712
+Run   98: Team DPAV: 56422.381 | Ellen: 46615.447 | AstraYao: 6143.290 | MortenaxBlade: 3542.579 | HuoHuo: 86.712
+Run   99: Team DPAV: 48375.399 | Ellen: 39891.425 | AstraYao: 4984.741 | MortenaxBlade: 3378.169 | HuoHuo: 86.712
+Run  100: Team DPAV: 64222.758 | Ellen: 53958.859 | AstraYao: 6429.210 | MortenaxBlade: 3713.625 | HuoHuo: 86.712
+
+================================================================================
+AVERAGES
+================================================================================
+Average Team DPAV: 55716.212
+Average Ellen DPAV: 46271.841 Percentage: 83.049%
+Average AstraYao DPAV: 5752.491 Percentage: 10.325%
+Average MortenaxBlade DPAV: 3571.779 Percentage: 6.411%
+Average HuoHuo DPAV: 86.607 Percentage: 0.155%
+
+Min Team DPAV: 47970.483
+Max Team DPAV: 71012.169

@@ -11,17 +11,18 @@ bonusDMG = {"AvenFUAExtras","TYAllyBonus","TYBeneBonus","YunliCullBounce","Feixi
             "GilgameshUltSingle","GilgameshTechnique","SouldragonBondmateADD","WeltSkillExtra","WeltSlowedAdditionalDMG","WeltAdditionalDMG","WeltE1AdditionalDMG","PearlDPSELABasic","PearlELABasic","PearlELASkillBonusDMG",
             "PearlDPSE6ELABasic","AeonAhaUltExtra","AhaDPSSkill","AeonAhaELATrueDMG","ElationMCUltAscendSmall","AventurineWaveflairSkillELA","AventurineWaveflairUltELA","AventurineWaveflairELASkillRandom",
             "AventurineWaveflairTech","SilverWolf999EnhancedBounce_1","SilverWolf999EnhancedBounce_2","SilverWolf999EnhancedBounce_3","SilverWolf999EnhancedBounce_4","SilverWolf999EnhancedBasicTopLootBox",
-            "SongbirdsE1TrueDMG","AstraYaoADDBasic","TribbieE1TrueDMG","AstraYaoE1TrueDMG"} # Will be for special types of damage, and things like additional damage. (Make sure to always update because of Tingyun/Tribbie/Yao Guang/...)
+            "SongbirdsE1TrueDMG","AstraYaoADDBasic","TribbieE1TrueDMG","AstraYaoE1TrueDMG","EllenUltExtra","EllenIceSeaDivingExtra","EllenTech"} # Will be for special types of damage, and things like additional damage. (Make sure to always update because of Tingyun/Tribbie/Yao Guang/...)
 SkillList = {} # Will be used for Cerydra to know which attacks counts as skill and which not
 UltimateList = {"BronyaUlt","GallagherUlt","HuoHuoUlt","JiaoqiuUlt","LingshaUlt","LuochaUlt","PelaUlt","RmcUltimate","RuanUltBreak",
                 "SparkleUlt","SushangUlt","TingyunUlt","TribbieUlt","SparxieUltReg","YaoGuangUlt","ElationMCUlt", "EvanesciaUlt",
                 "SilverWolf999Ult","MortenaxBladeUlt","MortenaxBladeEnhancedUlt","AshveilUlt","AcheronUlt","FeixiaoUltFinal",
                 "CipherUltAOE","ArcherUlt","RinTohsakaUltSide","SaberUltBig","GilgameshUltAll","DanHengPermansorTerraeUlt",
-                "WeltUlt","PearlUlt","AventurineWaveflairUlt","AeonAhaUlt","RobinSummerettoUlt"} # Is used for Tribbie to know which attack is Ultimate launch (Make sure to always update)
+                "WeltUlt","PearlUlt","AventurineWaveflairUlt","AeonAhaUlt","RobinSummerettoUlt","EllenUlt"} # Is used for Tribbie to know which attack is Ultimate launch (Make sure to always update)
 ElationSkillList = {"ElationMCELASkillBig","EvanesciaELASkill","SilverWolf999ELASkill","SilverWolf999NormalELASkill",
                     "SparxieElaSkillBig","YaoGuangELASkillAOE","PearlELASkill","AeonAhaELASkill","ElationMCUltAscendBig",
                     "AventurineWaveflairELASkill"}
 TrueDamageSources = {"AeonAhaELATrueDMG","SongbirdsE1TrueDMG","TribbieE1TrueDMG","AstraYaoE1TrueDMG",}
+SummonNames = {"Numby","Fuyuan","LightningLord","Souldragon","Sharkboo"} # Used for Sunday to know which summons he can advance and just keep track of actual summons
 
 wbMultiplier = 3767.5533
 eleDct = {"PHY": 2.0, "FIR": 2.0, "WIN": 1.5, "ICE": 1.0, "LNG": 1.0, "QUA": 0.5, "IMG": 0.5}
