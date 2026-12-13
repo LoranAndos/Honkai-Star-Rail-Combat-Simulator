@@ -43,12 +43,13 @@ class RobinSummeretto(Character):
     # Unique Character Properties
     hasMemosprite = True
     GrooveOnHeal = True
-    CountMemoAttacks = True  # attacks of other memosprites (Mem) give Vibes too
-    VIBES_PER_ABILITY = True  # every distinct attack of an ally gives a Vibe (False: one Vibe per ally and action, the old behaviour)
-    SONGBIRDS_GIVE_VIBES = True  # her own Songbirds' attack (Chirrup Quartet) gives a Vibe like any ally attack (spreadsheet: +1 per Songbirds turn; the kit text only says "an ally uses an attack"). False = she does not count them
-    ULT_MIN_AV_FRACTION = 0.25  # she only ults while the ult target's next turn is further away than this share of its full action value; 0 = always ult
+    CountMemoAttacks = True
+    VibesEachAbility = True
+    SongBirdsGiveVibe = True
+    MinUltAVAmount = 0.25
+    NoAdvanceInFever = True
 
-    ATTACK_TYPES = (AtkType.BSC, AtkType.SKL, AtkType.ULT, AtkType.FUA, AtkType.MEMO, AtkType.ELAPUNCH, AtkType.ELABANGER)
+    AttackTypes = (AtkType.BSC, AtkType.SKL, AtkType.ULT, AtkType.FUA, AtkType.MEMO, AtkType.ELAPUNCH, AtkType.ELABANGER)
 
     def __init__(self, pos: int, role: Role, defaultTarget: int = -1, lc = None, r1 = None, r2 = None, pl = None, subs = None, eidolon = 6, targetPrio = Priority.BROKEN, rotation = None, ultTarget: Role = Role.DPS) -> None:
         super().__init__(pos, role, defaultTarget, eidolon, targetPrio)
@@ -105,16 +106,22 @@ class RobinSummeretto(Character):
         ULT_MIN_AV_FRACTION of its full action value (10000 / SPD), otherwise most of the advance is wasted and she waits."""
         if not super().canUseUlt():
             return False
-        if self.ULT_MIN_AV_FRACTION <= 0:
+        if self.MinUltAVAmount <= 0:
             return True
         ally = self._pickUltTarget()
         if ally is None or not getattr(ally, "currSPD", 0) > 0:
             return True
-        return ally.currAV > self.ULT_MIN_AV_FRACTION * (10000 / ally.currSPD)
+        return ally.currAV > self.MinUltAVAmount * (10000 / ally.currSPD)
 
     def spdOverride(self):
         # In Fever Robin takes no turns: she has no place on the action bar until the Songbirds leave
         return OFF_BAR_SPD if self.feverActive else None
+
+    def canBeAdvanced(self) -> bool:
+        """Asked by avAdjustment() (MainFunctions) before an Advance is applied to her. The normal Robin blocks advances in her reduceAV()
+        (canBeAdv); that is not possible here because reduceAV() is also how her AV is converted to and from the off-bar SPD when Fever
+        starts and ends."""
+        return not (self.NoAdvanceInFever and self.feverActive)
 
     def _energyTurn(self, amount: float, name: str) -> Turn:
         return Turn(self.name, self.role, -1, Targeting.NA, [AtkType.SPECIAL], [self.element], [0, 0], [0, 0], amount,
@@ -174,7 +181,7 @@ class RobinSummeretto(Character):
         if ally is None or ally is self:
             return False
         if ally.name == "SummerSongbirds":
-            return self.SONGBIRDS_GIVE_VIBES
+            return self.SongBirdsGiveVibe
         if getattr(ally, "isMemosprite", False) and not self.CountMemoAttacks:
             return False
         return True
@@ -182,14 +189,14 @@ class RobinSummeretto(Character):
     def _isAttack(self, result: Result) -> bool:
         # damage > 0: support abilities are processed as a Turn aimed at an enemy too (enemiesHit is filled, nothing is dealt) and are no attack
         dealt = (getattr(result, "TotalDamage", 0) or 0) > 0
-        return dealt and any(a in self.ATTACK_TYPES for a in (result.atkType or []))
+        return dealt and any(a in self.AttackTypes for a in (result.atkType or []))
 
     def _vibeEvents(self, turn: Turn, result: Result) -> list:
         """What in this Turn gives Vibes: [(ally role, "attack" | "heal", key)]."""
         events = []
         role = result.charRole
         if self._countsAsAlly(role) and self._isAttack(result):
-            key = (role, frozenset(a.name for a in (result.atkType or []))) if self.VIBES_PER_ABILITY else (role,)
+            key = (role, frozenset(a.name for a in (result.atkType or []))) if self.VibesEachAbility else (role,)
             events.append((role, "attack", key))
         if (getattr(result, "HPGain", 0) or 0) > 0:
             # the Healing entries wait until the next Turn is processed, so the healer is taken from them (MainFunctions: Result.healerRoles)

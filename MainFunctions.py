@@ -650,6 +650,12 @@ def enemySPDAdjustment(enemyTeam: list[Enemy], debuffList: list[Debuff]):
 def avAdjustment(teamList: list[Character], advList: list[Advance]):
     for adv in advList:
         char = findCharRole(teamList, adv.targetRole)
+        # a unit can refuse advances (Robin - Summeretto while Fever is active: she has no place on the action bar). Checked here, not in
+        # reduceAV(): spdAdjustment() / initCharAV() also go through reduceAV() and must keep working for her.
+        canBeAdvanced = getattr(char, "canBeAdvanced", None)
+        if callable(canBeAdvanced) and not canBeAdvanced():
+            logger.info(f"ADV    > {char.name} cannot be advanced right now | {adv.name} ({adv.advPercent * 100:.3f}%) has no effect | AV: {char.currAV:.3f}")
+            continue
         avRed = (10000 / char.currSPD)  * adv.advPercent
         char.reduceAV(avRed)
         char.priority = char.priority + 15

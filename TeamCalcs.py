@@ -84,6 +84,13 @@ BATTLE_SHEET_FILE  = os.path.join(os.path.dirname(os.path.abspath(__file__)), "T
 BATTLE_LOG_FOLDER  = os.path.join(LOG_FOLDER, "BattleLogs")   # one .log per team (about 10 MB each)
 KEEP_LOGS          = True    # False = delete the per-team .log files again once the workbook has been written
 
+# ── Memosprite damage ────────────────────────────────────────
+# True  = the damage of a memosprite (Robin's Summer Songbirds) is added to the damage of its memomaster: in the DPAV values that are
+#         printed / logged (also the "DPAV only" lines you copy from), in the damage-type distribution and in the sheet export. The memosprite
+#         then no longer has a line of its own. The team DPAV is the same either way.
+# False = every unit, memosprites included, is reported on its own (the sheet export only has room for the 4 team slots)
+MERGE_MEMOSPRITE_DMG = True
+
 # Enemy setup — shared across all teams
 EnemyElement = Element.ICE
 FiveEnemyModule = EnemyModule(5, [95, 95, 95, 95, 95], [EnemyType.ADD, EnemyType.ELITE, EnemyType.BOSS, EnemyType.ADD, EnemyType.ADD], [110, 130, 158.4, 110, 110], [20, 100, 160, 20, 20], atkRatio, [EnemyElement], [1]) # 5 enemyModule
@@ -418,80 +425,8 @@ def team_Ellen_AstraYao_e2s1SRobin_Huohuo():
 TEAMS = [
     {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
      "factory": team_Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | Sunday e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_Sunday_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_MortenaxBlade_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | Sparkle e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_Sparkle_Huohuo},
-    {"name": "Ellen e0s1 | SRobin e0s0 | Sunday e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_SRobin_Sunday_Huohuo},
-    {"name": "Ellen e0s1 | SRobin e0s0 | MortenaxBlade e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_SRobin_MortenaxBlade_Huohuo},
-    {"name": "Ellen e0s1 | SRobin e0s0 | Sparkle e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_SRobin_Sparkle_Huohuo},
-    {"name": "Ellen e2s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0",
-     "factory": team_e2s1Ellen_AstraYao_e1s0SRobin_Huohuo},
-    {"name": "Ellen e2s1 | Astra Yao e0s0 | Sunday e1s0 | HuoHuo e0s0",
-     "factory": team_e2s1Ellen_AstraYao_e1s0Sunday_Huohuo},
-    {"name": "Ellen e2s1 | Astra Yao e0s0 | Sparkle e1s0 | HuoHuo e0s0",
-     "factory": team_e2s1Ellen_AstraYao_e1s0Sparkle_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e0s0 | Lingsha e0s0",
-     "factory": team_Ellen_AstraYao_SRobin_Lingsha},
     {"name": "Ellen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
      "factory": team_e0s0Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e1s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e1s0Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e1s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e1s1Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e2s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e2s0Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e2s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e2s1Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e3s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e3s1Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e4s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e4s1Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e5s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e5s1Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e6s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_e6s1Ellen_AstraYao_SRobin_Huohuo},
-    {"name": "GlacialForestEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_GlacialForestEllen_AstraYao_SRobin_Huohuo},
-    {"name": "MusketeerEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_MusketeerEllen_AstraYao_SRobin_Huohuo},
-    {"name": "RutilantArenaEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_RutilantEllen_AstraYao_SRobin_Huohuo},
-    {"name": "DhilLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_DhilLCEllen_AstraYao_SRobin_Huohuo},
-    {"name": "GilgameshLCEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_GilgameshLCEllen_AstraYao_SRobin_Huohuo},
-    {"name": "SecretVowEllen e0s0 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_SecretVowEllen_AstraYao_SRobin_Huohuo},
-    {"name": "ATKOrbEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_ATKOrbEllen_AstraYao_SRobin_Huohuo},
-    {"name": "ErrRopeEllen e0s1 | Astra Yao e0s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_ErrRopeEllen_AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s1 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_e0s1AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e1s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_e1s0AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e1s1 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_e1s1AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e2s0 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_e2s0AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e2s1 | SRobin e0s0 | HuoHuo e0s0",
-     "factory": team_Ellen_e2s1AstraYao_SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e0s1 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_e0s1SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e1s0 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_e1s0SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e1s1 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_e1s1SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e2s0 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_e2s0SRobin_Huohuo},
-    {"name": "Ellen e0s1 | Astra Yao e0s0 | SRobin e2s1 | HuoHuo e0s0",
-     "factory": team_Ellen_AstraYao_e2s1SRobin_Huohuo},
 ]
 
 
@@ -749,6 +684,34 @@ def export_sheet_xlsx(all_results: list, filename: str = "TeamCalcs_SheetExport.
     return filename
 
 
+def _collect_run_damage(chars: list, av_limit: float, merge: bool):
+    """Damage of one finished run: (names in order, {name: DPAV}, {name: {AtkType: damage}}, {memomaster name: [memosprite names added to it]}).
+
+    merge=True adds the DPAV and the per-AtkType damage of every memosprite to its memomaster (matched through MemoSummonerName) and drops the
+    memosprite from the result. A memosprite whose memomaster is not in the team stays a unit of its own."""
+    names, dpav, dcts, merged = [], {}, {}, {}
+    for c in chars:
+        _, total_dmg = c.getTotalDMG()
+        names.append(c.name)
+        dpav[c.name] = total_dmg / av_limit
+        # dmgDct is per-instance state on Character; snapshot a copy since this character instance gets discarded after each run.
+        dcts[c.name] = dict(c.dmgDct)
+    if merge:
+        for c in chars:
+            masterName = getattr(c, "MemoSummonerName", None)
+            if not (getattr(c, "isMemosprite", False) or masterName) or not masterName:
+                continue
+            if masterName == c.name or masterName not in dpav or c.name not in dpav:
+                continue
+            dpav[masterName] += dpav.pop(c.name)
+            masterDct = dcts[masterName]
+            for atkType, dmg in dcts.pop(c.name).items():
+                masterDct[atkType] = masterDct.get(atkType, 0.0) + dmg
+            names.remove(c.name)
+            merged.setdefault(masterName, []).append(c.name)
+    return names, dpav, dcts, merged
+
+
 def run_single(teams, cycles, enemy_module, output_log):
     """One run per team, in the order the teams were defined (no sorting)."""
     separator = "=" * 70
@@ -817,6 +780,7 @@ def run_multi(teams, num_runs, cycles, enemy_module):
             char_dpavs = {}      # char_name -> list[float]
             char_dmg_dcts = {}   # char_name -> list[dict[AtkType, float]]  (one dmgDct snapshot per run)
             char_names = []
+            merged_notes = {}    # memomaster name -> names of the memosprites whose damage was added to it (MERGE_MEMOSPRITE_DMG)
 
             enemy_overkills = []  # list[list[float]], one list of per-enemy overkill per run
             enemy_names = []
@@ -846,8 +810,10 @@ def run_multi(teams, num_runs, cycles, enemy_module):
 
                 # Collect char names on first run (after the run: it may have attached memosprites)
                 chars = resultTeam if resultTeam else slots
+                run_names, run_dpav, run_dcts, run_merged = _collect_run_damage(chars, av_limit, MERGE_MEMOSPRITE_DMG)
                 if i == 0:
-                    char_names = [c.name for c in chars]
+                    char_names = run_names
+                    merged_notes = run_merged
                     for n in char_names:
                         char_dpavs[n] = []
                         char_dmg_dcts[n] = []
@@ -855,12 +821,9 @@ def run_multi(teams, num_runs, cycles, enemy_module):
                 team_dpav = _parse_dpav(result)
                 team_dpavs.append(team_dpav)
 
-                for char in chars:
-                    _, total_dmg = char.getTotalDMG()
-                    char_dpavs[char.name].append(total_dmg / av_limit)
-                    # dmgDct is per-instance state on Character; snapshot a copy since
-                    # this character instance gets discarded after each run.
-                    char_dmg_dcts[char.name].append(dict(char.dmgDct))
+                for n in char_names:
+                    char_dpavs[n].append(run_dpav.get(n, 0.0))
+                    char_dmg_dcts[n].append(run_dcts.get(n, {}))
 
                 if FINITE_ENEMY_HP and resultEnemies:
                     if i == 0:
@@ -911,6 +874,7 @@ def run_multi(teams, num_runs, cycles, enemy_module):
                 "max":                 max_team,
                 "moe_pct":             moe_pct,
                 "char_names":          char_names,
+                "merged":              merged_notes,
                 "char_dpavs":          char_dpavs,
                 "char_top_types":      char_top_types,
                 "enemy_names":         enemy_names,
@@ -923,6 +887,8 @@ def run_multi(teams, num_runs, cycles, enemy_module):
         # NOTE: results are reported in the same order teams were defined in
         # TEAMS, not sorted by DPAV.
         tee.log(f"\n{separator}\n  RESULTS  ({num_runs} runs, {cycles} cycles)\n{separator}")
+        if MERGE_MEMOSPRITE_DMG:
+            tee.log("  (MERGE_MEMOSPRITE_DMG is on: the damage of a memosprite is added to its memomaster)")
 
         for r in all_results:
             lines = [f"\n  {r['name']}"]
@@ -934,7 +900,8 @@ def run_multi(teams, num_runs, cycles, enemy_module):
                 dpavs = r["char_dpavs"][name]
                 avg_c = sum(dpavs) / num_runs
                 pct   = avg_c / r["avg"] * 100 if r["avg"] > 0 else 0
-                lines.append(f"    {name:<20} avg DPAV: {avg_c:.3f}  ({pct:.1f}%)")
+                label = name + (f" (+{'+'.join(r['merged'][name])})" if r.get("merged", {}).get(name) else "")
+                lines.append(f"    {label:<20} avg DPAV: {avg_c:.3f}  ({pct:.1f}%)")
 
                 top_types = r["char_top_types"].get(name, [])
                 for atk_type, avg_val, type_pct in top_types:
